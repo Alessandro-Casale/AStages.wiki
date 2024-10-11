@@ -1,0 +1,134 @@
+
+Welcome to the AStages wiki!
+
+## AStages mod is OUT!
+
+This mod introduces a new system for creating and managing player stages within Minecraft (Concept highly inspired to GameStages mods). It allows server admins and modpack developers to set up custom progression stages, restricting access to certain items, mods, and dimensions based on the player’s current stage.
+
+> **Important:**  
+> All tests were made in `ServerEvents#loaded` event to ensure restrictions were loaded only on server startup. If you find any issue, please, write the problem in the issue page!
+
+## Key Features
+
+- **Custom Player Stages**: Define and manage stages that players can unlock through progression.
+- **Item Restrictions**: Control which items players can access in each stage.
+- **Mob Restrictions**: Limit the spawn of specific mobs (and, also, replace their spawn) based on the player's progression.
+- **Dimension Access Control**: Restrict access to certain dimensions until players reach the appropriate stage.
+- **Flexible Configuration**: Easily configure stages and restrictions to fit any modpack or server setup.
+- **KubeJS Integration**: Easily configure all you need via KubeJS scripts (and with json files soon) and default `PlayerEvents` stages methods were updated to be compatible with new system. 
+
+This mod is ideal for modpack creators and server admins looking to create structured, stage-based gameplay experiences.
+
+## Basic Concepts
+
+The mod loads restrictions during server startup. The main class, `AStages`, provides all the necessary utilities for managing player stages and restrictions.
+
+- **Player Stage Management**: `AStages` includes methods to add and remove player stages, allowing you to control progression easily.
+- **Restriction Management**: Each restriction is initialized with an ID, a stage, and the specific item, mob, or dimension to block.
+- **Server-Side Scripts**: All scripts run **server-side** to ensure consistency and prevent client-side manipulation.
+- **Modifying Restrictions**: To modify any restriction, you simply need to retrieve it using the `AStages#getRestrictionById` method and then adjust its properties.
+
+## Practical Examples
+
+This section provides practical examples for using the methods in the `AStages` class.
+
+### `AStageEvents#added`
+
+Fired when a stage was added to a player. Below is an example of its usage:
+
+```js
+AStageEvents.added(event => {
+    event.player.tell("Added " + event.getStage())
+})
+
+// You can specify what stage listen to
+AStageEvents.added('stage_name', event => {
+    event.player.tell("Added stage_name")
+})
+```
+
+### `AStageEvents#removed`
+
+Fired when a stage was removed to a player. Below is an example of its usage:
+
+```js
+AStageEvents.removed(event => {
+    event.player.tell("Added " + event.getStage())
+})
+
+// You can specify what stage listen to
+AStageEvents.removed('stage_name', event => {
+    event.player.tell("Added stage_name")
+})
+```
+
+### `AStages#getRestrictionById`
+
+To retrieve and modify a restriction, use the `AStages#getRestrictionById` method. Below is an example of how to retrieve a restriction by its ID:
+
+```js
+// Generic Function
+AStages.getRestrictionById(type, id)
+
+// Example
+AStages.getRestrictionById("item", "astages/item")
+AStages.getRestrictionById("mob", "astages/mob")
+AStages.getRestrictionById("dimension", "astages/dimension")
+```
+
+### `AStages#addRestrictionFor...`
+
+To add a restriction, use the `AStages#addRestrictionFor...` method. Below is an example of how to add a restriction by its ID and modify its properties:
+
+```js
+// Generic Function
+AStages.addRestrictionForItem(id, stage, item)
+AStages.addRestrictionForPredicate(id, stage, predicate)
+AStages.addRestrictionForDimension(id, stage, dimension)
+AStages.addRestrictionForMob(id, stage, mob)
+
+// Example
+AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
+AStages.addRestrictionForPredicate("astages/item1", "stage_item", stack => stack.is("minecraft:oak_planks"))
+AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
+AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
+```
+
+### `AItemRestriction Properties`
+
+Summary of all item restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("item", "astages/item")
+    .setPickUpDelay(60)
+    .setCanAttack(false)
+    .setCanBeStoredInInventory(false)
+    .setCanBeEquipped(false)
+    .setCanPickedUp(false)
+    .setHideTooltip(true) // Tooltip when mouse is hover an item
+    .setRenderItemName(false) // Item name above hotbar
+    .setHideInJEI(true) // If JEI/REI mod is installed
+    .setCanBePlaced(false)
+    .setCanBlockBeUsed(false) // Like open inventory 
+    .setCanItemBeUsed(false) // Like lit fire with flint and steel
+```
+
+### `ADimensionRestriction Properties`
+
+Summary of all dimension restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("dimension", "astages/dimension")
+    .setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
+```
+
+### `AMobRestriction Properties`
+
+Summary of all mob restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("mob", "astages/mob")
+    .setDisableSpawner(true) // Prevent mob from spawning from spawners
+    .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
+    .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
+```
