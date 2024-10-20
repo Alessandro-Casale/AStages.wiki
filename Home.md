@@ -14,6 +14,8 @@ This mod introduces a new system for creating and managing player stages within 
 - **Item Restrictions**: Control which items players can access in each stage.
 - **Mob Restrictions**: Limit the spawn of specific mobs (and, also, replace their spawn) based on the player's progression.
 - **Dimension Access Control**: Restrict access to certain dimensions until players reach the appropriate stage.
+- **Screen Restrictions**: Disable opening block entity menus until players reach the appropriate stage.
+- **Ore Restrictions**: Replace block texture with another one based on the player's progression.
 - **Flexible Configuration**: Easily configure stages and restrictions to fit any modpack or server setup.
 - **KubeJS Integration**: Easily configure all you need via KubeJS scripts (and with json files soon) and default `PlayerEvents` stages methods were updated to be compatible with new system. 
 
