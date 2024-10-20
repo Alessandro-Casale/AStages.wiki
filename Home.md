@@ -86,7 +86,7 @@ AStages.addRestrictionForItem(id, stage, item)
 AStages.addRestrictionForPredicate(id, stage, predicate)
 AStages.addRestrictionForDimension(id, stage, dimension)
 AStages.addRestrictionForMob(id, stage, mob)
-AStages.addRestrictionForScreen(id, stage, menutype)
+AStages.addRestrictionForScreen(id, stage, menuType)
 AStages.addRestrictionForOre(id, stage, original, replacement)
 
 // Example
