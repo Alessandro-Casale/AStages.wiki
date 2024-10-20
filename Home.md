@@ -86,12 +86,16 @@ AStages.addRestrictionForItem(id, stage, item)
 AStages.addRestrictionForPredicate(id, stage, predicate)
 AStages.addRestrictionForDimension(id, stage, dimension)
 AStages.addRestrictionForMob(id, stage, mob)
+AStages.addRestrictionForScreen(id, stage, menutype)
+AStages.addRestrictionForOre(id, stage, original, replacement)
 
 // Example
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
 AStages.addRestrictionForPredicate("astages/item1", "stage_item", stack => stack.is("minecraft:oak_planks"))
 AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
 AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
+AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:furnace")
+AStages.addRestrictionForOre("astages/ore", "stage_ore", Blocks.EMERALD_ORE.defaultBlockState(), Blocks.STONE.defaultBlockState())
 ```
 
 ### `AItemRestriction Properties`
