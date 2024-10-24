@@ -115,8 +115,9 @@ AStages.getRestrictionById("item", "astages/item")
     .setRenderItemName(false) // Item name above hotbar
     .setHideInJEI(true) // If JEI/REI mod is installed
     .setCanBePlaced(false)
-    .setCanBlockBeUsed(false) // Like open inventory 
+    @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory 
     .setCanItemBeUsed(false) // Like lit fire with flint and steel
+    .setCanBeDig(true)
 ```
 
 ### `ADimensionRestriction Properties`
