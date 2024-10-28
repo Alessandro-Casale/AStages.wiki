@@ -118,6 +118,14 @@ AStages.getRestrictionById("item", "astages/item")
     @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory 
     .setCanItemBeUsed(false) // Like lit fire with flint and steel
     .setCanBeDig(true)
+    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
+    .setAttackMessage(stack => ...)
+    .setPickupMessage(stack => ...)
+    .setUsageMessage(stack => ...)
+    .setMineMessage(stack => ...)
+    .setPlaceMessage(stack => ...)
+    .setJadeItemMessage(stack => ...)
+    .setJadeBlockMessage(stack => ...)
 ```
 
 ### `ADimensionRestriction Properties`
