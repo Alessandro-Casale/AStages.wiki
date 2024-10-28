@@ -21,6 +21,13 @@ This mod introduces a new system for creating and managing player stages within 
 
 This mod is ideal for modpack creators and server admins looking to create structured, stage-based gameplay experiences.
 
+## Commands
+All commands provided utilities for developers to easily check/add/remove stages from player.
+Add stage to player: `/astages add <player> <stage>`
+Remove stage to player: `/astages remove <player> <stage>`
+Remove all stage to player: `/astages remove_all <player>`
+Get all stages for player: `/astages info <player>`
+
 ## Basic Concepts
 
 The mod loads restrictions during server startup. The main class, `AStages`, provides all the necessary utilities for managing player stages and restrictions.
