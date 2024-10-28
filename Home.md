@@ -135,6 +135,7 @@ Summary of all dimension restriction properties that you can modify, with explan
 ```js
 AStages.getRestrictionById("dimension", "astages/dimension")
     .setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
+    .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
 ```
 
 ### `AMobRestriction Properties`
