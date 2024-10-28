@@ -93,6 +93,7 @@ To add a restriction, use the `AStages#addRestrictionFor...` method. Below is an
 // Generic Function
 AStages.addRestrictionForItem(id, stage, item)
 AStages.addRestrictionForPredicate(id, stage, predicate)
+AStages.addRestrictionForMod(id, stage, modId)
 AStages.addRestrictionForDimension(id, stage, dimension)
 AStages.addRestrictionForMob(id, stage, mob)
 AStages.addRestrictionForScreen(id, stage, menuType)
@@ -100,7 +101,8 @@ AStages.addRestrictionForOre(id, stage, original, replacement)
 
 // Example
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
-AStages.addRestrictionForPredicate("astages/item1", "stage_item", stack => stack.is("minecraft:oak_planks"))
+AStages.addRestrictionForPredicate("astages/item2", "stage_item", stack => stack.is("minecraft:oak_planks"))
+AStages.addRestrictionForMod("astages/item3", "stage_item", "minecraft")
 AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
 AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:furnace")
