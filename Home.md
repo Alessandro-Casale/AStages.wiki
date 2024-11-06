@@ -157,3 +157,12 @@ AStages.getRestrictionById("mob", "astages/mob")
     .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
     .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
 ```
+
+### `AScreenRestriction Properties`
+
+Summary of all screen restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("screen", "astages/screen")
+    .setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
+```
