@@ -91,7 +91,7 @@ To add a restriction, use the `AStages#addRestrictionFor...` method. Below is an
 
 ```js
 // Generic Function
-AStages.addRestrictionForItem(id, stage, item)
+AStages.addRestrictionForItem(id, stage, item, item, item, ...)
 AStages.addRestrictionForPredicate(id, stage, predicate)
 AStages.addRestrictionForMod(id, stage, modId)
 AStages.addRestrictionForDimension(id, stage, dimension)
