@@ -24,12 +24,55 @@ This mod introduces a new system for creating and managing player stages within 
 
 This mod is ideal for modpack creators and server admins looking to create structured, stage-based gameplay experiences.
 
+## Customization
+> [!CAUTION]
+> Lot of informations about customization only work for versions above 0.5.0!
+
+One of main features of this mod is the possibility to customize almost everything developer wants! Let's take a look at the `lang` file. Those above are all properties that you could override for creating different and fantastic ways to let the player know all his progress!
+```json
+{
+  "chat.astages.add": "Stage %s added successfully!",
+  "chat.astages.info.has_stages": "Stages unlocked by %s:",
+  "chat.astages.info.list_item": " - %s",
+  "chat.astages.info.no_stages": "No stages unlocked for player %s!",
+  "chat.astages.not_present": "Stages %s is not present in your stages",
+  "chat.astages.remove": "Stage %s removed successfully!",
+  "chat.astages.remove_all": "All stages removed successfully!",
+  "message.astages.attach": "You don't know how to attack with the %s.",
+  "message.astages.dimension": "You can't visit this dimension!",
+  "message.astages.drop": "You dropped the %s.",
+  "message.astages.mine": "You do not know how to mine with the %s.",
+  "message.astages.pickup": "You couldn't pick up the %s.",
+  "message.astages.place": "You couldn't place the %s.",
+  "message.astages.screen": "You can't open this menu!",
+  "message.astages.use": "You don't know how to use the %s.",
+  "title.astages.add": "%s unlocked!",
+  "tooltip.astages.hidden_name": "Unfamiliar Item",
+  "tooltip.astages.item_description": "This item has been staged to [%s]",
+  "tooltip.astages.jade_integration.block": "Unfamiliar Block",
+  "tooltip.astages.jade_integration.item": "Unfamiliar Item"
+}
+```
+
 ## Commands
-All commands provided utilities for developers to easily check/add/remove stages from player. \
-Add stage to player: `/astages add <player> <stage>` \
-Remove stage to player: `/astages remove <player> <stage>` \
-Remove all stage to player: `/astages remove_all <player>` \
-Get all stages for player: `/astages info <player>`
+All commands provided utilities for developers to easily check/add/remove stages from player.
+```js
+// Add stage to player:
+'/astages add <player> <stage>'
+@Since("0.5.0") '/astages add <player> <stage> <silentChat> <silentTitle>'
+
+// Remove stage to player: 
+'/astages remove <player> <stage>'
+@Since("0.5.0") '/astages remove <player> <stage> <silentChat> <silentTitle>'
+
+// Remove all stage to player: 
+'/astages remove_all <player>'
+@Since("0.5.0") '/astages remove_all <player> <silentChat> <silentTitle>'
+
+// Get all stages for player: 
+'/astages info <player>'
+@Since("0.5.0") '/astages info' // get stages for player who perform the command.
+```
 
 ## Basic Concepts
 
