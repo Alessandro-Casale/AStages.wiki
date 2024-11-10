@@ -86,6 +86,8 @@ AStages.getRestrictionById(type, id)
 AStages.getRestrictionById("item", "astages/item")
 AStages.getRestrictionById("mob", "astages/mob")
 AStages.getRestrictionById("dimension", "astages/dimension")
+AStages.getRestrictionById("screen", "astages/screen")
+AStages.getRestrictionById("ore", "astages/ore")
 ```
 
 ### `AStages#addRestrictionFor...`
@@ -95,6 +97,7 @@ To add a restriction, use the `AStages#addRestrictionFor...` method. Below is an
 ```js
 // Generic Function
 AStages.addRestrictionForItem(id, stage, item, item, item, ...)
+AStages.addRestrictionForTag(id, stage, tag)
 AStages.addRestrictionForPredicate(id, stage, predicate)
 AStages.addRestrictionForMod(id, stage, modId)
 AStages.addRestrictionForDimension(id, stage, dimension)
@@ -104,8 +107,9 @@ AStages.addRestrictionForOre(id, stage, original, replacement)
 
 // Example
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
-AStages.addRestrictionForPredicate("astages/item2", "stage_item", stack => stack.is("minecraft:oak_planks"))
-AStages.addRestrictionForMod("astages/item3", "stage_item", "minecraft")
+AStages.addRestrictionForTag("astages/item2", "stage_item", "forge:ingots/iron")
+AStages.addRestrictionForPredicate("astages/item3", "stage_item", stack => stack.is("minecraft:oak_planks"))
+AStages.addRestrictionForMod("astages/item4", "stage_item", "minecraft")
 AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
 AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:furnace")
