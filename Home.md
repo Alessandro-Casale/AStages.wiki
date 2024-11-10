@@ -54,6 +54,21 @@ One of main features of this mod is the possibility to customize almost everythi
 }
 ```
 
+With KubeJS you can also create custom looks for stages!
+
+```js
+ServerEvents.loaded(() => {
+    AStages.customizeStage('stage_tag')
+        .setAddTitle('CUSTOM ADD!')
+        .setAddSubTitle('with add subtitle')
+        .setRemoveTitle('CUSTOM REMOVE!')
+        .setRemoveSubTitle('with remove subtitle')
+        .setFadeIn(20)
+        .setFadeOut(20)
+        .setStay(60)
+})
+```
+
 ## Commands
 All commands provided utilities for developers to easily check/add/remove stages from player.
 ```js
