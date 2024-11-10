@@ -113,6 +113,9 @@ The mod loads restrictions during server startup. The main class, `AStages`, pro
 
 This section provides practical examples for using the methods in the `AStages` class.
 
+<details>
+<summary>AStageEvents#added: triggered when a stage was added</summary>
+
 ### `AStageEvents#added`
 
 Fired when a stage was added to a player. Below is an example of its usage:
@@ -127,6 +130,10 @@ AStageEvents.added('stage_name', event => {
     event.player.tell("Added stage_name")
 })
 ```
+</details>
+
+<details>
+<summary>AStageEvents#removed: triggered when a stage was removed</summary>
 
 ### `AStageEvents#removed`
 
@@ -134,14 +141,18 @@ Fired when a stage was removed to a player. Below is an example of its usage:
 
 ```js
 AStageEvents.removed(event => {
-    event.player.tell("Added " + event.getStage())
+event.player.tell("Added " + event.getStage())
 })
 
 // You can specify what stage listen to
 AStageEvents.removed('stage_name', event => {
-    event.player.tell("Added stage_name")
+event.player.tell("Added stage_name")
 })
 ```
+</details>
+
+<details>
+<summary>AStages#getRestrictionById: get restrictions</summary>
 
 ### `AStages#getRestrictionById`
 
@@ -158,6 +169,10 @@ AStages.getRestrictionById("dimension", "astages/dimension")
 AStages.getRestrictionById("screen", "astages/screen")
 AStages.getRestrictionById("ore", "astages/ore")
 ```
+</details>
+
+<details>
+<summary>AStages#addRestrictionFor...: create restrictions</summary>
 
 ### `AStages#addRestrictionFor...`
 
@@ -184,6 +199,10 @@ AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:furnace")
 AStages.addRestrictionForOre("astages/ore", "stage_ore", Blocks.EMERALD_ORE.defaultBlockState(), Blocks.STONE.defaultBlockState())
 ```
+</details>
+
+<details>
+<summary>AItemRestriction Properties: set all properties for items</summary>
 
 ### `AItemRestriction Properties`
 
@@ -191,27 +210,31 @@ Summary of all item restriction properties that you can modify, with explanation
 
 ```js
 AStages.getRestrictionById("item", "astages/item")
-    .setPickUpDelay(60)
-    .setCanAttack(false)
-    .setCanBeStoredInInventory(false)
-    .setCanBeEquipped(false)
-    .setCanPickedUp(false)
-    .setHideTooltip(true) // Tooltip when mouse is hover an item
-    .setRenderItemName(false) // Item name above hotbar
-    .setHideInJEI(true) // If JEI/REI mod is installed
-    .setCanBePlaced(false)
-    @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory 
-    .setCanItemBeUsed(false) // Like lit fire with flint and steel
-    .setCanBeDig(true)
-    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
-    .setAttackMessage(stack => ...)
-    .setPickupMessage(stack => ...)
-    .setUsageMessage(stack => ...)
-    .setMineMessage(stack => ...)
-    .setPlaceMessage(stack => ...)
-    .setJadeItemMessage(stack => ...)
-    .setJadeBlockMessage(stack => ...)
+.setPickUpDelay(60)
+.setCanAttack(false)
+.setCanBeStoredInInventory(false)
+.setCanBeEquipped(false)
+.setCanPickedUp(false)
+.setHideTooltip(true) // Tooltip when mouse is hover an item
+.setRenderItemName(false) // Item name above hotbar
+.setHideInJEI(true) // If JEI/REI mod is installed
+.setCanBePlaced(false)
+@Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory
+.setCanItemBeUsed(false) // Like lit fire with flint and steel
+.setCanBeDig(true)
+.setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
+.setAttackMessage(stack => ...)
+.setPickupMessage(stack => ...)
+.setUsageMessage(stack => ...)
+.setMineMessage(stack => ...)
+.setPlaceMessage(stack => ...)
+.setJadeItemMessage(stack => ...)
+.setJadeBlockMessage(stack => ...)
 ```
+</details>
+
+<details>
+<summary> ADimensionRestriction Properties: set all properties for dimensions</summary>
 
 ### `ADimensionRestriction Properties`
 
@@ -219,26 +242,7 @@ Summary of all dimension restriction properties that you can modify, with explan
 
 ```js
 AStages.getRestrictionById("dimension", "astages/dimension")
-    .setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
-    .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
+.setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
+.setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
 ```
-
-### `AMobRestriction Properties`
-
-Summary of all mob restriction properties that you can modify, with explanation. Below is an example of default values:
-
-```js
-AStages.getRestrictionById("mob", "astages/mob")
-    .setDisableSpawner(true) // Prevent mob from spawning from spawners
-    .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
-    .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
-```
-
-### `AScreenRestriction Properties`
-
-Summary of all screen restriction properties that you can modify, with explanation. Below is an example of default values:
-
-```js
-AStages.getRestrictionById("screen", "astages/screen")
-    .setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
-```
+</details>
