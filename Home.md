@@ -60,16 +60,24 @@ One of main features of this mod is the possibility to customize almost everythi
 With KubeJS you can also create custom looks for stages! If you want to create custom styles, each method accept `Component`s as parameter.
 
 ```js
-ServerEvents.loaded(() => {
-    AStages.customizeStage('stage')
-        .setAddTitle('Stage unlocked!') // Default
-        .setAddSubTitle('with add subtitle') // Example
-        .setRemoveTitle('Stage removed!') // Example
-        .setRemoveSubTitle('with remove subtitle') // Example
-        .setFadeIn(20) // Default
-        .setFadeOut(20) // Default
-        .setStay(60) // Default
-})
+AStages.customizeStage('stage')
+    .setAddTitle('Stage unlocked!') // Default
+    .setAddSubTitle('with add subtitle') // Example
+    .setRemoveTitle('Stage removed!') // Example
+    .setRemoveSubTitle('with remove subtitle') // Example
+    .setFadeIn(20) // Default
+    .setFadeOut(20) // Default
+    .setStay(60) // Default
+```
+
+There are also some properties that you can set in the `config` file `stages-common.toml`. The file appears like this one:
+
+```toml
+#Enable or disable if mod show a title for each stage add to a player
+"Enable Titles" = true
+#If previous setting is enabled, set the color of the title that appears
+#Allowed Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE, OBFUSCATED, BOLD, STRIKETHROUGH, UNDERLINE, ITALIC, RESET
+"Title color" = "RED"
 ```
 
 ## Commands
