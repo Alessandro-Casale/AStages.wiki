@@ -210,26 +210,26 @@ Summary of all item restriction properties that you can modify, with explanation
 
 ```js
 AStages.getRestrictionById("item", "astages/item")
-.setPickUpDelay(60)
-.setCanAttack(false)
-.setCanBeStoredInInventory(false)
-.setCanBeEquipped(false)
-.setCanPickedUp(false)
-.setHideTooltip(true) // Tooltip when mouse is hover an item
-.setRenderItemName(false) // Item name above hotbar
-.setHideInJEI(true) // If JEI/REI mod is installed
-.setCanBePlaced(false)
-@Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory
-.setCanItemBeUsed(false) // Like lit fire with flint and steel
-.setCanBeDig(true)
-.setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
-.setAttackMessage(stack => ...)
-.setPickupMessage(stack => ...)
-.setUsageMessage(stack => ...)
-.setMineMessage(stack => ...)
-.setPlaceMessage(stack => ...)
-.setJadeItemMessage(stack => ...)
-.setJadeBlockMessage(stack => ...)
+    .setPickUpDelay(60)
+    .setCanAttack(false)
+    .setCanBeStoredInInventory(false)
+    .setCanBeEquipped(false)
+    .setCanPickedUp(false)
+    .setHideTooltip(true) // Tooltip when mouse is hover an item
+    .setRenderItemName(false) // Item name above hotbar
+    .setHideInJEI(true) // If JEI/REI mod is installed
+    .setCanBePlaced(false)
+    @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory
+    .setCanItemBeUsed(false) // Like lit fire with flint and steel
+    .setCanBeDig(true)
+    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
+    .setAttackMessage(stack => ...)
+    .setPickupMessage(stack => ...)
+    .setUsageMessage(stack => ...)
+    .setMineMessage(stack => ...)
+    .setPlaceMessage(stack => ...)
+    .setJadeItemMessage(stack => ...)
+    .setJadeBlockMessage(stack => ...)
 ```
 </details>
 
@@ -242,8 +242,8 @@ Summary of all dimension restriction properties that you can modify, with explan
 
 ```js
 AStages.getRestrictionById("dimension", "astages/dimension")
-.setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
-.setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
+    .setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
+    .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
 ```
 </details>
 
@@ -256,9 +256,9 @@ Summary of all mob restriction properties that you can modify, with explanation.
 
 ```js
 AStages.getRestrictionById("mob", "astages/mob")
-.setDisableSpawner(true) // Prevent mob from spawning from spawners
-.setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
-.setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
+    .setDisableSpawner(true) // Prevent mob from spawning from spawners
+    .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
+    .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
 ```
 </details>
 
@@ -271,6 +271,6 @@ Summary of all screen restriction properties that you can modify, with explanati
 
 ```js
 AStages.getRestrictionById("screen", "astages/screen")
-.setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
+    .setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
 ```
 </details>
