@@ -9,7 +9,7 @@ This mod introduces a new system for creating and managing player stages within 
 > All tests were made in `ServerEvents#loaded` event to ensure restrictions were loaded only on server startup. If you find any issue, please, write the problem in the issue page!
 
 > [!NOTE]
-> You don't need to set all properties for each restriction: the only modification could be done only when you want to change default values!
+> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
 ## Key Features
 
