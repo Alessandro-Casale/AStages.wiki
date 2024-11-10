@@ -246,3 +246,31 @@ AStages.getRestrictionById("dimension", "astages/dimension")
 .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
 ```
 </details>
+
+<details>
+<summary> AMobRestriction Properties: set all properties for mobs</summary>
+
+### `AMobRestriction Properties`
+
+Summary of all mob restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("mob", "astages/mob")
+.setDisableSpawner(true) // Prevent mob from spawning from spawners
+.setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
+.setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
+```
+</details>
+
+<details>
+<summary> AScreenRestriction Properties: set all properties for menus</summary>
+
+### `AScreenRestriction Properties`
+
+Summary of all screen restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("screen", "astages/screen")
+.setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
+```
+</details>
