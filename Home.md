@@ -29,6 +29,9 @@ This mod is ideal for modpack creators and server admins looking to create struc
 > Lot of informations about customization only work for versions above 0.5.0!
 
 One of main features of this mod is the possibility to customize almost everything developer wants! Let's take a look at the `lang` file. Those above are all properties that you could override for creating different and fantastic ways to let the player know all his progress!
+
+> [!WARNING]
+> Changes below affect every message in the game! If you want to modify titles for a particular stage see the paragraph below or if you want to change a restriction message see the proper restriction type properties.
 ```json
 {
   "chat.astages.add": "Stage %s added successfully!",
@@ -54,18 +57,18 @@ One of main features of this mod is the possibility to customize almost everythi
 }
 ```
 
-With KubeJS you can also create custom looks for stages!
+With KubeJS you can also create custom looks for stages! If you want to create custom styles, each method accept `Component`s as parameter.
 
 ```js
 ServerEvents.loaded(() => {
-    AStages.customizeStage('stage_tag')
-        .setAddTitle('CUSTOM ADD!')
-        .setAddSubTitle('with add subtitle')
-        .setRemoveTitle('CUSTOM REMOVE!')
-        .setRemoveSubTitle('with remove subtitle')
-        .setFadeIn(20)
-        .setFadeOut(20)
-        .setStay(60)
+    AStages.customizeStage('stage')
+        .setAddTitle('Stage unlocked!') // Default
+        .setAddSubTitle('with add subtitle') // Example
+        .setRemoveTitle('Stage removed!') // Example
+        .setRemoveSubTitle('with remove subtitle') // Example
+        .setFadeIn(20) // Default
+        .setFadeOut(20) // Default
+        .setStay(60) // Default
 })
 ```
 
