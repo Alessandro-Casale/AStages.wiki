@@ -41,13 +41,17 @@ One of main features of this mod is the possibility to customize almost everythi
   "chat.astages.not_present": "Stages %s is not present in your stages",
   "chat.astages.remove": "Stage %s removed successfully!",
   "chat.astages.remove_all": "All stages removed successfully!",
+  "config.jade.plugin_astages.block_component_provider": "astages", // if you don't know what you're doing, you probably don't want to change this property :)
   "message.astages.attach": "You don't know how to attack with the %s.",
+  "message.astages.breed": "You can't breed %s!",
   "message.astages.dimension": "You can't visit this dimension!",
   "message.astages.drop": "You dropped the %s.",
   "message.astages.mine": "You do not know how to mine with the %s.",
+  "message.astages.mount": "You can't mount %s!",
   "message.astages.pickup": "You couldn't pick up the %s.",
   "message.astages.place": "You couldn't place the %s.",
   "message.astages.screen": "You can't open this menu!",
+  "message.astages.tame": "You can't tame %s!",
   "message.astages.use": "You don't know how to use the %s.",
   "title.astages.add": "%s unlocked!",
   "tooltip.astages.hidden_name": "Unfamiliar Item",
@@ -234,7 +238,7 @@ AStages.getRestrictionById("item", "astages/item")
 </details>
 
 <details>
-<summary> ADimensionRestriction Properties: set all properties for dimensions</summary>
+<summary>ADimensionRestriction Properties: set all properties for dimensions</summary>
 
 ### `ADimensionRestriction Properties`
 
@@ -248,7 +252,7 @@ AStages.getRestrictionById("dimension", "astages/dimension")
 </details>
 
 <details>
-<summary> AMobRestriction Properties: set all properties for mobs</summary>
+<summary>AMobRestriction Properties: set all properties for mobs</summary>
 
 ### `AMobRestriction Properties`
 
@@ -263,7 +267,7 @@ AStages.getRestrictionById("mob", "astages/mob")
 </details>
 
 <details>
-<summary> AScreenRestriction Properties: set all properties for menus</summary>
+<summary>AScreenRestriction Properties: set all properties for menus</summary>
 
 ### `AScreenRestriction Properties`
 
@@ -272,5 +276,23 @@ Summary of all screen restriction properties that you can modify, with explanati
 ```js
 AStages.getRestrictionById("screen", "astages/screen")
     .setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
+```
+</details>
+
+<details>
+<summary>APetRestriction Properties: set all properties for pets/animals</summary>
+
+### `APetRestriction Properties`
+
+Summary of all screen restriction properties that you can modify, with explanation. Below is an example of default values:
+
+```js
+AStages.getRestrictionById("pet", "astages/pet")
+    .setTamable(false)
+    .setBreedable(false)
+    .setMountable(false)
+    .setTameMessage(entity => Component.literal("Custom message for entity ").append(entity).withStyle("green"))
+    .setBreedMessage(entity => ...)
+    .setMountMessage(entity => ...)
 ```
 </details>
