@@ -6,7 +6,7 @@ Welcome to the AStages wiki!
 This mod introduces a new system for creating and managing player stages within Minecraft (Concept highly inspired to GameStages mods). It allows server admins and modpack developers to set up custom progression stages, restricting access to certain items, mods, and dimensions based on the player’s current stage.
 
 > [!CAUTION]
-> After 0.6.0 update, you can handle reloading with command `/reload` safely. Before that version, restrictions can't be correctly updated! See reloading section for an example: [Reloading](https://github.com/Alessandro-Casale/AStages/wiki#reloading-section).
+> After 0.6.0 update, you can handle reloading with command `/reload` safely. Before that version, restrictions can't be correctly updated! See reloading section down below for an example: [Reloading](https://github.com/Alessandro-Casale/AStages/wiki#reloading-section).
 
 > [!WARNING]
 > All tests were made in `ServerEvents#loaded` event to ensure restrictions were loaded only on server startup. If you find any issue, please, write the problem in the issue page!
