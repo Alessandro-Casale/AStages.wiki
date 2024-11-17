@@ -77,7 +77,7 @@ AStages.customizeStage('stage')
     .setStay(60) // Default
 ```
 
-There are also some properties that you can set in the `config` file `stages-common.toml`. The file appears like this one:
+There are also some properties that you can set in the `config` file `astages-common.toml`. The file appears like this one:
 
 ```toml
 #Enable or disable if mod show a title for each stage add to a player
