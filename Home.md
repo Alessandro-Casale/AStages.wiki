@@ -5,6 +5,9 @@ Welcome to the AStages wiki!
 
 This mod introduces a new system for creating and managing player stages within Minecraft (Concept highly inspired to GameStages mods). It allows server admins and modpack developers to set up custom progression stages, restricting access to certain items, mods, and dimensions based on the player’s current stage.
 
+> [!CAUTION]
+> After 0.6.0 update, you can handle reloading with command `/reload` safely. Before that version, restrictions can't be correctly updated! See reloading section for an example: [Reloading]().
+
 > [!WARNING]
 > All tests were made in `ServerEvents#loaded` event to ensure restrictions were loaded only on server startup. If you find any issue, please, write the problem in the issue page!
 
@@ -116,6 +119,21 @@ The mod loads restrictions during server startup. The main class, `AStages`, pro
 ## Practical Examples
 
 This section provides practical examples for using the methods in the `AStages` class.
+
+<details>
+<summary>Reloading section: reload script without restarting the game!</summary>
+
+### `Reloading section`
+
+You can easily add support for reloading with KubeJS server scripts by simply unwrap methods in any event. KubeJS automatically read the file again:
+
+```js
+// Without events! Only in a server script file!
+AStages.addRestrictionForItem(...)
+AStages.addRestrictionForOre(...)
+AStages.addRestrictionForArmor(...)
+```
+</details>
 
 <details>
 <summary>AStageEvents#added: triggered when a stage was added</summary>
