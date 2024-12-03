@@ -4,13 +4,12 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉  
 
 
+<details>
+<summary>[0.6.0] - 2024-12-04</summary>
+
 ## [0.6.0] - 2024-12-04
 ### Added
-- **Feature X**: Description of the newly added feature.
-- **Feature Y**: Another awesome addition.
-
-### Fixed
-- **Bug Z**: Brief description of the issue and how it was resolved.
-
-### Changed
-- **Behavior A**: Explanation of changes to existing functionality.
+- **Complete server compatibility**: items, ores and recipes are now synchronized with clients to support the amazing world of community servers.
+- **Introduced Recipe restrictions**: a brand new way to lock recipes by their id. (For now only smelting, mod support with addons!)
+- **Added In Control! integration**: self explanatory, maybe?!
+</details>
