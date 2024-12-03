@@ -190,6 +190,8 @@ AStages.getRestrictionById("mob", "astages/mob")
 AStages.getRestrictionById("dimension", "astages/dimension")
 AStages.getRestrictionById("screen", "astages/screen")
 AStages.getRestrictionById("ore", "astages/ore")
+AStages.getRestrictionById("pet", "astages/pet")
+AStages.getRestrictionById("recipe", "astages/recipe")
 ```
 </details>
 
