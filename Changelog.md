@@ -12,4 +12,5 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Complete server compatibility**: items, ores and recipes are now synchronized with clients to support the amazing world of community servers.
 - **Introduced Recipe restrictions**: a brand new way to lock recipes by their id. (For now only smelting, mod support with addons!)
 - **Added In Control! integration**: self explanatory, maybe?!
+- **Add restrictions with commands**: a new way to add recipe via commands. (Not tested entirely)
 </details>
