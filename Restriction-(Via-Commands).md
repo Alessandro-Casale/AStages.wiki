@@ -8,3 +8,24 @@ I'm excited to introduce a new **Command-Based Restrictions System** to the mod!
 - **Flexibility:** Fine-tune item, mod, and dimension access directly in-game.
 - **Real-Time Updates:** Changes take effect immediately, without restarting the server.
 
+### Examples:
+```js
+// All information down below can be done only on versions equals or above 0.6.0
+// I think commands are self-explanatory, don't they?
+
+// In general, this is the command:
+'/astages restrict <id> <stage> <type> <arg1> <arg2> ...'
+
+// In more specific cases are:
+'/astages restrict <id> <stage> armor <item>'
+'/astages restrict <id> <stage> biome <biome>' @NotYetImplemented
+'/astages restrict <id> <stage> dimension <dimension>'
+'/astages restrict <id> <stage> gui <gui>'
+'/astages restrict <id> <stage> item <item>'
+'/astages restrict <id> <stage> mod <modId>'
+'/astages restrict <id> <stage> mount <mob>'
+'/astages restrict <id> <stage> ore <block>'
+'/astages restrict <id> <stage> recipe <recipeId>'
+'/astages restrict <id> <stage> structure <structure>'
+'/astages restrict <id> <stage> tame <mob>'
+```
