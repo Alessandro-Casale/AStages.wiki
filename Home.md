@@ -115,6 +115,9 @@ The mod loads restrictions during server startup. The main class, `AStages`, pro
 
 ## Practical Examples
 
+> [!TIP]
+> To define in a more precise way some restriction, you can use ACompareCondition enum provided by AStages to lock, for instance, the wheat only if its growth level is under 4. ACompareCondition could be: "equal", "less", "less_equal", "great", "great_equal".
+
 This section provides practical examples for using the methods in the `AStages` class.
 
 <details>
@@ -194,9 +197,6 @@ AStages.getRestrictionById("recipe", "astages/recipe")
 
 <details>
 <summary>AStages#addRestrictionFor...: create restrictions</summary>
-
-> [!TIP]
-> To define in a more precise way some restriction, you can use ACompareCondition enum provided by AStages to lock, for instance, the wheat only if its growth level is under 4. ACompareCondition could be: "equal", "less", "less_equal", "great", "great_equal".
 
 ### `AStages#addRestrictionFor...`
 
