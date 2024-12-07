@@ -4,3 +4,6 @@ Documentation:
 
 1. [Changelogs](https://github.com/Alessandro-Casale/AStages/wiki/Changelog)  
 	Changelogs since 0.6.0 version!
+
+1. [Restriction (via commands)](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))
+        Brand new and intuitive way to add restriction!
