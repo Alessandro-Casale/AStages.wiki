@@ -18,5 +18,5 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Introduced Effect restrictions**: limit effects that player can have!
 
 ### Changes
-- **Moved Create recipe restriction to an addon**: [AStagesCreate]()
+- **Moved Create recipe restriction to an addon**: [AStagesCreate]() (Mod under approval)
 </details>
