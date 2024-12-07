@@ -5,9 +5,9 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 
 
 <details>
-<summary>[0.6.0] - 2024-12-04</summary>
+<summary>[0.6.0] - 2024-12-07</summary>
 
-## [0.6.0] - 2024-12-04
+## [0.6.0] - 2024-12-07
 ### Added
 - **Complete server compatibility**: items, ores and recipes are now synchronized with clients to support the amazing world of community servers.
 - **Introduced Recipe restrictions**: a brand new way to lock recipes by their id. (For now only smelting, mod support with addons!)
