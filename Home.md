@@ -8,9 +8,6 @@ This mod introduces a new system for creating and managing player stages within 
 > [!CAUTION]
 > After 0.6.0 update, you can handle reloading with command `/reload` safely. Before that version, restrictions can't be correctly updated! See reloading section down below for an example: [Reloading](https://github.com/Alessandro-Casale/AStages/wiki#practical-examples).
 
-> [!WARNING]
-> All tests were made in `ServerEvents#loaded` event to ensure restrictions were loaded only on server startup. If you find any issue, please, write the problem in the issue page!
-
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
