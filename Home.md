@@ -195,6 +195,9 @@ AStages.getRestrictionById("recipe", "astages/recipe")
 <details>
 <summary>AStages#addRestrictionFor...: create restrictions</summary>
 
+> [!TIP]
+> To define in a more precise way some restriction, you can use ACompareCondition enum provided by AStages to lock, for instance, the wheat only if its growth level is under 4. ACompareCondition could be: "equal", "less", "less_equal", "great", "great_equal".
+
 ### `AStages#addRestrictionFor...`
 
 To add a restriction, use the `AStages#addRestrictionFor...` method. Below is an example of how to add a restriction by its ID and modify its properties:
