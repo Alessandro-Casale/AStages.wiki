@@ -211,6 +211,10 @@ AStages.addRestrictionForMob(id, stage, mob)
 AStages.addRestrictionForScreen(id, stage, menuType)
 AStages.addRestrictionForOre(id, stage, original, replacement)
 AStages.addRestrictionForRecipe(id, stage, recipeType, recipeId)
+AStages.addRestrictionForCrop(id, stage, cropBlock)
+AStages.addRestrictionForCrop(id, stage, cropBlock, compareCondition, age)
+AStages.addRestrictionForStructure(id, stage, structure)
+AStages.addRestrictionForEffect(id, stage, effect)
 
 // Example
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
@@ -222,7 +226,11 @@ AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "mine
 AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:furnace")
 AStages.addRestrictionForOre("astages/ore", "stage_ore", Blocks.EMERALD_ORE.defaultBlockState(), Blocks.STONE.defaultBlockState())
-AStages.addRestrictionForRecipe('astages/recipe', 'stage_recipe', 'minecraft:smelting', 'minecraft:charcoal')
+AStages.addRestrictionForRecipe("astages/recipe", "stage_recipe", "minecraft:smelting", "minecraft:charcoal")
+AStages.addRestrictionForCrop("astages/crop1", "stage_crop", "minecraft:wheat")
+AStages.addRestrictionForCrop("astages/crop2", "stage_crop", "minecraft:wheat", "less", 4)
+AStages.addRestrictionForStructure("astages/structure", "stage_structure", "minecraft:pillager_outpost")
+AStages.addRestrictionForEffect("astages/effect", "stage_effect", "minecraft:levitation")
 ```
 </details>
 
