@@ -16,8 +16,8 @@ Several addons are under development! Already done are:
 - KubeJS support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - JEI/REI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- Mekanism recipes support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod). // To be moved to an addon
-- Botania recipes support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod). // To be moved to an addon
+- Mekanism recipes support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod). (To be moved to an addon)
+- Botania recipes support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod). (To be moved to an addon)
 - Create recipes support: [AStagesCreate](https://www.curseforge.com/minecraft/mc-mods/astages-create) (addon).
 
 ## Key Features
