@@ -18,5 +18,5 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Introduced Effect restrictions**: limit effects that player can have!
 
 ### Changes
-- **Moved Create recipe restriction to an addon**: [AStagesCreate]() (Mod under approval)
+- **Moved Create recipe restriction to an addon**: [AStagesCreate](I'm excited to annouce the first addon for AStages: [AStagesCreate](https://www.curseforge.com/minecraft/mc-mods/astages-create) for compatibility between these two mods!) (Mod under approval)
 </details>
