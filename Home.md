@@ -11,6 +11,13 @@ This mod introduces a new system for creating and managing player stages within 
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
+## Addons
+Several addons are under development! Already done are:
+- KubeJS support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- JEI/REI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- Create recipes support: [AStagesCreate](https://www.curseforge.com/minecraft/mc-mods/astages-create) (addon).
+
 ## Key Features
 
 - **Custom Player Stages**: Define and manage stages that players can unlock through progression.
