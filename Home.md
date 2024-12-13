@@ -1,7 +1,7 @@
 
 Welcome to the AStages wiki!
 
-## AStages mod is OUT!
+# AStages mod is OUT!
 
 This mod introduces a new system for creating and managing player stages within Minecraft (Concept highly inspired to GameStages mods). It allows server admins and modpack developers to set up custom progression stages, restricting access to certain items, mods, and dimensions based on the player’s current stage.
 
