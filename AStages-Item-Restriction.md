@@ -6,7 +6,6 @@ Item Restrictions allow you to control the usage, placing, or possession of spec
 ---
 
 ## Methods
-
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
 | `AStages.addRestrictionForItem(id, stage, items...)`    | Create and add generic item restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`items`: variadic parameter of items. | AItemRestriction |
@@ -18,6 +17,8 @@ Item Restrictions allow you to control the usage, placing, or possession of spec
 ---
 
 ## Examples
+
+### Basic Usage
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
@@ -26,4 +27,30 @@ AStages.addRestrictionForArmor("astages/item3", "stage_item", "diamond_chestplat
 AStages.addRestrictionForPredicate("astages/item4", "stage_item", stack => stack.is("minecraft:oak_planks"))
 AStages.addRestrictionForMod("astages/item5", "stage_item", "minecraft")
 AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", ["oak_log", "oak_planks"]) // Ignored: all items NOT included in the restriction!
+```
+
+### Properties
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
+    .setPickUpDelay(60)
+    .setCanAttack(false)
+    .setCanBeStoredInInventory(false)
+    .setCanBeEquipped(false)
+    .setCanPickedUp(false)
+    .setHideTooltip(true) // Tooltip when mouse is hover an item
+    .setRenderItemName(false) // Item name above hotbar
+    .setHideInJEI(true) // If JEI/REI mod is installed
+    .setCanBePlaced(false)
+    @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory
+    .setCanItemBeUsed(false) // Like lit fire with flint and steel
+    .setCanBeDig(true)
+    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
+    .setAttackMessage(stack => ...)
+    .setPickupMessage(stack => ...)
+    .setUsageMessage(stack => ...)
+    .setMineMessage(stack => ...)
+    .setPlaceMessage(stack => ...)
+    .setJadeItemMessage(stack => ...)
+    .setJadeBlockMessage(stack => ...)
 ```
