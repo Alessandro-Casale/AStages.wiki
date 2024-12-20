@@ -26,7 +26,7 @@ AStages.addRestrictionForTag("astages/item2", "stage_item", "forge:ingots/iron")
 AStages.addRestrictionForArmor("astages/item3", "stage_item", "diamond_chestplate")
 AStages.addRestrictionForPredicate("astages/item4", "stage_item", stack => stack.is("minecraft:oak_planks"))
 AStages.addRestrictionForMod("astages/item5", "stage_item", "minecraft")
-AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", ["oak_log", "oak_planks"]) // Ignored: all items NOT included in the restriction!
+AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", "oak_log", "oak_planks") // Ignored: all items NOT included in the restriction!
 ```
 
 ### Properties
