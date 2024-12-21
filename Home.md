@@ -249,38 +249,6 @@ AStages.addRestrictionForEffect("astages/effect", "stage_effect", "minecraft:lev
 </details>
 
 <details>
-<summary>AItemRestriction Properties: set all properties for items</summary>
-
-### `AItemRestriction Properties`
-
-Summary of all item restriction properties that you can modify, with explanation. Below is an example of default values:
-
-```js
-AStages.getRestrictionById("item", "astages/item")
-    .setPickUpDelay(60)
-    .setCanAttack(false)
-    .setCanBeStoredInInventory(false)
-    .setCanBeEquipped(false)
-    .setCanPickedUp(false)
-    .setHideTooltip(true) // Tooltip when mouse is hover an item
-    .setRenderItemName(false) // Item name above hotbar
-    .setHideInJEI(true) // If JEI/REI mod is installed
-    .setCanBePlaced(false)
-    @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory
-    .setCanItemBeUsed(false) // Like lit fire with flint and steel
-    .setCanBeDig(true)
-    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
-    .setAttackMessage(stack => ...)
-    .setPickupMessage(stack => ...)
-    .setUsageMessage(stack => ...)
-    .setMineMessage(stack => ...)
-    .setPlaceMessage(stack => ...)
-    .setJadeItemMessage(stack => ...)
-    .setJadeBlockMessage(stack => ...)
-```
-</details>
-
-<details>
 <summary>ADimensionRestriction Properties: set all properties for dimensions</summary>
 
 ### `ADimensionRestriction Properties`
