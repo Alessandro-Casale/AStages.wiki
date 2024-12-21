@@ -30,6 +30,9 @@ AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", "oak_lo
 ```
 
 ### Properties
+> [!NOTE]
+> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
+
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
