@@ -4,7 +4,7 @@ Documentation:
 
 1. Restrictions  
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
-        - Dimension   
+        - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
         - Recipe   
         - Ore   
         - Effect   
