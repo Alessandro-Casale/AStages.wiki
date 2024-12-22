@@ -5,6 +5,7 @@ Documentation:
 1. Restrictions  
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
+        - Mob   
         - Recipe   
         - Ore   
         - Effect   
