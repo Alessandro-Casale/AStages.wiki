@@ -25,7 +25,7 @@ AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "mine
 
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
-AStages.getRestrictionById("dimension", "astages/dimension")
+AStages.addRestrictionForDimension("dimension", "astages/dimension")
     .setBidirectional(false) // UNDER DEVELOPMENT: restrict go and come from and to dimension restricted
     .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
 ```
