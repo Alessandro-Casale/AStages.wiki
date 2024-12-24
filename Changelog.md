@@ -3,9 +3,23 @@
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
 I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉  
 
+<details>
+<summary>[0.6.1] - 2024-12-24</summary>
+
+## [0.6.1] - 2024-12-24
+### Added
+- **Added properties for Structure restriction**: structure restriction now has properties like any other type to ensure better customisation.
+
+### Changes
+- **Moved Mekanism recipe restriction to an addon**: I'm excited to annouce the second addon for AStages: AStagesMekanism for compatibility between these two mods! (Mod under approval)
+</details>
+
+### Technical
+- **Solved bug**: solved a bug that prevent from disappearing message after block destroying. [Issue #5](https://github.com/Alessandro-Casale/AStages/issues/5)
+- **Solved bug**: solved a bug that doesn't synchronise changes to the client after placing a block restricted.
 
 <details>
-<summary>[0.6.0] - 2024-12-07</summary>
+<summary>[0.6.0] - 2024-12-24</summary>
 
 ## [0.6.0] - 2024-12-07
 ### Added
@@ -18,5 +32,5 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Introduced Effect restrictions**: limit effects that player can have!
 
 ### Changes
-- **Moved Create recipe restriction to an addon**: [AStagesCreate](I'm excited to annouce the first addon for AStages: [AStagesCreate](https://www.curseforge.com/minecraft/mc-mods/astages-create) for compatibility between these two mods!) (Mod under approval)
+- **Moved Create recipe restriction to an addon**: I'm excited to annouce the first addon for AStages: [AStagesCreate](https://www.curseforge.com/minecraft/mc-mods/astages-create) for compatibility between these two mods!
 </details>
