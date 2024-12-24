@@ -17,7 +17,7 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Solved bug**: solved a bug that prevent from disappearing message after block destroying. [Issue #5](https://github.com/Alessandro-Casale/AStages/issues/5)
 - **Solved bug**: solved a bug that doesn't synchronise changes to the client after placing a block restricted.
 
-HAPPY CHRISTMAS! 🎄🎅
+**HAPPY CHRISTMAS!** 🎄🎅
 </details>
 
 <details>
