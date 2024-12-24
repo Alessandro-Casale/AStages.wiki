@@ -12,11 +12,11 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 
 ### Changes
 - **Moved Mekanism recipe restriction to an addon**: I'm excited to annouce the second addon for AStages: AStagesMekanism for compatibility between these two mods! (Mod under approval)
-</details>
 
 ### Technical
 - **Solved bug**: solved a bug that prevent from disappearing message after block destroying. [Issue #5](https://github.com/Alessandro-Casale/AStages/issues/5)
 - **Solved bug**: solved a bug that doesn't synchronise changes to the client after placing a block restricted.
+</details>
 
 <details>
 <summary>[0.6.0] - 2024-12-24</summary>
