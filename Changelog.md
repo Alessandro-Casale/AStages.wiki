@@ -1,7 +1,27 @@
 # Changelog
 
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
-I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉  
+I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
+  
+<details>
+<summary>[0.6.2] - 2024-12-XX</summary>
+
+## [0.6.2] - 2024-12-XX
+### Added
+- **X**:
+
+### Changes
+- **Removed `canBlockBeUsed`**: completely removed `canBlockBeUsed` property/getter/setter from AItemRestriction.
+
+### Technical
+- **X**:
+
+**HAPPY CHRISTMAS!** 🎄🎅
+</details>
+
+
+
+
 
 <details>
 <summary>[0.6.1] - 2024-12-24</summary>
@@ -19,6 +39,10 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 
 **HAPPY CHRISTMAS!** 🎄🎅
 </details>
+
+
+
+
 
 <details>
 <summary>[0.6.0] - 2024-12-24</summary>
