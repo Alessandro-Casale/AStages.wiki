@@ -8,13 +8,15 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 
 ## [0.6.2] - 2024-12-XX
 ### Added
-- **X**:
+- **Enchant Restriction**: restrict enchanting table and anvil enchants thanks to this new restriction.
 
 ### Changes
 - **Removed `canBlockBeUsed`**: completely removed `canBlockBeUsed` property/getter/setter from AItemRestriction.
+- **Added `canItemBeRightClicked`**: added new `canItemBeRightClicked ` property/getter/setter in AItemRestriction.
+- **Added `canItemBeLeftClicked`**: added new `canItemBeLeftClicked ` property/getter/setter in AItemRestriction.
 
 ### Technical
-- **X**:
+- **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
 
 **HAPPY CHRISTMAS!** 🎄🎅
 </details>
@@ -45,7 +47,7 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 
 
 <details>
-<summary>[0.6.0] - 2024-12-24</summary>
+<summary>[0.6.0] - 2024-12-07</summary>
 
 ## [0.6.0] - 2024-12-07
 ### Added
