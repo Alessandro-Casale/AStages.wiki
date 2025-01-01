@@ -20,6 +20,7 @@ Remember that AStages mod adds support only for vanilla recipe types: for modded
 - **Added `canItemBeRightClicked`**: added new `canItemBeRightClicked ` property/getter/setter in AItemRestriction.
 - **Added `canItemBeLeftClicked`**: added new `canItemBeLeftClicked ` property/getter/setter in AItemRestriction.
 - **Rewriting of Structure Restriction**: see [wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction) for more info!
+- **Another Improvement for Item Restriction Inventory Checking**: now restrictions are checked only for the slot that effectively changes. (Not like ticking used in first versions or whole inventory checking until 0.6.1).
 
 ### Technical
 - **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
