@@ -36,9 +36,9 @@ AStages.addRestrictionForStructure("astages/structure", "stage_structure", "mine
     .setCanBlockBeBroken(false)
     .setMakeExplosionsAffectBlocks(false)
     .setMakeExplosionsAffectEntities(false)
-    .setAttackMessage(structure => Component.literal("Custom message for structure ").append(stack.getHoverName()).withStyle("green"))
+    .setAttackMessage(structure => Component.literal("Custom message for structure ").append(structure.getHoverName()).withStyle("green"))
     .setInteractMessage(structure => ...)
-    .setEnterMessage(structure => ...) @NotYetImplemented
+    .setEnterMessage(structure => ...)
     .setPlaceMessage(structure => ...)
     .setBreakMessage(structure => ...)
 ```
