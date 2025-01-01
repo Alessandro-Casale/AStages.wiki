@@ -9,6 +9,7 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 ## [0.6.2] - 2024-12-XX
 ### Added
 - **Enchant Restriction**: restrict enchanting table, anvil enchants and enchantments in player inventory thanks to this new restriction.
+- **Added Crafting Shaped and Shapeless Support**: added support for `minecraft:crafting` recipe type. Remember that AStages mod adds support only for vanilla recipe types: for modded ones check [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) mod by @Sixih.
 
 ### Changes
 - **Removed `canBlockBeUsed`**: completely removed `canBlockBeUsed` property/getter/setter from AItemRestriction.
