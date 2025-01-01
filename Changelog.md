@@ -4,9 +4,9 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
   
 <details>
-<summary>[0.7.0] - 2025-01-XX</summary>
+<summary>[0.7.0] - 2025-01-01</summary>
 
-## [0.7.0] - 2025-01-XX
+## [0.7.0] - 2025-01-01
 ### Added
 - **Enchant Restriction**: restrict enchanting table, anvil enchants and enchantments in player inventory thanks to this new restriction.
 - **Added Campfire Recipe Support**: added support for `minecraft:campfire_smoking` recipe type.
@@ -21,6 +21,7 @@ Remember that AStages mod adds support only for vanilla recipe types: for modded
 - **Added `canItemBeLeftClicked`**: added new `canItemBeLeftClicked ` property/getter/setter in AItemRestriction.
 - **Rewriting of Structure Restriction**: see [wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction) for more info!
 - **Another Improvement for Item Restriction Inventory Checking**: now restrictions are checked only for the slot that effectively changes. (Not like ticking used in first versions or whole inventory checking until 0.6.1).
+- **Structure Restriction via commands**: structure restriction via commands now works as intended.
 
 ### Technical
 - **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
