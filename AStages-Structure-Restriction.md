@@ -2,7 +2,7 @@
 
 ## Overview
 > [!CAUTION]
-> Everything written in this page can be referred only to versions above 0.6.2!
+> Everything written in this page can be referred only to versions above 0.7.0!
 
 Structure Restrictions allow you to control access to or interaction with specific structures within the game. This includes limiting entry, preventing interactions with blocks or entities within the structure, or restricting the explosion that can happen. These restrictions are useful for creating progression-based exploration, protecting important areas, or ensuring that specific structures are only accessible under certain conditions.
 
