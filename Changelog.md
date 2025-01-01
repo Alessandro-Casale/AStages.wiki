@@ -4,12 +4,16 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
   
 <details>
-<summary>[0.6.2] - 2024-12-XX</summary>
+<summary>[0.7.0] - 2025-01-XX</summary>
 
-## [0.6.2] - 2024-12-XX
+## [0.7.0] - 2025-01-XX
 ### Added
 - **Enchant Restriction**: restrict enchanting table, anvil enchants and enchantments in player inventory thanks to this new restriction.
-- **Added Crafting Shaped and Shapeless Support**: added support for `minecraft:crafting` recipe type. Remember that AStages mod adds support only for vanilla recipe types: for modded ones check [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) mod by @Sixih.
+- **Added Campfire Recipe Support**: added support for `minecraft:campfire_smoking` recipe type.
+- **Added Smithing Recipe Support**: added support for `minecraft:smithing` recipe type.
+- **Added Crafting Shaped and Shapeless Support**: added support for `minecraft:crafting` recipe type. 
+
+Remember that AStages mod adds support only for vanilla recipe types: for modded ones check [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) mod by @Sixih.
 
 ### Changes
 - **Removed `canBlockBeUsed`**: completely removed `canBlockBeUsed` property/getter/setter from AItemRestriction.
@@ -21,8 +25,6 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
 - **Solved bug**: solved a bug which made items disappear in player inventory after block placing.
 - **Solved bug**: solved a bug that prevented structure restrictions from reloading correctly.
-
-**HAPPY CHRISTMAS!** 🎄🎅
 </details>
 
 
