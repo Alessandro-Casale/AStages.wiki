@@ -18,6 +18,8 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 
 ### Technical
 - **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
+- **Solved bug**: solved a bug which made items disappear in player inventory after block placing.
+- **Solved bug**: solved a bug that prevented structure restrictions don't reload correctly.
 
 **HAPPY CHRISTMAS!** 🎄🎅
 </details>
