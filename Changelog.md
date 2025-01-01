@@ -14,7 +14,7 @@ I was too lazy to include all the previous versions (sorry!), but going forward,
 - **Removed `canBlockBeUsed`**: completely removed `canBlockBeUsed` property/getter/setter from AItemRestriction.
 - **Added `canItemBeRightClicked`**: added new `canItemBeRightClicked ` property/getter/setter in AItemRestriction.
 - **Added `canItemBeLeftClicked`**: added new `canItemBeLeftClicked ` property/getter/setter in AItemRestriction.
-- **Rewriting of Structure Restriction**: see wiki for more info!
+- **Rewriting of Structure Restriction**: see [wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction) for more info!
 
 ### Technical
 - **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
