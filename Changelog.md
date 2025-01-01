@@ -27,6 +27,8 @@ Remember that AStages mod adds support only for vanilla recipe types: for modded
 - **Solved bug**: solved a bug that doesn't show hidden tooltip of an item over hotbar.
 - **Solved bug**: solved a bug which made items disappear in player inventory after block placing.
 - **Solved bug**: solved a bug that prevented structure restrictions from reloading correctly.
+- **Solved bug**: solved a bug that doesn't transfer stages after death.
+- **Solved bug**: solved a bug that doesn't set the target of `/astages info` command correctly.
 </details>
 
 
