@@ -27,11 +27,11 @@ And now, here’s the same restriction in the new code format (v0.8.0):
 ```js
 // New Code Example (v0.8.0)
 AStages.addRestrictionForStructure("astages/structure", "stage_structure", "minecraft:pillager_outpost")
-    .setAttribute(Attributes.ATTACKING, true)
-    .setAttribute(Attributes.ENTERING, true)
-    .setAttribute(Attributes.GENERIC_INTERACTIONS, true)
-    .setAttribute(Attributes.BLOCK_PLACING, false)
-    .setAttribute(Attributes.BLOCK_BREAKING, false)
+    .set(Attributes.ATTACKING, true)
+    .set(Attributes.ENTERING, true)
+    .set(Attributes.GENERIC_INTERACTIONS, true)
+    .set(Attributes.BLOCK_PLACING, false)
+    .set(Attributes.BLOCK_BREAKING, false)
 ```
 
 The most noticeable difference is the method used to define restriction properties (properties are now called attributes): instead of creating hundreds of individual getters and setters, all restrictions are now managed through the single, unified method: `setAttribute(attribute, value)` and `getAttribute(attribute)`. This approach greatly simplifies the code and offers a consistent way to handle restrictions, reducing redundancy and improving maintainability.
