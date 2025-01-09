@@ -19,7 +19,19 @@ Mob Restrictions allow you to control interactions with specific mobs in the gam
 AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 ```
 
-### Properties
+### Properties (>= 0.8.0)
+> [!NOTE]
+> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
+
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForMob("mob", "astages/mob")
+    .set(Attributes.SPAWNER, false) // shortcut: .setDisableSpawner(true) Prevent mob from spawning from spawners
+    .set(Attributes.DIMENSION, "minecraft:the_nether") // shortcut: .setDimension("minecraft:the_nether") EXAMPLE: Disable spawning only in particular dimension
+    .set(Attributes.REPLACE, "minecraft:slime") // .setReplacing("minecraft:slime") EXAMPLE: replace mob spawning with another
+```
+
+### Properties (<= 0.8.0)
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
