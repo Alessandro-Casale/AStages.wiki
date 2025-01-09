@@ -1,7 +1,28 @@
 # Changelog
 
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
-I was too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
+I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
+
+<details>
+<summary>[0.8.0] - 2025-01-09</summary>
+
+## [0.8.0] - 2025-01-09
+### Changes
+- **Tons of changes done at the core of the mod**: please see the wiki for more info!
+- **`addRestrictionForArmor` method**: this method now supports multiple items through variadic parameter.
+
+### Technical
+- **Solved bug**: fixed a bug that did not allow the furnace status to be updated correctly.
+- **Solved bug**: solved a bug which didn't allow the correct updating of inventory/equipment item restriction properties.
+- **Solved bug**: fixed a bug which didn't re-render client world after script reloading.
+- **Solved bug**: solved a bug which didn't reload ore restrictions correctly.
+- **Solved bug**: fixed a bug which didn't correctly check player inventory when a different container was opened.
+- **Solved bug**: finally solved THE bug that didn't allow the correct copying of stages after death.
+</details>
+
+
+
+
   
 <details>
 <summary>[0.7.0] - 2025-01-01</summary>
