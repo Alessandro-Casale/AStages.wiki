@@ -29,7 +29,36 @@ AStages.addRestrictionForMod("astages/item5", "stage_item", "minecraft")
 AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", "oak_log", "oak_planks") // Ignored: all items NOT included in the restriction!
 ```
 
-### Properties
+### Properties (>= 0.8.0)
+> [!NOTE]
+> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
+
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
+    .setAttribute(Attributes.PICK_UP_DELAY, 60) // shortcut: .setPickUpDelay(60)
+    .setAttribute(Attributes.ATTACKING, false) // shortcut: .setCanAttack(false)
+    .setAttribute(Attributes.STORING_IN_INVENTORY, false) // shortcut: .setCanBeStoredInInventory(false)
+    .setAttribute(Attributes.EQUIPPING, false) // shortcut: .setCanBeEquipped(false)
+    .setAttribute(Attributes.PICKING_UP, false) // shortcut: .setCanPickedUp(false)
+    .setAttribute(Attributes.HIDING_TOOLTIP, true) // shortcut: .setHideTooltip(true)
+    .setAttribute(Attributes.RENDERING_NAME, false) // shortcut: .setRenderItemName(false)
+    .setAttribute(Attributes.HIDING_JEI, true) // shortcut: .setHideInJEI(true)
+    .setAttribute(Attributes.BLOCK_PLACING, false) // shortcut: .setCanBePlaced(false)
+    .setAttribute(Attributes.LEFT_CLICK_INTERACTIONS, false) // shortcut: .setCanItemBeLeftClicked(false)
+    .setAttribute(Attributes.RIGHT_CLICK_INTERACTIONS, false) // shortcut: .setCanItemBeRightClicked(false)
+    .setAttribute(Attributes.BLOCK_BREAKING, false) // shortcut: .setCanBeDig(true)
+    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
+    .setAttackMessage(stack => ...)
+    .setPickupMessage(stack => ...)
+    .setUsageMessage(stack => ...)
+    .setMineMessage(stack => ...)
+    .setPlaceMessage(stack => ...)
+    .setJadeItemMessage(stack => ...)
+    .setJadeBlockMessage(stack => ...)
+```
+
+### Properties (<= 0.7.0)
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
