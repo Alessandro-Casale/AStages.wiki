@@ -31,7 +31,7 @@ AStages.addRestrictionForMob("mob", "astages/mob")
     .set(Attributes.REPLACE, "minecraft:slime") // .setReplacing("minecraft:slime") EXAMPLE: replace mob spawning with another
 ```
 
-### Properties (<= 0.8.0)
+### Properties (<= 0.7.0)
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
