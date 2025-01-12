@@ -93,3 +93,19 @@ Remember that AStages mod adds support only for vanilla recipe types: for modded
 ### Changes
 - **Moved Create recipe restriction to an addon**: I'm excited to annouce the first addon for AStages: [AStagesCreate](https://www.curseforge.com/minecraft/mc-mods/astages-create) for compatibility between these two mods!
 </details>
+
+
+
+<details>
+<summary>PlaceHolder: [Version] - YYYY-MM-DD</summary>
+
+## [Version] - YYYY-MM-DD
+### Added
+- **Added**: description.
+
+### Changes
+- **Changed**: description.
+
+### Technical
+- **Solved bug**: description.
+</details>
