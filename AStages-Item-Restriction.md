@@ -29,7 +29,7 @@ AStages.addRestrictionForMod("astages/item5", "stage_item", "minecraft")
 AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", "oak_log", "oak_planks") // Ignored: all items NOT included in the restriction!
 ```
 
-### Properties (>= 0.8.0)
+### Properties (>= 0.8.0 DEPRECATED!)
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
