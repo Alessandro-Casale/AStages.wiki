@@ -13,6 +13,7 @@ Documentation:
         - Pet   
         - [Screen](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction)   
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
+        - Enchant  
 
 1. [Changelogs](https://github.com/Alessandro-Casale/AStages/wiki/Changelog)  
 	Changelogs since 0.6.0 version!
