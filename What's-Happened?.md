@@ -1,5 +1,8 @@
 # AStages v0.8.0: A Major Step Forward  
 
+> [!CAUTION]
+> This new modifications were literally a FLOP! Those changes remains the basis of the mod, but KubeJS has different problems interfacing with those methods. I want to keep this page online because is part of the history of the mod!
+
 The development of a mod is a journey of growth, both in understanding programming and in mastering the tools of creation. Over time, this process pushes developers to strive for better solutions—more efficient code, yes, but above all, more modular structures that allow for scalability, flexibility, and faster implementation of new features. This philosophy has been central to the evolution of AStages.  
 
 When I began working on this mod, I was inspired by another project, Game/Item/Whatever Stage, but as development progressed, I felt an increasing desire to take a different path and create something different. AStages has been shaped by that ambition, and with version 0.8.0, the mod enters a pivotal transitional phase. This update represents a shift toward a cleaner, more robust codebase—one that is not only more customizable but also capable of scaling to meet new demands.  
