@@ -2,6 +2,8 @@ Documentation:
 
 1. [Home](https://github.com/Alessandro-Casale/AStages/wiki)
 
+1. [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
+
 1. Restrictions  
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
