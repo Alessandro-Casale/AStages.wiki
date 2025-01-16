@@ -26,7 +26,9 @@ AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForMob("mob", "astages/mob")
+    .setEnableMobSpawning(false) // Prevent mob from spawning (any condition)
     .setDisableSpawner(true) // Prevent mob from spawning from spawners
     .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
     .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
+    .setJadeMobMessage(entity => Component.empty()) @NotYetImplemented
 ```
