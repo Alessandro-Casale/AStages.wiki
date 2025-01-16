@@ -7,7 +7,7 @@ Documentation:
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
         - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
         - Recipe   
-        - Ore   
+        - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
         - Effect   
         - Crop   
         - Pet   
