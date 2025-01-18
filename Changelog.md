@@ -3,6 +3,27 @@
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
+
+<details>
+<summary>[0.9.0] - 18-01-2025 </summary>
+
+## [0.9.0] - 18-01-2025
+### Added
+- **All old methods**: re-add all previous methods (and prefer it!). (Thanks Holla for the help).
+- **Added blacklist for tag in tag restriction method**: added tag blacklist (and not only item). [#8](https://github.com/Alessandro-Casale/AStages/issues/8). (Thanks squidman0307).
+- **Added new properties for mob restriction**: see [wiki](https://github.com/Alessandro-Casale/AStages/wiki) for more info. (Thanks mum's spaghetti).
+- **Added new properties for item restriction**: see [wiki](https://github.com/Alessandro-Casale/AStages/wiki) for more info, in particular block interaction method.
+- **New Utils methods and wiki section**: again, see [wiki](https://github.com/Alessandro-Casale/AStages/wiki) for more info.
+
+### Changes
+- **Updated wiki**: [wiki](https://github.com/Alessandro-Casale/AStages/wiki).
+
+### Technical
+- **Solved bug**: that doesn't re-add stages correctly to player after end teleporting [#9](https://github.com/Alessandro-Casale/AStages/issues/9) (Thanks squidman0307).
+- **Solved bug**: reload for custom stages now works correctly. (Thanks ION).
+</details>
+
+
 <details>
 <summary>[0.8.0] - 2025-01-09</summary>
 
