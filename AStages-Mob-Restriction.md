@@ -30,5 +30,5 @@ AStages.addRestrictionForMob("mob", "astages/mob")
     .setDisableSpawner(true) // Prevent mob from spawning from spawners
     .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
     .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
-    .setJadeMobMessage(entity => Component.empty()) @NotYetImplemented
+    .setJadeMobMessage(() => Component.literal("New mob message!"))
 ```
