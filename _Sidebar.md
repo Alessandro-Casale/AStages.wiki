@@ -8,7 +8,7 @@ Documentation:
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
         - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
-        - Recipe   
+        - [Recipe](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Recipe-Restriction)   
         - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
         - Effect   
         - Crop   
