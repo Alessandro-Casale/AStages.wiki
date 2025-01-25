@@ -51,6 +51,7 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "che
     @Deprecated("0.7.0") .setCanItemBeUsed(false) // Like lit fire with flint and steel
     .setCanItemBeLeftClicked(false)
     .setCanItemBeRightClicked(false)
+    .setCanInteractWithBlock(false)
     .setCanBeDig(true)
     .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
     .setAttackMessage(stack => ...)
