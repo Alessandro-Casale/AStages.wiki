@@ -8,7 +8,7 @@ Documentation:
         - [Crop](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Crop-Restriction)   
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
         - [Effect](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Effect-Restriction)   
-        - Enchant  
+        - [Enchant](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Enchant-Restriction)  
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
         - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
         - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
