@@ -8,7 +8,7 @@ Effect Restrictions limits a player’s ability to gain or use specific potion e
 ## Methods
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
-| `AStages.addRestrictionForEffect(id, stage, effect)`    | Create and add generic ore restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`effect`: effect to be restricted. | AEffectRestriction |
+| `AStages.addRestrictionForEffect(id, stage, effect)`    | Create and add generic effect restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`effect`: effect to be restricted. | AEffectRestriction |
 ---
 
 ## Examples
