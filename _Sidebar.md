@@ -5,17 +5,17 @@ Documentation:
 1. [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
 
 1. Restrictions  
-        - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
-        - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
-        - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
-        - [Recipe](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Recipe-Restriction)   
-        - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
-        - Effect   
         - Crop   
+        - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
+        - [Effect](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Effect-Restriction)   
+        - Enchant  
+        - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
+        - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
+        - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
         - Pet   
+        - [Recipe](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Recipe-Restriction)   
         - [Screen](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction)   
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
-        - Enchant  
 
 1. [Changelogs](https://github.com/Alessandro-Casale/AStages/wiki/Changelog)  
 	Changelogs since 0.6.0 version!
