@@ -12,7 +12,7 @@ Documentation:
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction)  
         - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
         - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
-        - Pet   
+        - [Pet](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Pet-Restriction)   
         - [Recipe](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Recipe-Restriction)   
         - [Screen](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction)   
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
