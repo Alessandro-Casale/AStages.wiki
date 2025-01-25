@@ -5,7 +5,7 @@ Documentation:
 1. [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
 
 1. Restrictions  
-        - Crop   
+        - [Crop](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Crop-Restriction)   
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
         - [Effect](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Effect-Restriction)   
         - Enchant  
