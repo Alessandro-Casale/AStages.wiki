@@ -4,7 +4,15 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
-<summary>PlaceHolder: [1.0.0] - 01-02-2025</summary>
+<summary>[1.0.1] - 01-02-2025</summary>
+
+## [1.0.1] - 01-02-2025 - HOTFIX
+### Technical
+- **Solved bug**: solved a weird bug when player right/left clicks blocks.
+</details>
+
+<details>
+<summary>[1.0.0] - 01-02-2025</summary>
 
 ## [1.0.0] - 01-02-2025
 ### Added
