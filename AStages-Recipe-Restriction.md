@@ -12,7 +12,8 @@ Recipe restrictions controls access to specific crafting recipes based on player
 
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
-| `AStages.addRestrictionForRecipe(id, stage, recipeType, recipeId)`    | Create and add generic ore restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`recipeType`: recipe type of the current recipe.<br>`recipeId `: recipe id to be restricted. | ARecipeRestriction |
+| `AStages.addRestrictionForRecipe(id, stage, recipeType, recipeId)`    | Create and add generic recipe restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`recipeType`: recipe type of the current recipe.<br>`recipeId `: recipe id to be restricted. | ARecipeRestriction |
+| `AStages.addRestrictionForModRecipe(id, stage, modId)`    | Create and add recipe restrictions for whole mods. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`modId`: mod identifier. | ARecipeRestriction |
 ---
 
 ## Examples
@@ -20,5 +21,6 @@ Recipe restrictions controls access to specific crafting recipes based on player
 ### Basic Usage
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForRecipe("astages/recipe", "stage_recipe", "minecraft:smelting", "minecraft:charcoal")
+AStages.addRestrictionForRecipe("astages/recipe1", "stage_recipe", "minecraft:smelting", "minecraft:charcoal")
+AStages.addRestrictionForModRecipe('astages/recipe2', 'stage_recipe', 'minecraft')
 ```
