@@ -3,6 +3,25 @@
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
+<details>
+<summary>PlaceHolder: [1.0.0] - 01-02-2025</summary>
+
+## [1.0.0] - 01-02-2025
+### Added
+- **Mob Restriction reworked**: new methods for mob restriction: [here](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction).
+- **New methods in Item Restriction**: new methods for handling better tags and blacklists, check [wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction) for more info!
+- **New Utils methods**: [wiki](https://github.com/Alessandro-Casale/AStages/wiki/Utils).
+- **New Recipe Restriction method**: added possibility to natively perform restriction to all mod recipes. (Thanks mum's spaghetti!)
+- **New methods for Structure Restriction**: with new methods, developers can now allow players to interact with allowed blocks and entities. (Thanks acr0matic!)
+
+### Changes
+- **Efficiency update**: efficient update for nearly every restriction (Items still in development). (Thanks Holla!).
+
+### Technical
+- **Solved bug**: solved different bugs related to structure.
+- **Solved bugs**: different bugs solved. (I don't remember them...).
+</details>
+
 
 <details>
 <summary>[0.9.0] - 18-01-2025 </summary>
@@ -118,9 +137,9 @@ Remember that AStages mod adds support only for vanilla recipe types: for modded
 
 
 <details>
-<summary>PlaceHolder: [Version] - YYYY-MM-DD</summary>
+<summary>PlaceHolder: [Version] - DD-MM-YYYY</summary>
 
-## [Version] - YYYY-MM-DD
+## [Version] - DD-MM-YYYY
 ### Added
 - **Added**: description.
 
