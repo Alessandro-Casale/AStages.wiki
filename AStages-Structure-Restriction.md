@@ -11,7 +11,7 @@ Structure Restrictions allow you to control access to or interaction with specif
 ## Methods
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
-| `AStages.addRestrictionForStructure(id, stage, structure)`    | Create and add generic structure restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`mob`: restriction to be restricted. | AStructureRestriction |
+| `AStages.addRestrictionForStructure(id, stage, structure...)`    | Create and add generic structure restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`structure`: all structures to be restricted. | AStructureRestriction |
 ---
 
 ## Examples
@@ -36,6 +36,10 @@ AStages.addRestrictionForStructure("astages/structure", "stage_structure", "mine
     .setCanBlockBeBroken(false)
     .setMakeExplosionsAffectBlocks(false)
     .setMakeExplosionsAffectEntities(false)
+    .addAllowedBreakableBlocks(Blocks.COBBLESTONE.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
+    .addAllowedPlaceableBlocks(Blocks.COBBLESTONE.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
+    .addAllowedInteractableBlocks(Blocks.CHEST.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
+    .addAllowedTargetableEntities('minecraft:pillager') // EXAMPLE: for demonstration purposes only!
     .setAttackMessage(structure => Component.literal("Custom message for structure ").append(structure.getHoverName()).withStyle("green"))
     .setInteractMessage(structure => ...)
     .setEnterMessage(structure => ...)
