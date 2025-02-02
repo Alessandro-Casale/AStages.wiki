@@ -36,9 +36,12 @@ AStages.addRestrictionForStructure("astages/structure", "stage_structure", "mine
     .setCanBlockBeBroken(false)
     .setMakeExplosionsAffectBlocks(false)
     .setMakeExplosionsAffectEntities(false)
-    .addAllowedBreakableBlocks(Blocks.COBBLESTONE.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
-    .addAllowedPlaceableBlocks(Blocks.COBBLESTONE.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
-    .addAllowedInteractableBlocks(Blocks.CHEST.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
+    .addAllowedBreakableBlocks('iron_bars') // EXAMPLE: for demonstration purposes only!
+    .addAllowedPlaceableBlocks('cobblestone', 'stone_bricks') // EXAMPLE: for demonstration purposes only!
+    .addAllowedInteractableBlocks('chest') // EXAMPLE: for demonstration purposes only!
+    .addAllowedBreakableStates(Blocks.COBBLESTONE.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
+    .addAllowedPlaceableStates(Blocks.COBBLESTONE.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
+    .addAllowedInteractableStates(Blocks.CHEST.defaultBlockState()) // EXAMPLE: for demonstration purposes only!
     .addAllowedTargetableEntities('minecraft:pillager') // EXAMPLE: for demonstration purposes only!
     .setAttackMessage(structure => Component.literal("Custom message for structure ").append(structure.getHoverName()).withStyle("green"))
     .setInteractMessage(structure => ...)
