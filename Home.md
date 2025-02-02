@@ -168,12 +168,12 @@ Fired when a stage was removed to a player. Below is an example of its usage:
 
 ```js
 AStageEvents.removed(event => {
-event.player.tell("Added " + event.getStage())
+    event.player.tell("Added " + event.getStage())
 })
 
 // You can specify what stage listen to
 AStageEvents.removed('stage_name', event => {
-event.player.tell("Added stage_name")
+    event.player.tell("Added stage_name")
 })
 ```
 </details>
