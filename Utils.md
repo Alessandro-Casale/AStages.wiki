@@ -11,4 +11,5 @@ The mod includes different essential methods for managing player stages. One met
 | `AStages.playerHasStage(stage, player)` | Check if player has a particular stage. | `stage`: stage to check.<br>`player`: player to check. | Boolean |
 | `AStages.playerHasAtLeastOneStage(stages, player)` | Check if player has a at least one of the stage in the list. | `stages`: stages (as list) to check.<br>`player`: player to check. | Boolean |
 | `AStages.playerHasAllStages(stages, player)` | Check if player has all stages in the list. | `stages`: stages (as list) to check.<br>`player`: player to check. | Boolean |
+| `AStages.getStagesFromPlayer(player)` | Get all stages that player unlocked. | `player`: player. | List<String> |
 ---
