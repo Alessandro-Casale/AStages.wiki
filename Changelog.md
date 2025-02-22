@@ -4,6 +4,23 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
+<summary>[1.1.0] - DD-02-2025</summary>
+
+## [1.1.0] - DD-02-2025
+### Added
+- **Added Models**: new model system for predicate restrictions added.
+
+### Changes
+- **Performance boost**: speed up JEI hiding/showing for item restriction.
+- **Changed method signature**: `AStages#addRestrictionForPredicate(id, stage, predicate)` -> `AStages#addRestrictionForPredicate(id, stage, model)`.
+- **Changed method**: `AStages#addRestrictionForTag(id, stage, tag, ignoredItems)` -> `AStages#addRestrictionForTag(id, stage, tag).ignoreItems(items)`.
+- **Changed method**: `AStages#addRestrictionForMod(id, stage, mod, [ignoredItems], [ignoredTags])` -> `AStages#addRestrictionForMod(id, stage, mod).ignoreItems(items).ignoreTags(tags)`.
+
+### Technical
+- **Solved bug**: description.
+</details>
+
+<details>
 <summary>[1.0.1] - 01-02-2025</summary>
 
 ## [1.0.1] - 01-02-2025 - HOTFIX
