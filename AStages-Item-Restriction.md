@@ -1,5 +1,8 @@
 # AStages Item Restriction
 
+> [!CAUTION]
+> All informations below can be referred only to versions above 1.2.0. See [here](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction-(OLD)) for older versions.
+
 ## Overview
 Item Restrictions allow you to control the usage, placing, or possession of specific items within the game. These restrictions can be applied globally or on a per-player basis, enabling fine-tuned gameplay customization. This feature is useful for creating unique progression systems, balancing gameplay, or enforcing server rules.
 
@@ -9,12 +12,9 @@ Item Restrictions allow you to control the usage, placing, or possession of spec
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
 | `AStages.addRestrictionForItem(id, stage, items...)`    | Create and add generic item restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`items`: variadic parameter of items. | AItemRestriction |
-| `AStages.addRestrictionForPredicate(id, stage, predicate)`    | Create and add item restriction based on predicate condition. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`predicate`: predicate tester. | AItemRestriction |
-| `AStages.addRestrictionForMod(id, stage, mod)`    | Create and add item restriction for all items owned by the same mod. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`mod`: mod id to be restricted. | AItemRestriction |
-| `AStages.addRestrictionForMod(id, stage, mod, ignored...)`    | Create and add item restriction for all items owned by the same mod, with blacklist. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`mod`: mod id to be restricted.<br>`ignored`: variadic parameter to specify all items that must be ignored. | AItemRestriction |
-| `AStages.addRestrictionForTag(id, stage, tag)`    | Create and add item restriction for all items that have same tag. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`tag`: tag to be restricted. | AItemRestriction |
-| `AStages.addRestrictionForTag(id, stage, tag, ignoredTags...)`    | Create and add item restriction for all items that have same tag, with blacklist based on other tags. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`tag`: tag to be restricted.<br>`ignoredTags `: variadic parameter to specify all tags that must be ignored. | AItemRestriction |
-| `AStages.addRestrictionForTagAndBlacklistItems(id, stage, tag, ignoredItems...)`    | Create and add item restriction for all items that have same tag, with blacklist based on items. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`tag`: tag to be restricted.<br>`ignoredItems `: variadic parameter to specify all items that must be ignored. | AItemRestriction |
+| `AStages.addRestrictionForPredicate(id, stage, model)`    | Create and add item restriction based on predicate condition. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`model`: predicate connected to a model (copied in both client and server). | AItemPredicateRestriction |
+| `AStages.addRestrictionForMod(id, stage, mod)`    | Create and add item restriction for all items owned by the same mod. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`mod`: mod id to be restricted. | AItemModRestriction |
+| `AStages.addRestrictionForTag(id, stage, tag)`    | Create and add item restriction for all items that have same tag. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`tag`: tag to be restricted. | AItemTagRestriction |
 | `AStages.addRestrictionForArmor(id, stage, armor...)`    | Create and add item restriction for armor (more specific restriction, you can use the generic one and set properties). | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`armor`: items to be restricted. | AItemRestriction |
 ---
 
@@ -31,7 +31,7 @@ AStages.addRestrictionForMod("astages/item5", "stage_item", "minecraft")
 AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", "oak_log", "oak_planks") // Ignored: all items NOT included in the restriction!
 ```
 
-### Properties
+### Properties (For all restriction types!)
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
@@ -47,8 +47,6 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "che
     .setRenderItemName(false) // Item name above hotbar
     .setHideInJEI(true) // If JEI/REI mod is installed
     .setCanBePlaced(false)
-    @Deprecated("0.2.2") .setCanBlockBeUsed(false) // Like open inventory
-    @Deprecated("0.7.0") .setCanItemBeUsed(false) // Like lit fire with flint and steel
     .setCanItemBeLeftClicked(false)
     .setCanItemBeRightClicked(false)
     .setCanInteractWithBlock(false)
@@ -61,4 +59,19 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "che
     .setPlaceMessage(stack => ...)
     .setJadeItemMessage(stack => ...)
     .setJadeBlockMessage(stack => ...)
+```
+
+### Properties (For TAG restriction only!)
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForTag("astages/item1", "stage_tag", "forge:ingots/iron")
+    .ignoreItems("iron_ingot", ...) // Blacklist for items
+```
+
+### Properties (For MOD restriction only!)
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForTag("astages/item1", "stage_mod", "minecraft")
+    .ignoreItems("iron_ingot", ...) // Blacklist for items
+    .ignoreTags("forge:logs", ...) // Blacklist for tags
 ```
