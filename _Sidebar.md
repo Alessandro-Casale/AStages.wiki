@@ -17,11 +17,14 @@ Documentation:
         - [Screen](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction)   
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
 
-1. [Changelogs](https://github.com/Alessandro-Casale/AStages/wiki/Changelog)  
-	Changelogs since 0.6.0 version!
-
 1. [Restriction (via commands)](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))  
 	Brand new and intuitive way to add restriction!
+
+1. [Q&A](https://github.com/Alessandro-Casale/AStages/wiki/Q&A)  
+	A place where questions are on the agenda!
+
+1. [Changelogs](https://github.com/Alessandro-Casale/AStages/wiki/Changelog)  
+	Changelogs since 0.6.0 version!
 
 1. [What's Happened?](https://github.com/Alessandro-Casale/AStages/wiki/What's-Happened%3F) (FLOP!)  
 	New code formatting is coming!
