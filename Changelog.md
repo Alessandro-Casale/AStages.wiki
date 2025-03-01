@@ -9,6 +9,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 ## [1.1.0] - DD-02-2025
 ### Added
 - **Added Models**: new model system for predicate restrictions added.
+- **New property for Dimensions**: bidirectional now works as excepted, also added a new leave message property.
 
 ### Changes
 - **Performance boost**: speed up JEI hiding/showing for item restriction.
