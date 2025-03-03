@@ -4,12 +4,13 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
-<summary>[1.1.0] - DD-02-2025</summary>
+<summary>[1.1.0] - DD-03-2025</summary>
 
-## [1.1.0] - DD-02-2025
+## [1.1.0] - DD-03-2025
 ### Added
 - **Added Models**: new model system for predicate restrictions added.
 - **New property for Dimensions**: bidirectional now works as excepted, also added a new leave message property.
+- **Server staging**: a brand new way to add stages! [WIKI](https://github.com/Alessandro-Casale/AStages/wiki/Server-Staging)
 
 ### Changes
 - **Performance boost**: speed up JEI hiding/showing for item restriction.
@@ -18,7 +19,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Changed method**: `AStages#addRestrictionForMod(id, stage, mod, [ignoredItems], [ignoredTags])` -> `AStages#addRestrictionForMod(id, stage, mod).ignoreItems(items).ignoreTags(tags)`.
 
 ### Technical
-- **Solved bug**: description.
+- **Solved bug**: solved different bugs! (And and as many introduced...)
 </details>
 
 <details>
