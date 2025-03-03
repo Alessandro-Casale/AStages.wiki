@@ -25,10 +25,11 @@ Item Restrictions allow you to control the usage, placing, or possession of spec
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
 AStages.addRestrictionForTag("astages/item2", "stage_item", "forge:ingots/iron")
-AStages.addRestrictionForArmor("astages/item3", "stage_item", "diamond_helmet", "diamond_chestplate")
-AStages.addRestrictionForPredicate("astages/item4", "stage_item", stack => stack.is("minecraft:oak_planks"))
-AStages.addRestrictionForMod("astages/item5", "stage_item", "minecraft")
-AStages.addRestrictionForMod("astages/item6", "stage_item", "minecraft", "oak_log", "oak_planks") // Ignored: all items NOT included in the restriction!
+AStages.addRestrictionForMod("astages/item3", "stage_item", "minecraft")
+AStages.addRestrictionForArmor("astages/item4", "stage_item", "diamond_helmet", "diamond_chestplate")
+
+AModels.createPredicateModel("astages:rarity", stack => stack.rarity == $Rarity.EPIC) // ONLY this line MUST be copied in a client script file!
+AStages.addRestrictionForPredicate("astages/item5", "stage_item", "astages:rarity")
 ```
 
 ### Properties (For all restriction types!)
@@ -71,7 +72,7 @@ AStages.addRestrictionForTag("astages/item1", "stage_tag", "forge:ingots/iron")
 ### Properties (For MOD restriction only!)
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForTag("astages/item1", "stage_mod", "minecraft")
+AStages.addRestrictionForMod("astages/item1", "stage_mod", "minecraft")
     .ignoreItems("iron_ingot", ...) // Blacklist for items
     .ignoreTags("forge:logs", ...) // Blacklist for tags
 ```
