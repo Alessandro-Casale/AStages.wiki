@@ -1,7 +1,7 @@
 # AStages Item Restriction
 
 > [!CAUTION]
-> All informations below can be referred only to versions above 1.2.0. See [here](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction-(OLD)) for older versions.
+> All informations below can be referred only to versions above 1.1.0. See [here](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction-(OLD)) for older versions.
 
 ## Overview
 Item Restrictions allow you to control the usage, placing, or possession of specific items within the game. These restrictions can be applied globally or on a per-player basis, enabling fine-tuned gameplay customization. This feature is useful for creating unique progression systems, balancing gameplay, or enforcing server rules.
