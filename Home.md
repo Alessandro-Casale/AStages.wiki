@@ -18,7 +18,7 @@ Several addons are under development! Already done are:
 - In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Jade support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- Mod recipes support: [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) (another mod that is integrated with AStages).
+- Mod recipes support: [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) (another mod that is integrated with AStages, by @Sixih).
 
 ## Key Features
 
