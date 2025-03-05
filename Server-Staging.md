@@ -4,6 +4,10 @@
 
 Here's a new functionality introduced in **1.1.0** update: server staging! This extension in the stage management arises from some issues with the mob restrictions: these, in fact, control the nearest player and activate/deactivate accordingly. Now, with the new update, even the server (in the sense of the created world) has stages associated with it: now everything will be much simpler, add/remove stages to the complete world (instead of doing it manually for all players) and that's it! **No further configuration is needed**: only new commands and settings are introduced to prevent something "violated".
 
+For now server staging is implemented in:
+- Mob Restrictions.
+- Structure Restrictions. (Coming Soon!)
+
 ---
 ## Commands
 Below all commands: no description needed, I mean self-explanatory, no?!
