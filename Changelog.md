@@ -11,6 +11,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Added Models**: new model system for predicate restrictions added.
 - **New property for Dimensions**: bidirectional now works as excepted, also added a new leave message property.
 - **Server staging**: a brand new way to add stages! [WIKI](https://github.com/Alessandro-Casale/AStages/wiki/Server-Staging)
+- **New Structure Behaviour**: if a restriction enables players to place blocks, now those ones are normally breakable and not restricted just because in the structure bounding box. 
 
 ### Changes
 - **Performance boost**: speed up JEI hiding/showing for item restriction.
