@@ -14,3 +14,23 @@ AStages.addRestrictionForItem(...)
     .setCanBePlaced(true)
 ```
 </details>
+
+<details>
+<summary>How can I create a predicate restriction?</summary>
+
+### Predicate Restrictions and Models
+
+With new update (1.1.0), predicates were probably the most changed thing in the whole mod: it's so difficult to synchronise those classes within client and server and obviously tried methods were inefficient at all.
+To bring a more suitable system you need to create a "model", but what is a model? A model is like a box that contains your predicate and this box needs to be synchronised with client, and, unfortunately, developers have to manually does this.
+Here's an example.
+
+```js 
+// server_script -> file.js
+                                   'v- name of the model'
+AModels.createPredicateModel('astages:rarity', stack => stack.rarity == $Rarity.EPIC) // Class $Rarity imported above!
+AStages.addRestrictionForPredicate('astages/predicate', 'stage', 'astages:rarity') '<- use the same name'
+
+// client_script -> file.js
+AModels.createPredicateModel('astages:rarity', stack => stack.rarity == $Rarity.EPIC) // Manually copy ONLY this line, model will be inferred automatically.
+```
+</details>
