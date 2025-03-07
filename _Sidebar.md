@@ -2,6 +2,8 @@ Documentation:
 
 1. [Home](https://github.com/Alessandro-Casale/AStages/wiki)
 
+1. [Version Comparisons](https://github.com/Alessandro-Casale/AStages/wiki/Version-Comparisons)
+
 1. [Server Staging](https://github.com/Alessandro-Casale/AStages/wiki/Server-Staging)
 
 1. [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
