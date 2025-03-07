@@ -9,10 +9,10 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 ## [1.1.0] - 07-03-2025
 ### Porting Version
 
-### Added:
+### Added
 - **Added support for Crafter**: 1.21 added crafter as new auto-crafting table, so in this version it's supported.
 
-### Changed:
+### Changed
 - **Method rename `AStages#getPlayerCapability(player)` -> `AStages#getPlayerData(player)`**: change made to be in line with the new semantics.
 </details>
 
