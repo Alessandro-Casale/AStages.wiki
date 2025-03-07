@@ -4,9 +4,22 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
-<summary>[1.1.0] - DD-03-2025</summary>
+<summary>[1.1.0] - 07-03-2025 - 1.21.1</summary>
 
-## [1.1.0] - DD-03-2025
+## [1.1.0] - 07-03-2025
+### Porting Version
+
+#### Added:
+- **Added support for Crafter**: 1.21 added crafter as new auto-crafting table, so in this version it's supported.
+
+#### Changed:
+- **Method rename `AStages#getPlayerCapability(player)` -> `AStages#getPlayerData(player)`**: change made to be in line with the new semantics.
+</details>
+
+<details>
+<summary>[1.1.0] - 07-03-2025 - 1.20.1</summary>
+
+## [1.1.0] - 07-03-2025
 ### Added
 - **Added Models**: new model system for predicate restrictions added.
 - **New property for Dimensions**: bidirectional now works as excepted, also added a new leave message property.
@@ -20,7 +33,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Changed method**: `AStages#addRestrictionForMod(id, stage, mod, [ignoredItems], [ignoredTags])` -> `AStages#addRestrictionForMod(id, stage, mod).ignoreItems(items).ignoreTags(tags)`.
 
 ### Technical
-- **Solved bug**: solved different bugs! (And and as many introduced...)
+- **Solved bug**: solved different bugs! (And as many introduced...)
 </details>
 
 <details>
