@@ -12,4 +12,4 @@ This page was created for providing informations about AStages version developme
 - **Added support for Crafter**: 1.21 added crafter as new auto-crafting table, so in this version it's supported.
 
 #### Changed:
-- **Method rename `AStages#getPlayerCapability(player)` -> `AStages#getPlayerData(player)`: change made to be in line with the new semantics.
+- **Method rename `AStages#getPlayerCapability(player)` -> `AStages#getPlayerData(player)`**: change made to be in line with the new semantics.
