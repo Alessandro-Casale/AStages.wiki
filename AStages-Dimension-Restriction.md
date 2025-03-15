@@ -11,6 +11,28 @@ Dimension Restrictions enable you to control player access to specific dimension
 | `AStages.addRestrictionForDimension(id, stage, dimension)`    | Create and add generic dimension restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`dimension`: dimension to be restricted. | ADimensionRestriction |
 ---
 
+## Add Timers!
+> [!CAUTION]
+> All informations below must be referred to versione above 1.2.0!
+
+A brand new way to interact with dimension was added! Now developers, rather than totally restrict a dimension, can now set a timer for exploring that and a maximum number of access to the dimension!
+
+```js
+AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
+    .setMaxStayTimer(ATime('20s')) // DEFAULT: null -> dimension completely restricted if this value is not set!
+    .setMaxAccess(2) // DEFAULT: 1
+    .setExpiredDimensionMessage(...) // You can also set a custom message when player CANNOT access this dimension!
+
+// ATime class accepts real-life hours, minutes and seconds, in this format (and so on!): 
+ATime('30s')
+ATime('1m 50s')
+ATime('2m')
+ATime('1h 5m')
+ATime('1h 10m 20s')
+```
+
+---
+
 ## Examples
 
 ### Basic Usage
