@@ -22,6 +22,7 @@ AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "mine
     .setMaxStayTimer(ATime('20s')) // DEFAULT: null -> dimension completely restricted if this value is not set!
     .setMaxAccess(2) // DEFAULT: 1
     .setExpiredDimensionMessage(...) // You can also set a custom message when player CANNOT access this dimension!
+    .setTimerFormatting("green") // DEFAULT: Gold
 
 // ATime class accepts real-life hours, minutes and seconds, in this format (and so on!): 
 ATime('30s')
