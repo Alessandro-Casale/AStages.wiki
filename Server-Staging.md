@@ -6,6 +6,7 @@ Here's a new functionality introduced in **1.1.0** update: server staging! This 
 
 For now server staging is implemented in:
 - Mob Restrictions.
+- Region Restrictions. (Above 1.2.0)
 - Structure Restrictions. (Coming Soon!)
 
 ---
