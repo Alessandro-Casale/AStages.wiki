@@ -13,7 +13,7 @@ Dimension Restrictions enable you to control player access to specific dimension
 
 ## Add Timers!
 > [!CAUTION]
-> All informations below must be referred to versione above 1.2.0!
+> All informations in this section must be referred to versione above 1.2.0!
 
 A brand new way to interact with dimension was added! Now developers, rather than totally restrict a dimension, can now set a timer for exploring that and a maximum number of access to the dimension!
 
@@ -30,6 +30,16 @@ ATime('1m 50s')
 ATime('2m')
 ATime('1h 5m')
 ATime('1h 10m 20s')
+```
+
+There are also new commands for resetting and manipulating data!
+
+```js
+'astages timer reset_all <players> <restriction_id>'
+'astages timer reset_access <players> <restriction_id>'
+'astages timer reset_timer <players> <restriction_id>'
+'astages timer set_timer <players> <restriction_id> <value>' // Timers are in TICKS!
+'astages timer set_access <players> <restriction_id> <value>'
 ```
 
 ---
