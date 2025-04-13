@@ -11,7 +11,7 @@ Dimension Restrictions enable you to control player access to specific dimension
 | `AStages.addRestrictionForDimension(id, stage, dimension)`    | Create and add generic dimension restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`dimension`: dimension to be restricted. | ADimensionRestriction |
 ---
 
-## Add Timers!
+## Added Timers!
 > [!CAUTION]
 > All informations in this section must be referred to versione above 1.2.0!
 
