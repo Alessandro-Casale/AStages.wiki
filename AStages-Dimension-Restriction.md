@@ -19,17 +19,17 @@ A brand new way to interact with dimension was added! Now developers, rather tha
 
 ```js
 AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
-    .setMaxStayTimer(ATime('20s')) // DEFAULT: null -> dimension completely restricted if this value is not set!
+    .setMaxStayTimer(ATime("20s")) // DEFAULT: null -> dimension completely restricted if this value is not set!
     .setMaxAccess(2) // DEFAULT: 1
     .setExpiredDimensionMessage(...) // You can also set a custom message when player CANNOT access this dimension!
     .setTimerFormatting("green") // DEFAULT: Gold
 
 // ATime class accepts real-life hours, minutes and seconds, in this format (and so on!): 
-ATime('30s')
-ATime('1m 50s')
-ATime('2m')
-ATime('1h 5m')
-ATime('1h 10m 20s')
+ATime("30s")
+ATime("1m 50s")
+ATime("2m")
+ATime("1h 5m")
+ATime("1h 10m 20s")
 ```
 
 There are also new commands for resetting and manipulating data!
