@@ -7,7 +7,7 @@ Region Restrictions allow you to define custom restrictions for specific areas i
 
 ## Methods
 > [!TIP]
-> Region restrictions require a type that define the shape of the box: it could be "cube" or "shape". (Enum: ARegionRestriction.Type)
+> Region restrictions require a type that define the shape of the box: it could be "cube" or "sphere". (Enum: ARegionRestriction.Type)
 
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
