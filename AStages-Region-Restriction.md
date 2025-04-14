@@ -1,6 +1,9 @@
 # AStages Region Restriction
 
 ## Overview
+> [!CAUTION]
+> Everything written in this page can be referred only to versions above 1.2.0!
+
 Region Restrictions allow you to define custom restrictions for specific areas in the game world. With region restrictions, you can prevent block and item interaction, disable mob spawning, and block explosions within defined regions. Perfect for creating safe zones, protected dungeons, or areas with progressive gameplay mechanics, all controlled through the stage system.
 
 ---
