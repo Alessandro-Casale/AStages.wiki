@@ -22,6 +22,9 @@ Documentation:
         - [Screen](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction)   
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
 
+1. Addons
+        - [Pufferfish Skill's](https://github.com/Alessandro-Casale/AStages/wiki/)   
+
 1. [Restriction (via commands)](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))  
 	Brand new and intuitive way to add restriction!
 
