@@ -4,6 +4,59 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
+<summary>[1.2.0] - 17-04-2025 - 1.21.1</summary>
+
+## [1.2.0] - 17-04-2025
+### Added - [WIKI](https://github.com/Alessandro-Casale/AStages/wiki)
+- **Added Timers for Dimension Restriction**: a fantastic way to limit access to a dimension just after timer expires.
+- **New property for Mobs**: a complete refractor of mob restrictions.
+- **New Region Restriction and support for Server Staging**: lock a region of the world by using this brand new restriction.
+- **New Client Info command**: added a command to get stages in the current client. 
+- **Stonecutter recipe support**: added support for stonecutter menu. 
+
+### Changes
+- **Complete rewrite of Recipe Restrictions**: rewrite from the foundations.
+- **Speed up Dimension Restrictions**: dimension restrictions optimised.
+- **Optimised Item Restrictions**: empty stacks ignored.
+
+### Technical
+- **Solved bug**: solved a bug that didn't show recipe in JEI correctly.
+- **Solved bug**: fixed a bug which didn't manage correctly server staging.
+- **Solved bug**: solved a bug which didn't set correctly the color of unfamiliar items in JEI and JADE.
+- **Solved bug**: solved a bug which brought items to not be stacked correctly in player inventory. [#20](https://github.com/Alessandro-Casale/AStages/issues/20)
+- **Solved bug**: fixed crash with Cold Sweat. [#17](https://github.com/Alessandro-Casale/AStages/issues/17)
+- **Solved bug**: fixed crash using Recipe Restrictions. [#23](https://github.com/Alessandro-Casale/AStages/issues/23)
+- **Solved bug**: fixed crash using Mob Restrictions. (Thanks MrGuasto.)
+- **Solved bug**: fixed crash which throw an error about config after world reload.
+- **Solved bug**: fixed crash which throw an error after adding a stage.
+</details>
+
+<details>
+<summary>[1.2.0] - 17-04-2025 - 1.20.1</summary>
+
+## [1.2.0] - 17-04-2025
+### Added - [WIKI](https://github.com/Alessandro-Casale/AStages/wiki)
+- **Added Timers for Dimension Restriction**: a fantastic way to limit access to a dimension just after timer expires.
+- **New property for Mobs**: a complete refractor of mob restrictions.
+- **New Region Restriction and support for Server Staging**: lock a region of the world by using this brand new restriction.
+- **New Client Info command**: added a command to get stages in the current client. 
+- **Stonecutter recipe support**: added support for stonecutter menu. 
+
+### Changes
+- **Complete rewrite of Recipe Restrictions**: rewrite from the foundations.
+- **Speed up Dimension Restrictions**: dimension restrictions optimised.
+- **Optimised Item Restrictions**: empty stacks ignored.
+
+### Technical
+- **Solved bug**: solved a bug that didn't show recipe in JEI correctly.
+- **Solved bug**: fixed a bug which didn't manage correctly server staging.
+- **Solved bug**: fixed crash with Cold Sweat. [#17](https://github.com/Alessandro-Casale/AStages/issues/17)
+- **Solved bug**: fixed crash with Radium Reforged. [#19](https://github.com/Alessandro-Casale/AStages/issues/19) [#21](https://github.com/Alessandro-Casale/AStages/issues/21)
+- **Solved bug**: fixed crash with Canary. [#21](https://github.com/Alessandro-Casale/AStages/issues/21)
+- **Solved bug**: fixed crash with Lithium.
+</details>
+
+<details>
 <summary>[1.1.0] - 07-03-2025 - 1.21.1</summary>
 
 ## [1.1.0] - 07-03-2025
