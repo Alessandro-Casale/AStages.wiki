@@ -18,6 +18,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Complete rewrite of Recipe Restrictions**: rewrite from the foundations.
 - **Speed up Dimension Restrictions**: dimension restrictions optimised.
 - **Optimised Item Restrictions**: empty stacks ignored.
+- **Optimised Tooltip handling**: now tooltips get is ignored during JEI startup.
 
 ### Technical
 - **Solved bug**: solved a bug that didn't show recipe in JEI correctly.
@@ -46,6 +47,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Complete rewrite of Recipe Restrictions**: rewrite from the foundations.
 - **Speed up Dimension Restrictions**: dimension restrictions optimised.
 - **Optimised Item Restrictions**: empty stacks ignored.
+- **Optimised Tooltip handling**: now tooltips get is ignored during JEI startup.
 
 ### Technical
 - **Solved bug**: solved a bug that didn't show recipe in JEI correctly.
