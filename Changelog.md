@@ -4,6 +4,14 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
+<summary>[1.2.1] - 18-04-2025 - 1.21.1</summary>
+
+## [1.2.1] - 18-04-2025
+### Technical
+- **Solved bug**: fixed a bug about owner set which prevent recipe restrictions from working as excepted.
+</details>
+
+<details>
 <summary>[1.2.0] - 17-04-2025 - 1.21.1</summary>
 
 ## [1.2.0] - 17-04-2025
