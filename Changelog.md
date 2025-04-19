@@ -4,6 +4,25 @@ Starting from version **0.6.0**, I'll document the changes made to the project h
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
 <details>
+<summary>[1.2.2] - 19-04-2025 - 1.21.1</summary>
+
+## [1.2.2] - 19-04-2025
+### Technical
+- **Solved bug**: fixed a bug which prevented world from loading correctly if mob restrictions were used. (Thanks Mr.Guasto)
+- **Solved bug**: solved a crash that occurred after the player attempted to enter a restricted dimension. [#25](https://github.com/Alessandro-Casale/AStages/issues/25)
+- **Solved bug**: fixed a bug which allowed mob spawning even thought that type was restricted.
+- **Solved bug**: fixed a bug which didn't show unrestricted tooltip in jade for mob restrictions.
+</details>
+
+<details>
+<summary>[1.2.2] - 19-04-2025 - 1.20.1</summary>
+
+## [1.2.2] - 19-04-2025
+### Technical
+- **Solved bug**: fixed a bug which didn't show unrestricted tooltip in jade for mob restrictions.
+</details>
+
+<details>
 <summary>[1.2.1] - 18-04-2025 - 1.21.1</summary>
 
 ## [1.2.1] - 18-04-2025
