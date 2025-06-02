@@ -36,6 +36,9 @@ AStages.addRestrictionForPredicate("astages/item5", "stage_item", "astages:rarit
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
+> [!WARNING]
+> `#setHiddenName` method only works for AStages 1.3.0 and above!
+
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
@@ -44,15 +47,16 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "che
     .setCanBeStoredInInventory(false)
     .setCanBeEquipped(false)
     .setCanPickedUp(false)
-    .setHideTooltip(true) // Tooltip when mouse is hover an item
-    .setRenderItemName(false) // Item name above hotbar
-    .setHideInJEI(true) // If JEI/REI mod is installed
+    .setHideTooltip(true) // Tooltip when mouse is hover an item -> Set custom message with #setHiddenName method
+    .setRenderItemName(false) // Item name above hotbar -> Set custom message with #setHiddenName method
+    .setHideInJEI(true) // If JEI/REI mod is installed -> Set custom message with #setHiddenName method
     .setCanBePlaced(false)
     .setCanItemBeLeftClicked(false)
     .setCanItemBeRightClicked(false)
     .setCanInteractWithBlock(false)
     .setCanBeDig(true)
-    .setDropMessage(stack => Component.literal("Custom message for item ").append(stack.getHoverName()).withStyle("green"))
+    .setHiddenName(stack => Component.literal("Better unfamiliar item display name").append(stack.getHoverName()).withStyle("green"))
+    .setDropMessage(stack => Component.literal("Custom message for item").append(stack.getHoverName()).withStyle("green"))
     .setAttackMessage(stack => ...)
     .setPickupMessage(stack => ...)
     .setUsageMessage(stack => ...)
