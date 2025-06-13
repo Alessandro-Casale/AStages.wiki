@@ -1,7 +1,7 @@
 # AStages Enchant Restriction
 
 ## Overview
-Crop Restrictions controls the ability to grow of specific crops based on progression stages. This feature enables tailored farming mechanics, adding depth to resource management and gameplay progression.
+Enchant Restrictions automatically remove forbidden enchantments from items that enter the player's inventory, hide them from the enchanting table, and prevent the use of restricted enchanted books in the anvil.
 
 ---
 
