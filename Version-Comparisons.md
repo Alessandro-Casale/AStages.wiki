@@ -1,10 +1,10 @@
 # Version Comparisons
 This page was created for providing informations about AStages version development!
 
-| **Version**                  | **First Version** | **Loader** | **Development Status** |
-|:----------------------------:|:-----------------:|:----------:|:----------------------:|
-| 1.20.1                       | 0.0.1             | Forge      | ✅                     |
-| 1.21.1                       | 1.1.0             | NeoForge   | ✅                     |
+| **Version**                  | **First Version** | **Latest Version** | **Loader** | **Development Status** |
+|:----------------------------:|:-----------------:|:-----------------:|:----------:|:----------------------:|
+| 1.20.1                       | 0.0.1             | 1.2.2             | Forge      | ✅                     |
+| 1.21.1                       | 1.1.0             | 1.2.2             | NeoForge   | ✅                     |
 
 ---
 ## What's different in 1.21.1! (comparison with base version, 1.20.1)
