@@ -3,6 +3,34 @@
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
+
+<details>
+<summary>[1.3.0] - DD-06-2025</summary>
+
+## [1.3.0] - DD-06-2025
+### Added
+- **New `remove` command**: added `remove` commands for simple restrictions.
+- **New `astages hand` command**: added and info command for item restrictions.
+- **Added `setHiddenName` method**: added `setHiddenName` method for item restrictions.
+- **Dynamic add/delete**: finally completely supported dynamic add/delete operations and client synchronization for all restrictions.
+- **Server stages managing**: added KubeJS methods to manipulate server stages.
+- **Command blacklist**: added command blacklist for region restrictions.
+- **Plugin manager**: brand new way to develop plugins for AStages using first-party methods.
+- **Create: Schematicannon integration**: an addon will be released soon.
+- **New restriction**: brand new loot restrictions.
+- **Loot and item/mob integration**: you will be able to create a loot restriction directly from item/mob restriction already developed.
+
+### Changes
+- **`markAsDirty` method**: now `markAsDirty` method works as expected.
+- **Suggestion list**: now a suggestion list will be showed for simple restrictions to prevent error during id typing.
+
+### Technical
+- **Solved bug**: solved a bug which prevents correct input/output setup for mechanical arm (Create mod).
+- **Solved bug**: solved a bug which doesn't clear crafting table for a restricted recipe.
+- **Solved bug**: solved a bug which prevents ore restrictions to be reloaded correctly.
+</details>
+
+
 <details>
 <summary>[1.2.2] - 19-04-2025 - 1.21.1</summary>
 
