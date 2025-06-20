@@ -19,6 +19,9 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Create: Schematicannon integration**: an addon will be released soon.
 - **New restriction**: brand new loot restrictions.
 - **Loot and item/mob integration**: you will be able to create a loot restriction directly from item/mob restriction already developed.
+- **Screen restrictions additions**: added custom checker for screen restrictions.
+- **Curios integration**: an addon will be released soon.
+- **New properties**: added new properties for mob restriction to prevent interaction and attack.
 
 ### Changes
 - **`markAsDirty` method**: now `markAsDirty` method works as expected.
