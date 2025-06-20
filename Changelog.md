@@ -5,7 +5,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 
 
 <details>
-<summary>[1.3.0] - DD-06-2025</summary>
+<summary>[1.3.0] - DD-06-2025 - 1.20.1</summary>
 
 ## [1.3.0] - DD-06-2025
 ### Added
@@ -16,20 +16,21 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Server stages managing**: added KubeJS methods to manipulate server stages.
 - **Command blacklist**: added command blacklist for region restrictions.
 - **Plugin manager**: brand new way to develop plugins for AStages using first-party methods.
-- **Create: Schematicannon integration**: an addon will be released soon.
-- **New restriction**: brand new loot restrictions.
-- **Loot and item/mob integration**: you will be able to create a loot restriction directly from item/mob restriction already developed.
+- **Create: Schematicannon integration**: an addon will be released soon. [#32](https://github.com/Alessandro-Casale/AStages/issues/32)
+- **New restriction**: brand new loot restrictions. [#27](https://github.com/Alessandro-Casale/AStages/issues/27)
+- **Loot and item/mob integration**: you will be able to create a loot restriction directly from item/mob restriction already developed. 
 - **Screen restrictions additions**: added custom checker for screen restrictions.
 - **Curios integration**: an addon will be released soon.
 - **New properties**: added new properties for mob restriction to prevent interaction and attack.
+- **Pufferfish Skills compatibility**: an addon will be released soon. [#24](https://github.com/Alessandro-Casale/AStages/issues/24)
 
 ### Changes
 - **`markAsDirty` method**: now `markAsDirty` method works as expected.
 - **Suggestion list**: now a suggestion list will be showed for simple restrictions to prevent error during id typing.
 
 ### Technical
-- **Solved bug**: solved a bug which prevents correct input/output setup for mechanical arm (Create mod).
-- **Solved bug**: solved a bug which doesn't clear crafting table for a restricted recipe.
+- **Solved bug**: solved a bug which prevents correct input/output setup for mechanical arm (Create mod). [#18](https://github.com/Alessandro-Casale/AStages/issues/18)
+- **Solved bug**: solved a bug which doesn't clear crafting table for a restricted recipe. [#33](https://github.com/Alessandro-Casale/AStages/issues/33)
 - **Solved bug**: solved a bug which prevents ore restrictions to be reloaded correctly.
 </details>
 
