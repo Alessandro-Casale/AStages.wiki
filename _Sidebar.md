@@ -14,6 +14,7 @@ Documentation:
         - [Effect](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Effect-Restriction)   
         - [Enchant](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Enchant-Restriction)  
         - [Item](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction) ([Old](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Item-Restriction-(OLD)))  
+        - [Loot](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Loot-Restriction)   
         - [Mob](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Mob-Restriction)   
         - [Ore](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Ore-Restriction)   
         - [Pet](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Pet-Restriction)   
@@ -22,7 +23,7 @@ Documentation:
         - [Screen](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction)   
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
 
-1. Addons
+1. Addons  
         - [Pufferfish Skill's](https://github.com/Alessandro-Casale/AStages/wiki/)   
 
 1. [Restriction (via commands)](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))  
