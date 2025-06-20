@@ -1,4 +1,4 @@
-# AStages Enchant Restriction
+# AStages Loot Restriction
 
 ## Overview
 > [!CAUTION]
