@@ -9,21 +9,21 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 
 ## [1.3.0] - DD-06-2025
 ### Added
-- **New `remove` command**: added `remove` commands for simple restrictions.
+- **New `remove` command**: added `remove` commands for simple restrictions. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))
 - **New `astages hand` command**: added and info command for item restrictions.
-- **Added `setHiddenName` method**: added `setHiddenName` method for item restrictions.
+- **Added `setHiddenName` method**: added `setHiddenName` method for item restrictions. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))
 - **Dynamic add/delete**: finally completely supported dynamic add/delete operations and client synchronization for all restrictions.
-- **Server stages managing**: added KubeJS methods to manipulate server stages.
-- **Command blacklist**: added command blacklist for region restrictions.
+- **Server stages managing**: added KubeJS methods to manipulate server stages. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/Utils#methods-for-server-stages-server-side)
+- **Command blacklist**: added command blacklist for region restrictions. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Region-Restriction#properties)
 - **Plugin manager**: brand new way to develop plugins for AStages using first-party methods.
 - **Create: Schematicannon integration**: an addon will be released soon. [#32](https://github.com/Alessandro-Casale/AStages/issues/32)
-- **New restriction**: brand new loot restrictions. [#27](https://github.com/Alessandro-Casale/AStages/issues/27)
-- **Loot and item/mob integration**: you will be able to create a loot restriction directly from item/mob restriction already developed. 
-- **Screen restrictions additions**: added custom checker for screen restrictions.
+- **New restriction**: brand new loot restrictions. [#27](https://github.com/Alessandro-Casale/AStages/issues/27) [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Loot-Restriction)
+- **Loot and item/mob integration**: you will be able to create a loot restriction directly from item/mob restriction already developed. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Loot-Restriction#association)
+- **Screen restrictions additions**: added custom checker for screen restrictions. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction#custom-checker)
 - **Curios integration**: an addon will be released soon.
-- **New properties**: added new properties for mob restriction to prevent interaction and attack.
+- **New properties**: added new properties for mob restriction to prevent interaction and attack. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction#custom-checker)
 - **Pufferfish Skills compatibility**: an addon will be released soon. [#24](https://github.com/Alessandro-Casale/AStages/issues/24)
-- **New customisation methods**: brand new methods for the customisation of singular stages.
+- **New customisation methods**: brand new methods for the customisation of singular stages. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction#custom-checker)
 
 ### Changes
 - **`markAsDirty` method**: now `markAsDirty` method works as expected.
