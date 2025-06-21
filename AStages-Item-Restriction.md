@@ -55,7 +55,7 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "che
     .setCanItemBeRightClicked(false)
     .setCanInteractWithBlock(false)
     .setCanBeDig(true)
-    .setHiddenName(stack => Component.literal("Better unfamiliar item display name").append(stack.getHoverName()).withStyle("green"))
+    @Since("1.3.0") .setHiddenName(stack => Component.literal("Better unfamiliar item display name").append(stack.getHoverName()).withStyle("green"))
     .setDropMessage(stack => Component.literal("Custom message for item").append(stack.getHoverName()).withStyle("green"))
     .setAttackMessage(stack => ...)
     .setPickupMessage(stack => ...)
