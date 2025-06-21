@@ -20,19 +20,6 @@ Several addons are under development! Already done are:
 - Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Mod recipes support: [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) (another mod that is integrated with AStages, by @Sixih).
 
-## Key Features
-
-- **Custom Player Stages**: Define and manage stages that players can unlock through progression.
-- **Item Restrictions**: Control which items players can access in each stage.
-- **Mob Restrictions**: Limit the spawn of specific mobs (and, also, replace their spawn) based on the player's progression.
-- **Dimension Access Control**: Restrict access to certain dimensions until players reach the appropriate stage.
-- **Screen Restrictions**: Disable opening block entity menus until players reach the appropriate stage.
-- **Ore Restrictions**: Replace block texture with another one based on the player's progression.
-- **Flexible Configuration**: Easily configure stages and restrictions to fit any modpack or server setup.
-- **KubeJS Integration**: Easily configure all you need via KubeJS scripts (and with json files soon) and default `PlayerEvents` stages methods were updated to be compatible with new system. 
-
-This mod is ideal for modpack creators and server admins looking to create structured, stage-based gameplay experiences.
-
 ## Customization
 > [!CAUTION]
 > Lot of informations about customization only work for versions above 0.5.0!
@@ -78,6 +65,8 @@ AStages.customizeStage('stage')
     .setAddSubTitle('with add subtitle') // Example
     .setRemoveTitle('Stage removed!') // Example
     .setRemoveSubTitle('with remove subtitle') // Example
+    @Since("1.3.0") .setAddChatMessage('Custom chat message for add operation') // Example
+    @Since("1.3.0") .setRemoveChatMessage('Custom chat message for remove operation') // Example
     .setFadeIn(20) // Default
     .setFadeOut(20) // Default
     .setStay(60) // Default
