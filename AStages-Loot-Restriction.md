@@ -64,3 +64,27 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
         return Item.empty // Default result for anything else.
     })
 ```
+
+### Association
+> [!CAUTION]
+> AItemPredicateRestriction item restriction type is NOT supported!
+
+A fantastic way to integrate loot restrictions with item and mob restrictions is through association. It's not a complex concept: simply it adds two new methods to item and mob restrictions, `associateLootRestriction()` and `associateLootRestriction(custom_id)`, to instantiate a new loot restriction from the properties already set up in the current item or mob restriction. 
+
+You MUST use only one of the two methods described above!
+
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForItem('astages/item', 'stage_item', 'oak_log')
+    .associateLootRestriction('custom_id_for_loot_restriction')
+    .associateLootRestriction() // astages/item/loot -> /loot will be added at the end of the current item restriction id
+```
+
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForMob('astages/mob', 'stage_mob', 'slime')
+    .associateLootRestriction('custom_id_for_loot_restriction')
+    .associateLootRestriction() // astages/mob/loot -> /loot will be added at the end of the current mob restriction id
+```
+
+The methods create a brand new loot restriction with custom id (or default one) and the same stage of the item or mob restriction. Going forward, for mob restrictions simply sets the `restrictForEntities(...)` method to the same entity types locked in the original restriction, and `setEntityFilter(...)` is set to `AFilter.ALL` to remove all drops. While, for item restrictions, it depends on the type of restriction: for AItemRestriction it restricts all items; for AItemTagRestriction it restricts all tags and add all ignored items; for AItemModRestriction it restricts all mods, while ignoring items and tags; in particular, for ALL item restrictions association, the method `applyForEveryLootTableAndDrop(...)` is set to true, meaning that the item will be removed from all loot tables and mob drops. 
