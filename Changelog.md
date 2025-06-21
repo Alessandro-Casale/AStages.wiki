@@ -23,6 +23,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Curios integration**: an addon will be released soon.
 - **New properties**: added new properties for mob restriction to prevent interaction and attack.
 - **Pufferfish Skills compatibility**: an addon will be released soon. [#24](https://github.com/Alessandro-Casale/AStages/issues/24)
+- **New customisation methods**: brand new methods for the customisation of singular stages.
 
 ### Changes
 - **`markAsDirty` method**: now `markAsDirty` method works as expected.
