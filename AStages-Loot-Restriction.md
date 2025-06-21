@@ -44,7 +44,7 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
     .setLootTableFilter('partial') // Can be 'partial' or 'all': if set to 'all', all loot tables items will be removed! (Ignore restrictItems, restrictTags, and so on... methods).
 ```
 
-### Replacer
+### Custom Replacer
 > [!NOTE]
 > You need to know at least the basics of Java (Minecraft) and JavaScript (KubeJS) to understand how this method works!
 
