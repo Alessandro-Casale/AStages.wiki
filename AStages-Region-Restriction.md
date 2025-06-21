@@ -39,6 +39,9 @@ AStages.addRestrictionForRegion("astages/region4", "stage_region", "sphere", new
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
+> [!WARNING]
+> `#setPerformCommands`, `#addDisabledCommands` and `#setCommandMessage` methods only works for AStages 1.3.0 and above!
+
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForRegion("astages/region1", "stage_region", "cube", new BlockPos(0, 0, 0), 10, 10, 10)
@@ -48,4 +51,7 @@ AStages.addRestrictionForRegion("astages/region1", "stage_region", "cube", new B
     .setEnableMobSpawning(false)
     .setInteractMessage(() => Component.literal("Custom message for region!").withStyle("green"))
     .setDimension('minecraft:overworld') // EXAMPLE: enable this restriction only a specific dimension
+    .setPerformCommands(false) // If set to false, it disables execution of the commands defined in method 'addDisabledCommands'
+    .addDisabledCommands('forge tps', '/home') // '/' is ignored!
+    .setCommandMessage(commandExecuted => ...)
 ```
