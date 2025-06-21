@@ -29,3 +29,9 @@ I'm excited to introduce a new **Command-Based Restrictions System** to the mod!
 '/astages restrict <id> <stage> structure <structure>'
 '/astages restrict <id> <stage> tame <mob>'
 ```
+
+```js
+// To remove simple restrictions there is a bran new method introduced in AStages 1.3.0!
+
+'/astages remove_restrict <id> <type>' // type is on of the types used above!
+```
