@@ -23,6 +23,9 @@ AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
+> [!WARNING]
+> `#setCanBeAttacked`, `#setCanBeRightClicked`, `#setAttackMessage` and `#setInteractionMessage` methods only works for AStages 1.3.0 and above!
+
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForMob("mob", "astages/mob", "minecraft:slime")
@@ -35,7 +38,11 @@ AStages.addRestrictionForMob("mob", "astages/mob", "minecraft:slime")
     .setMaxLightLevel(7) // EXAMPLE: restrict spawn below specific light level
     .restrictBiomeSpawn("minecraft:plains") // EXAMPLE: restrict spawn only for MORE biomes here
     .setDimension("minecraft:overworld") // EXAMPLE: restrict spawn only for ONE dimension here
+    .setCanBeAttacked(true)
+    .setCanBeRightClicked(true)
     .setJadeMobMessage(() => Component.literal("New mob message!").withStyle("green")) // If entity spawns, this message will be shown by Jade
+    .setAttackMessage(() => ...)
+    .setInteractionMessage(() => ...)
 ```
 
 You can restrict the following mob spawn types (Enum: MobSpawnType - Minecraft base game): natural, chunk_generation, spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol.
