@@ -25,6 +25,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Pufferfish Skills compatibility**: an addon will be released soon. [#24](https://github.com/Alessandro-Casale/AStages/issues/24)
 - **New customisation methods**: brand new methods for the customisation of singular stages. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction#custom-checker)
 - **New Discord Server**: check CurseForge page to get more info.
+- **Server staging**: added server stages support for structure restrictions.
 
 ### Changes
 - **`markAsDirty` method**: now `markAsDirty` method works as expected.
