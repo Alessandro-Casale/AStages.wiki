@@ -59,14 +59,17 @@ One of main features of this mod is the possibility to customize almost everythi
 
 With KubeJS you can also create custom looks for stages! If you want to create custom styles, each method accept `Component`s as parameter.
 
+> [!WARNING]
+> `#setAddChatMessage` and `#setRemoveChatMessage` methods only work for AStages 1.3.0 and above!
+
 ```js
 AStages.customizeStage('stage')
     .setAddTitle('Stage unlocked!') // Default
     .setAddSubTitle('with add subtitle') // Example
     .setRemoveTitle('Stage removed!') // Example
     .setRemoveSubTitle('with remove subtitle') // Example
-    @Since("1.3.0") .setAddChatMessage('Custom chat message for add operation') // Example
-    @Since("1.3.0") .setRemoveChatMessage('Custom chat message for remove operation') // Example
+    .setAddChatMessage('Custom chat message for add operation') // Example
+    .setRemoveChatMessage('Custom chat message for remove operation') // Example
     .setFadeIn(20) // Default
     .setFadeOut(20) // Default
     .setStay(60) // Default
