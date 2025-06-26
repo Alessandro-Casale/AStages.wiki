@@ -33,5 +33,5 @@ I'm excited to introduce a new **Command-Based Restrictions System** to the mod!
 ```js
 // To remove simple restrictions there is a brand new method introduced in AStages 1.3.0!
 
-'/astages remove_restrict <id> <type>' // type is on of the types used above!
+'/astages remove_restrict <id> <type>' // type is onr of the types used above!
 ```
