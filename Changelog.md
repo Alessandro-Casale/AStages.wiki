@@ -26,6 +26,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **New customisation methods**: brand new methods for the customisation of singular stages. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Screen-Restriction#custom-checker)
 - **New Discord Server**: check CurseForge page to get more info.
 - **Server staging**: added server stages support for structure restrictions.
+- **Container check**: added containers check for item restrictions with new property, `setCanBeStoredInContainers`.
 
 ### Changes
 - **`markAsDirty` method**: now `markAsDirty` method works as expected.
