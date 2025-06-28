@@ -37,7 +37,7 @@ AStages.addRestrictionForPredicate("astages/item5", "stage_item", "astages:rarit
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
 > [!WARNING]
-> `#setHiddenName` method only works for AStages 1.3.0 and above!
+> `#setHiddenName` and `#setCanBeStoredInContainers` methods only work for AStages 1.3.0 and above!
 
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
@@ -45,6 +45,7 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "che
     .setPickUpDelay(60)
     .setCanAttack(false)
     .setCanBeStoredInInventory(false)
+    .setCanBeStoredInContainers(false)
     .setCanBeEquipped(false)
     .setCanPickedUp(false)
     .setHideTooltip(true) // Tooltip when mouse is hover an item -> Set custom message with #setHiddenName method
