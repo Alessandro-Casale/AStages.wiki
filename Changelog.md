@@ -5,7 +5,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 
 
 <details>
-<summary>[1.3.0] - 30-06-2025 - 1.20.1</summary>
+<summary>[1.3.0] - 30-06-2025 - 1.20.1/1.21.1</summary>
 
 ## [1.3.0] - 30-06-2025
 ### Added
