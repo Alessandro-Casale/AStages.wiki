@@ -5,9 +5,9 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 
 
 <details>
-<summary>[1.3.0] - DD-06-2025 - 1.20.1</summary>
+<summary>[1.3.0] - 30-06-2025 - 1.20.1</summary>
 
-## [1.3.0] - DD-06-2025
+## [1.3.0] - 30-06-2025
 ### Added
 - **New `remove` command**: added `remove` commands for simple restrictions. [Wiki](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))
 - **New `astages hand` command**: added and info command for item restrictions.
