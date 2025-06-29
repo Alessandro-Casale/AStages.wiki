@@ -37,6 +37,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Solved bug**: solved a bug which doesn't clear crafting table for a restricted recipe. [#33](https://github.com/Alessandro-Casale/AStages/issues/33)
 - **Solved bug**: solved a bug which prevents ore restrictions to be reloaded correctly.
 - **Solved bug**: solved a bug which shows an empty chat message after add/remove stage operations.
+- **Solved bug**: solved a bug which shows restricted items/recipes in Jei after server reload.
 </details>
 
 
