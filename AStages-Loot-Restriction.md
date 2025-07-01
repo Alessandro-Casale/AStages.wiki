@@ -69,6 +69,9 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
 > [!CAUTION]
 > AItemPredicateRestriction item restriction type is NOT supported!
 
+> [!WARNING]
+> It's highly recommended to use this methods before setting any property!
+
 A fantastic way to integrate loot restrictions with item and mob restrictions is through association. It's not a complex concept: simply it adds two new methods to item and mob restrictions, `associateLootRestriction()` and `associateLootRestriction(custom_id)`, to instantiate a new loot restriction from the properties already set up in the current item or mob restriction. 
 
 You MUST use only one of the two methods described above!
