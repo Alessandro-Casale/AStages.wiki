@@ -8,9 +8,7 @@ In your skill configuration file (`definitions.json` for 1.20.1), you can define
 
 > [!WARNING]
 >`operation` is the field that defines if the stage will be added or removed. For readability is highly recommended to use either `add` or `remove` as parameters: the first one for adding a stage, the second one for removing; anyway, under the hood, the mod does NOT discriminant any other string and checks only the starting letter for remove: simplifying, if the `operation` starts with `r` is considered as `remove` operation, otherwise `add`.
-
-> [!NOTE]
-> For instance, as above, `r`, `remove`, `raspberry`, `red` and so on are considered as `remove`. (Because they start with `r`).
+> For instance, as above, `r`, `remove`, `raspberry`, `red` and so on are considered as `remove`. (Because they start with `r`).  
 > While, `add`, `added`, `top`, `fantastic` and so on are considered as `add`. (Just because they DON'T start with `r`).
 
 ```js
