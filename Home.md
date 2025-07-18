@@ -18,6 +18,8 @@ Several addons are under development! Already done are:
 - In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Jade support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- Pufferfish's Skills: [AStages Pufferfish's Skills](https://www.curseforge.com/minecraft/mc-mods/astages-pufferfishs-skills) (first-party addon).
+- Curios API: [AStages Curios](https://www.curseforge.com/minecraft/mc-mods/astages-curios) (first-party addon).
 - Mod recipes support: [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) (another mod that is integrated with AStages, by @Sixih).
 
 ## Customization
