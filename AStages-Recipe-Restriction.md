@@ -13,7 +13,7 @@ Recipe restrictions controls access to specific crafting recipes based on player
 | **Method**                  | **Description**                                         | **Parameters**                          | **Returns**             |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|-------------------------|
 | `AStages.addRestrictionForRecipe(id, stage, recipeType, recipeId)`    | Create and add generic recipe restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`recipeType`: recipe type of the current recipe.<br>`recipeId `: recipe id to be restricted. | ARecipeRestriction |
-| `AStages.addRestrictionForModRecipe(id, stage, modId)`    | Create and add recipe restrictions for whole mods. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`modId`: mod identifier. | ARecipeRestriction |
+| `AStages.addRestrictionForModRecipe(id, stage, modId)`    | Create and add recipe restrictions for whole mods. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`modId`: mod identifier. | ARecipeModRestriction |
 ---
 
 ## Examples
