@@ -6,6 +6,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 <details>
 <summary>[1.4.0] - 16-08-2025 - 1.20.1/1.21.1</summary>
 ## [1.4.0] - 16-08-2025 for both 1.20.1 and 1.21.1
+
 ### Added
 - **Added support for block drops**: added support for block loot tables for loot restrictions.
 - **Added server staging**: added server staging support for dimension restrictions.
@@ -15,8 +16,10 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **New properties for ore restrictions**: sdded a way to lock all states of a block for ore restrictions.
 - **New configs**: added custom configs for restrictions.
 - **Custom whitelist**: new whitelist for containers (by default, only Barrels and Chests are whitelisted).
+
 ### Changes
 - **Plugins**: global support for attributes attachment.
+
 ### Technical
 - **Solved bug**: solved a bug which prevents simple ore restrictions command to work as expected.
 - **Solved bug**: solved a bug which prevents simple ore restrictions to be reload correctly.
