@@ -3,6 +3,39 @@
 Starting from version **0.6.0**, I'll document the changes made to the project here.  
 I am too lazy to include all the previous versions (sorry!), but going forward, I'll keep this updated with each new release. 🎉
 
+<details>
+<summary>[1.4.0] - 16-08-2025 - 1.20.1/1.21.1</summary>
+## [1.4.0] - 16-08-2025 for both 1.20.1 and 1.21.1
+### Added
+- **Added support for block drops**: added support for block loot tables for loot restrictions.
+- **Added server staging**: added server staging support for dimension restrictions.
+- **Completely rewrite of ore restrictions**: ore restrictions were completely rewritten, this includes color mapping, support for items, changed render type, destroy speed, face rendering and so on.
+- **New command**: new command for ore restrictions.
+- **New command**: new `astages_utils` commands.
+- **New properties for ore restrictions**: sdded a way to lock all states of a block for ore restrictions.
+- **New configs**: added custom configs for restrictions.
+- **Custom whitelist**: new whitelist for containers (by default, only Barrels and Chests are whitelisted).
+### Changes
+- **Plugins**: global support for attributes attachment.
+### Technical
+- **Solved bug**: solved a bug which prevents simple ore restrictions command to work as expected.
+- **Solved bug**: solved a bug which prevents simple ore restrictions to be reload correctly.
+- **Solved bug**: solved a bug which removes enchantments from enchanted books/items.
+- **Solved bug**: solved a bug which prevents structure data to be stored correctly.
+- **Solved bug**: solved bug which prevents command for structure type to work correctly.
+- **Solved bug**: solved bug which prevents command for armor type to work correctly.
+- **Solved bug**: solved bug which displays incorrect tooltip for armor restrictions.
+- **Solved bug**: solved stage synchronisation with clients.
+- **Solved bug**: solved a bug which prevents custom stages from appear in the suggestion list.
+- **New Type Wrapper**: added type wrapper for ATime class.
+- **Solved bug**: solved a bug using inControl mod.
+- **Solved bug**: solved bug using vanilla crafter. (1.21.X only).
+- **Solved bug**: solved bug using FastWorkbench mod. (1.21.X only).
+- **Solved bug**: solved bug which prevents containers to work as expected.
+
+This build includes experimental features that MUST be manually actived.
+</details>
+
 
 <details>
 <summary>[1.3.0] - 01-07-2025 - 1.20.1/1.21.1</summary>
