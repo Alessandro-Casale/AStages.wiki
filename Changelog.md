@@ -6,7 +6,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 <details>
 <summary>[1.4.0] - 16-08-2025 - 1.20.1/1.21.1</summary>
 
-## [1.4.0] - 16-08-2025 for both 1.20.1 and 1.21.1
+## [1.4.0] - 16-08-2025
 ### Added
 - **Added support for block drops**: added support for block loot tables for loot restrictions.
 - **Added server staging**: added server staging support for dimension restrictions.
