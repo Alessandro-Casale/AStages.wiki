@@ -13,7 +13,7 @@ I am too lazy to include all the previous versions (sorry!), but going forward, 
 - **Completely rewrite of ore restrictions**: ore restrictions were completely rewritten, this includes color mapping, support for items, changed render type, destroy speed, face rendering and so on.
 - **New command**: new command for ore restrictions.
 - **New command**: new `astages_utils` commands.
-- **New properties for ore restrictions**: sdded a way to lock all states of a block for ore restrictions.
+- **New properties for ore restrictions**: added a way to lock all states of a block for ore restrictions.
 - **New configs**: added custom configs for restrictions.
 - **Custom whitelist**: new whitelist for containers (by default, only Barrels and Chests are whitelisted).
 ### Changes
