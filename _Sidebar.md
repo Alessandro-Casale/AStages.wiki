@@ -24,6 +24,7 @@ Documentation:
         - [Structure](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Structure-Restriction)   
 
 1. Addons  
+        - [Curios API](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Curios-API)   
         - [Pufferfish Skill's](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
 
 1. [Restriction (via commands)](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))  
