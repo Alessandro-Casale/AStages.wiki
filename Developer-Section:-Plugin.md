@@ -206,7 +206,7 @@ Each folder is created using:
 3. A `Ref<Path>` to store the resolved filesystem path (can be `null` if you don’t need direct access)  
 4. An optional lambda to define **nested subfolders**
 
-This method is essential for plugins that need to store per-world data, configurations, caches, or generated files. (Stage system is based on this folder system).
+This method is essential for plugins that need to store per-world data, configurations, caches, or generated files. ([Stage system](https://github.com/Alessandro-Casale/AStages/blob/1.20.X/src/main/java/com/alessandro/astages/api/AStagesFolderSystem.java) is based on this folder system).
 
 Once registered, AStages automatically resolves and manages these folders based on the currently loaded world, ensuring correct server-dependent paths.
 
