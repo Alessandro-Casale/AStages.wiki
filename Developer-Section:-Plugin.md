@@ -9,6 +9,22 @@
 
 This interface provides hooks for synchronizing data with clients, executing code before and after scripts are reloaded, and managing plugin-specific resources, while ensuring proper integration with the core AStages system.
 
+## Plugin Identifier
+
+Every `AStagesPlugin` **must** define a unique identifier by overriding the `id()` method. This ID is required by AStages to correctly register, load, and reference the plugin within the system.
+
+The identifier must be a valid `ResourceLocation`. A helper method, `AResourceLocation#fromNamespaceAndPath`, can be used to quickly generate one, as it is valid in both 1.20.X and 1.21.X.
+
+The value should be unique to your plugin to prevent conflicts with other AStages integrations.
+
+```java
+public class YourPlugin implements AStagesPlugin {
+    @Override
+    public ResourceLocation id() {
+        return AResourceLocation.fromNamespaceAndPath(YourMod.MODID, "astages_plugin");
+    }
+}
+```
 
 ## Methods
 
