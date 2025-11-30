@@ -81,6 +81,7 @@ AStages uses it specifically to **update networking-dependent features**, such a
 The server is required because without a valid server reference the plugin cannot safely send packets—doing so would cause a networking error.
 
 ```java
+@NotNullParams
 public class YourPlugin implements AStagesPlugin {
     public static final CustomManager CUSTOM_INSTANCE = ...;
 
@@ -125,6 +126,7 @@ Managers are responsible for processing, validating, updating, or caching restri
 Registering a manager here ensures that AStages recognizes it.
 
 ```java
+@NotNullParams
 public class YourPlugin implements AStagesPlugin {
     // This line is required because restriction types are registries
     // Remember to register it in your mod main class, under mod event bus
@@ -135,6 +137,91 @@ public class YourPlugin implements AStagesPlugin {
     @Override
     public void registerManagers(ManagerContainer container) {
         container.register(YOUR_TYPE, CUSTOM_INSTANCE);
+    }
+}
+```
+</details>
+
+<details>
+<summary>AStagesPlugin#attachAttributes: add new attributes to existing restriction types.</summary>
+
+### `AStagesPlugin#attachAttributes`
+
+Called to allow plugins to **add attributes to pre-existing restriction classes**.  
+Attributes extend the behavior or data of a restriction by attaching additional values or logic to it.
+
+This method is useful when a plugin wants to enhance a restriction type—such as adding flags, counters, conditions, or custom metadata—without creating a new restriction from scratch.
+
+You may provide:
+
+- The **restriction class** to modify  
+- The **attribute** to attach  
+- Optionally, a **default initial value**
+
+Once added, all instances of the specified restriction class will include the attribute, and its value will be handled automatically by AStages.
+
+```java
+@NotNullParams
+public class YourPlugin implements AStagesPlugin {
+    @Override
+    public void attachAttributes(AttributeContainer container) {
+        // Add attribute without initial value
+        container.addAttribute(AItemRestriction.class, YourAttributes.CUSTOM_ATTRIBUTE);
+
+        // Add attribute with initial value
+        container.addAttribute(AItemRestriction.class, YourAttributes.CUSTOM_ATTRIBUTE, 10);
+    }
+}
+```
+</details>
+
+<details>
+<summary>AStagesPlugin#registerFolders: create world-dependent folder structures and access their paths.</summary>
+
+### `AStagesPlugin#registerFolders`
+
+Called to create and register **server-dependent folder structures** inside the world's directory.  
+This system allows plugins to easily define directory trees and automatically gain access to their resolved paths during runtime.
+
+Each folder is created using:
+
+1. An `ADirectoryResource` representing the folder’s name  
+2. A boolean indicating whether the folder is the **root** (only one root folder is allowed)  
+3. A `Ref<Path>` to store the resolved filesystem path (can be `null` if you don’t need direct access)  
+4. An optional lambda to define **nested subfolders**
+
+This method is essential for plugins that need to store per-world data, configurations, caches, or generated files. (Stage system is based on this folder system).
+
+Once registered, AStages automatically resolves and manages these folders based on the currently loaded world, ensuring correct server-dependent paths.
+
+```java
+@NotNullParams
+public class YourPlugin implements AStagesPlugin {
+    public static final ADirectoryResource YOUR_DATA_DIR = new ADirectoryResource("yourdata");
+    public static final ADirectoryResource SUB_FOLDER_DATA_DIR = new ADirectoryResource("subfolder");
+    public static final ADirectoryResource SUB_SUB_FOLDER_DATA_DIR = new ADirectoryResource("subsubfolder");
+
+    private static final Ref<Path> subSubFolder = new Ref<>();
+
+    @Override
+    public void registerFolders(FolderContainer container) {
+        // Create root folder inside the world directory
+        var root = new AFolder(YOUR_DATA_DIR, true, null);
+
+        // Define subfolders
+        root
+            .subFolder(SUB_FOLDER_DATA_DIR, false, null, subFolder -> {
+                // Nested subfolder, store its resolved path into subSubFolder
+                subFolder.subFolder(SUB_SUB_FOLDER_DATA_DIR, false, subSubFolder);
+            })
+            .subFolder(...);
+
+        // Register root
+        container.register(root);
+    }
+
+    public static Path getSubSubFolderPath() {
+        return subSubFolder.getValue();
     }
 }
 ```
