@@ -146,7 +146,7 @@ Registering a manager here ensures that AStages recognizes it.
 public class YourPlugin implements AStagesPlugin {
     // This line is required because restriction types are registries
     // Remember to register it in your mod main class, under mod event bus
-    public static final DeferredRegister<ARestrictionType> RESTRICTION_TYPES = ARestrictionType.setCurrentDeferredRegister(DeferredRegister.create(AStagesRegistries.Keys.RESTRICTION_TYPES, YourMod.MODID));
+    public static final DeferredRegister<ARestrictionType> RESTRICTION_TYPES = ARestrictionType.setCurrentDeferredRegister(DeferredRegister.create(AStagesRegistries.RESTRICTION_TYPES, YourMod.MODID));
     public static final ARestrictionType YOUR_TYPE = ARestrictionType.create("your_type");
     public static final CustomManager CUSTOM_INSTANCE = ...;
 
@@ -192,9 +192,9 @@ public class YourPlugin implements AStagesPlugin {
 </details>
 
 <details>
-<summary>AStagesPlugin#registerFolders: create world-dependent folder structures and access their paths.</summary>
+<summary>AStagesPlugin#registerConfigFolders // #registerServerFolders: create under config folder or world-dependent folder structures and access their paths.</summary>
 
-### `AStagesPlugin#registerFolders`
+### `AStagesPlugin#registerConfigFolders // #registerServerFolders `
 
 Called to create and register **server-dependent folder structures** inside the world's directory.  
 This system allows plugins to easily define directory trees and automatically gain access to their resolved paths during runtime.
@@ -202,9 +202,10 @@ This system allows plugins to easily define directory trees and automatically ga
 Each folder is created using:
 
 1. An `ADirectoryResource` representing the folder’s name  
-2. A boolean indicating whether the folder is the **root** (only one root folder is allowed)  
 3. A `Ref<Path>` to store the resolved filesystem path (can be `null` if you don’t need direct access)  
 4. An optional lambda to define **nested subfolders**
+
+Special cases are roots (only one allowed in each tree) defined using custom `AFolder#root` method.
 
 This method is essential for plugins that need to store per-world data, configurations, caches, or generated files. ([Stage system](https://github.com/Alessandro-Casale/AStages/blob/1.20.X/src/main/java/com/alessandro/astages/api/AStagesFolderSystem.java) is based on this folder system).
 
@@ -220,15 +221,15 @@ public class YourPlugin implements AStagesPlugin {
     private static final Ref<Path> subSubFolder = new Ref<>();
 
     @Override
-    public void registerFolders(FolderContainer container) {
+    public void registerServerFolders(FolderContainer container) {
         // Create root folder inside the world directory
-        var root = new AFolder(YOUR_DATA_DIR, true, null);
+        var root = AFolder.root(YOUR_DATA_DIR, null);
 
         // Define subfolders
         root
-            .subFolder(SUB_FOLDER_DATA_DIR, false, null, subFolder -> {
+            .subFolder(SUB_FOLDER_DATA_DIR, null, subFolder -> {
                 // Nested subfolder, store its resolved path into subSubFolder
-                subFolder.subFolder(SUB_SUB_FOLDER_DATA_DIR, false, subSubFolder);
+                subFolder.subFolder(SUB_SUB_FOLDER_DATA_DIR, subSubFolder);
             })
             .subFolder(...);
 
@@ -241,4 +242,9 @@ public class YourPlugin implements AStagesPlugin {
     }
 }
 ```
+</details>
+
+<details>
+<summary>AStagesPlugin#registerSimpleRestriction: register custom simple restrictions and related things.</summary>
+
 </details>
