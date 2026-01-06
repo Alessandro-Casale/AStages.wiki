@@ -31,14 +31,11 @@ Documentation:
 	Brand new and intuitive way to add restriction!
 
 1. Developers  
-        - [Attributes](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Curios-API)   
-        - [Folder System](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
-        - [Managers](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
         - [Plugin](https://github.com/Alessandro-Casale/AStages/wiki/Developer-Section:-Plugin)   
-        - [Restriction Types](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
-        - [Restrictions](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
-        - [Stage System](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
-        - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
+        - [Restrictions]()   
+        - [Simple Restrictions](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
+        - [Stage System]()   
+        - [Utils]()   
 
 1. [Q&A](https://github.com/Alessandro-Casale/AStages/wiki/Q&A)  
 	A place where questions are on the agenda!
