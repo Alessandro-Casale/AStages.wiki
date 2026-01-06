@@ -48,7 +48,7 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
 > [!NOTE]
 > You need to know at least the basics of Java (Minecraft) and JavaScript (KubeJS) to understand how this method works!
 
-The method `setReplacer` is used to add another layer of customisation to loot restrictions! When an item is removed from a loot table or mob drop, it is replaced with an empty stack (Item.empty), but with this method you can choose whatever you want!
+The method `setReplacer` is used to add another layer of customisation to loot restrictions! When an item is removed from a loot table or mob drop, it is replaced with an empty stack (`Item.empty`), but with this method you can choose whatever you want!
 
 The example below shows how to replace all rotten flashes with 10 blocks of emerald, managing anything else with normal behaviour.
 
