@@ -33,7 +33,7 @@ Documentation:
 1. Developers  
         - [Plugin](https://github.com/Alessandro-Casale/AStages/wiki/Developer-Section:-Plugin)   
         - [Restrictions]()   
-        - [Simple Restrictions](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
+        - [Simple Restrictions](https://github.com/Alessandro-Casale/AStages/wiki/Developer-Section:-Simple-Restrictions)   
         - [Stage System]()   
         - [Utils]()   
 
