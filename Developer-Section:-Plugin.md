@@ -247,4 +247,6 @@ public class YourPlugin implements AStagesPlugin {
 <details>
 <summary>AStagesPlugin#registerSimpleRestriction: register custom simple restrictions and related things.</summary>
 
+### See [Developer Section: Simple Restrictions](https://github.com/Alessandro-Casale/AStages/wiki/Developer-Section:-Simple-Restrictions) for more information regarding this method!
+
 </details>
