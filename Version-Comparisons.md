@@ -3,8 +3,8 @@ This page was created for providing informations about AStages version developme
 
 | **Version**                  | **First Version** | **Latest Version** | **Loader** | **Development Status** |
 |:----------------------------:|:-----------------:|:-----------------:|:----------:|:----------------------:|
-| 1.20.1                       | 0.0.1             | 1.4.0             | Forge      | ✅                     |
-| 1.21.1                       | 1.1.0             | 1.4.0             | NeoForge   | ✅                     |
+| 1.20.1                       | 0.0.1             | 2.0.0             | Forge      | ✅                     |
+| 1.21.1                       | 1.1.0             | 2.0.4             | NeoForge   | ✅                     |
 
 ---
 ## What's different in 1.21.1! (comparison with base version, 1.20.1)
