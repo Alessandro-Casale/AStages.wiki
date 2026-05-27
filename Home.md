@@ -35,7 +35,7 @@ AStages offers you two complementary paths to apply restrictions, adapting to bo
  1. **Via KubeJS Scripts (Recommended):** The most powerful method. It allows you to define complex restrictions at server startup and unlocks full customization of every single attribute.
  2. **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove, or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
 
-### Basic Restriction Parameters 
+## Basic Restriction Parameters 
 > [!IMPORTANT]
 > Multiple different restrictions (with different IDs) can be linked to the **same** Stage. This way, by unlocking a single Stage, the player will remove multiple restrictions simultaneously.
 To be valid, every single restriction must be registered with two fundamental and mandatory parameters:
@@ -43,7 +43,7 @@ To be valid, every single restriction must be registered with two fundamental an
    * *Examples of good IDs:* diamond_sword, lock_nether_phase_1, ban_fly_enchant, modid:utensils.
  * **Stage:** The name of the Stage required to unlock this restriction.
 
-### Attributes
+## Attributes
 Each type of restriction is not a simple ON/OFF switch. Each possesses a series of specific **Attributes (Properties)** that can be modified individually (an exclusive feature via *KubeJS*). This allows you to vary the behavior of the same restriction based on precise conditions.
 
 ___
