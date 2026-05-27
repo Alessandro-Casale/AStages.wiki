@@ -1,196 +1,74 @@
+# Welcome to the official AStages Wiki
+**AStages** is an advanced and lightweight framework for managing in-game progression. Designed for modpack creators, server administrators, and developers, AStages allows you to divide the gameplay experience into logical blocks called **Stages**, offering complete control over what a player can see, interact with, or use based on their path.
 
-Welcome to the AStages wiki!
+## How does AStages work?
+>[!NOTE]
+> As of version 2.0.0, stages can be added or removed even if the Player is offline.
+- By default, when a player first logs into the world, their Stage "container" is completely empty. In this state, every game element associated with a specific Stage is **restricted and inaccessible**.
+- The exact moment a Stage is added to the container, all content, blocks, recipes, or permissions associated with that stage are **instantly unlocked**. This approach gives you absolute control over progression, allowing you to decide exactly *when* and *how* a player can evolve.
 
-# AStages mod is OUT!
+## Player Scope & Server Scope
+One of the most interesting features of AStages is the logical separation of Stage containers (the **Scope**). You are not limited to managing individual users; you can manage the entire server.
 
-This mod introduces a new system for creating and managing player stages within Minecraft (Concept highly inspired to GameStages mods). It allows server admins and modpack developers to set up custom progression stages, restricting access to certain items, mods, and dimensions based on the player’s current stage.
+Scopes are divided into two categories:
+ * **Player-Scope:** The Stage is assigned to the individual player's container. Progression is strictly personal and follows the user wherever they go.
+ * **Server-Scope (Global Scope):** The Stage is assigned directly to the server. When a Stage is active at the Server level, it is considered **globally unlocked for all players**, regardless of the contents of their personal container.
 
-> [!CAUTION]
-> After 0.6.0 update, you can handle reloading with command `/reload` safely. Before that version, restrictions can't be correctly updated! See reloading section down below for an example: [Reloading](https://github.com/Alessandro-Casale/AStages/wiki#practical-examples).
+## Permanent & Temporary Stages
+Not all unlocks need to last forever. AStages introduces dynamic **Persistence** management, differentiating Stage stability based on the required gameplay.
+### 1. Permanent Stages (Persistent - Default Behavior)
+These are standard Stages. Once added to the container (Player or Server), they remain active indefinitely until a command or script explicitly decides to remove them.
+### 2. Temporary Stages (Non-persistent)
+A true game-changer for dynamic gameplay. **Temporary Stages** allow you to define a validity timer expressed in real time.
+ * The countdown of the Stage associated with the player advances **only while the player is actually online**.
+ * When the timer expires, the framework automatically and cleanly removes the Stage from its respective container (be it an individual Player or the Server), instantly restoring the restrictions.
 
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
+# The Restriction System
+If **Stages** represent the unlock keys in a player's journey, **Restrictions** are the padlocks placed in the game world. A restriction denies access to a specific mechanic (an item, a dimension, an enchantment) until the player (or the server) obtains the corresponding Stage.
 
-## Addons
-Several addons are under development! Already done are:
-- KubeJS support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- JEI/REI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- Jade support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- Pufferfish's Skills: [AStages Pufferfish's Skills](https://www.curseforge.com/minecraft/mc-mods/astages-pufferfishs-skills) (first-party addon).
-- Curios API: [AStages Curios](https://www.curseforge.com/minecraft/mc-mods/astages-curios) (first-party addon).
-- Mod recipes support: [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) (another mod that is integrated with AStages, by @Sixih).
+## How Do You Register a Restriction?
+AStages offers you two complementary paths to apply restrictions, adapting to both advanced modpack creators and server administrators:
+ 1. **Via KubeJS Scripts (Recommended):** The most powerful method. It allows you to define complex restrictions at server startup and unlocks full customization of every single attribute.
+ 2. **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove, or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
 
-## Customization
-> [!CAUTION]
-> Lot of informations about customization only work for versions above 0.5.0!
+## Basic Restriction Parameters 
+To be valid, every single restriction must be registered with two fundamental and mandatory parameters:
+ * **ID (Unique Identifier):** An arbitrary text string that identifies *that specific restriction*. It must be unique across the entire server to avoid conflicts.
+   * *Examples of good IDs:* restrizione_spada_diamante, blocco_nether_fase1, ban_fly_enchant, modid:utensils.
+ * **Stage:** The name of the Stage required to unlock this restriction.
+> ⚠️ **Programming Note:** Multiple different restrictions (with different IDs) can be linked to the **same** Stage. This way, by unlocking a single Stage, the player will remove multiple restrictions simultaneously.
 
-One of main features of this mod is the possibility to customize almost everything developer wants! Let's take a look at the `lang` file. Those above are all properties that you could override for creating different and fantastic ways to let the player know all his progress!
+### Attributes
+Each type of restriction is not a simple ON/OFF switch. Each possesses a series of specific **Attributes (Properties)** that can be modified individually (an exclusive feature via *KubeJS*). This allows you to vary the behavior of the same restriction based on precise conditions.
 
-> [!WARNING]
-> Changes below affect every message in the game! If you want to modify titles for a particular stage see the paragraph below or if you want to change a restriction message see the proper restriction type properties.
-```json
-{
-  "chat.astages.add": "Stage %s added successfully!",
-  "chat.astages.info.has_stages": "Stages unlocked by %s:",
-  "chat.astages.info.list_item": " - %s",
-  "chat.astages.info.no_stages": "No stages unlocked for player %s!",
-  "chat.astages.not_present": "Stages %s is not present in your stages",
-  "chat.astages.remove": "Stage %s removed successfully!",
-  "chat.astages.remove_all": "All stages removed successfully!",
-  "config.jade.plugin_astages.block_component_provider": "astages", // if you don't know what you're doing, you probably don't want to change this property :)
-  "message.astages.attach": "You don't know how to attack with the %s.",
-  "message.astages.breed": "You can't breed %s!",
-  "message.astages.dimension": "You can't visit this dimension!",
-  "message.astages.drop": "You dropped the %s.",
-  "message.astages.mine": "You do not know how to mine with the %s.",
-  "message.astages.mount": "You can't mount %s!",
-  "message.astages.pickup": "You couldn't pick up the %s.",
-  "message.astages.place": "You couldn't place the %s.",
-  "message.astages.screen": "You can't open this menu!",
-  "message.astages.tame": "You can't tame %s!",
-  "message.astages.use": "You don't know how to use the %s.",
-  "title.astages.add": "%s unlocked!",
-  "tooltip.astages.hidden_name": "Unfamiliar Item",
-  "tooltip.astages.item_description": "This item has been staged to [%s]",
-  "tooltip.astages.jade_integration.block": "Unfamiliar Block",
-  "tooltip.astages.jade_integration.item": "Unfamiliar Item"
-}
-```
+## The Catalog of Available Restrictions
+AStages provides no fewer than **13 categories** of restrictions, virtually covering every aspect of Minecraft gameplay. Below is the complete list with their respective operating logics:
+### 1. Item Restriction
+Manages access to items. In addition to preventing their use or crafting, it features advanced and optimized inventory management. It can even **restrict the capacity of containers** (e.g., chests, backpacks) to hold certain items, allowing you to customize and block specific interaction slots.
+### 2. Dimension Restriction
+Controls access to game dimensions. It can block entry permanently or manage progression via **stay timers** and **limits on the maximum number of accesses** allowed.
+### 3. Mob Restriction
+Inhibits entity spawning. You can block mob generation by filtering the process through advanced options such as light level, current biome, or specific dimension.
+### 4. Pet Restriction
+Intervenes in interaction mechanics with fauna and mounts. It allows you to selectively block **Breeding**, **Taming**, and **Mounting** (the ability to ride the entity).
+### 5. Ore Restriction
+Allows hiding or modifying interactions with ore blocks (and more) in the world, preventing players from gathering resources they are not yet ready for.
+### 6. Structure Restriction
+*(In Testing Phase)* Prevents access to and desecration of generated structures. It generates an actual **physical collision boundary** around the structure, blocking player entry, interactions, and even explosion damage directed at the structure itself.
+### 7. Loot Restriction
+Intercepts game Loot Tables. If a player does not have the required stage, forbidden items will be blocked and, if configured, **dynamically replaced** with other items determined by you.
+### 8. Menu Restriction
+Controls Graphical User Interfaces (GUIs). It blocks the opening of block or machinery menus, while simultaneously collecting and tracking exact information about the specific block the player attempted to interact with.
+### 9. Enchant Restriction
+Regulates the enchantment ecosystem. It can block the generation of books with a specific enchantment, the use of tools that possess it, and inhibits its application both within the *Enchanting Table* and the *Anvil*.
+### 10. Recipe Restriction
+Blocks the creation and transformation of materials. It natively intercepts all vanilla processing mechanics — including *Crafting*, *Smelting*, *Smoking*, *Blasting*, *Smithing*, *Stonecutter*, and *Campfire Cooking* — preventing the execution of the recipe directly server-side.
+### 11. Effect Restriction
+Regulates the application of status effects (buffs or debuffs) on the player. It allows you to completely deactivate a certain effect or to filter it surgically, blocking it only starting from a specific potency level (*amplifier*).
+### 12. Region Restriction
+Limits player interaction and the effects of explosions within circumscribed areas. The areas can be geometrically defined in two ways: as three-dimensional parallelepipeds (by setting the coordinate vectors (X_1, Y_1, Z_1 \rightarrow X_2, Y_2, Z_2)) or as spheres (by providing the center coordinates and the radius of action).
+### 13. Crop Restriction
+This restriction freezes the biological growth cycles of plants and crops, blocking their advancement through the various maturation stages (*ages*) predefined by the game.
 
-With KubeJS you can also create custom looks for stages! If you want to create custom styles, each method accept `Component`s as parameter.
-
-> [!WARNING]
-> `#setAddChatMessage` and `#setRemoveChatMessage` methods only work for AStages 1.3.0 and above!
-
-```js
-AStages.customizeStage('stage')
-    .setAddTitle('Stage unlocked!') // Default
-    .setAddSubTitle('with add subtitle') // Example
-    .setRemoveTitle('Stage removed!') // Example
-    .setRemoveSubTitle('with remove subtitle') // Example
-    .setAddChatMessage('Custom chat message for add operation') // Example
-    .setRemoveChatMessage('Custom chat message for remove operation') // Example
-    .setFadeIn(20) // Default
-    .setFadeOut(20) // Default
-    .setStay(60) // Default
-```
-
-There are also some properties that you can set in the `config` file `astages-common.toml`. The file appears like this one:
-
-```toml
-#Enable or disable if mod show a title for each stage add to a player
-"Enable Titles" = true
-#If previous setting is enabled, set the color of the title that appears
-#Allowed Values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE, OBFUSCATED, BOLD, STRIKETHROUGH, UNDERLINE, ITALIC, RESET
-"Title color" = "RED"
-```
-
-## Commands
-All commands provided utilities for developers to easily check/add/remove stages from player.
-```js
-// Add stage to player:
-'/astages add <player> <stage>'
-@Since("0.5.0") '/astages add <player> <stage> <silentChat> <silentTitle>'
-
-// Remove stage to player: 
-'/astages remove <player> <stage>'
-@Since("0.5.0") '/astages remove <player> <stage> <silentChat> <silentTitle>'
-
-// Remove all stage to player: 
-'/astages remove_all <player>'
-@Since("0.5.0") '/astages remove_all <player> <silentChat> <silentTitle>'
-
-// Get all stages for player: 
-'/astages info <player>'
-@Since("0.5.0") '/astages info' // get stages for player who perform the command.
-```
-
-## Basic Concepts
-
-The mod loads restrictions during server startup. The main class, `AStages`, provides all the necessary utilities for managing player stages and restrictions.
-
-- **Player Stage Management**: `AStages` includes methods to add and remove player stages, allowing you to control progression easily.
-- **Restriction Management**: Each restriction is initialized with an ID, a stage, and the specific item, mob, or dimension to block.
-- **Server-Side Scripts**: All scripts run **server-side** to ensure consistency and prevent client-side manipulation.
-- **Modifying Restrictions**: To modify any restriction, you simply need to retrieve it using the `AStages#getRestrictionById` method and then adjust its properties.
-
-## Practical Examples
-
-This section provides practical examples for using the methods in the `AStages` class.
-
-<details>
-<summary>Reloading section: reload script without restarting the game!</summary>
-
-### `Reloading section`
-
-You can easily add support for reloading with KubeJS server scripts by simply unwrap methods in any event. KubeJS automatically read the file again:
-
-```js
-// Without events! Only in a server script file!
-AStages.addRestrictionForItem(...)
-AStages.addRestrictionForOre(...)
-AStages.addRestrictionForArmor(...)
-```
-</details>
-
-<details>
-<summary>AStageEvents#added: triggered when a stage was added</summary>
-
-### `AStageEvents#added`
-
-Fired when a stage was added to a player. Below is an example of its usage:
-
-```js
-AStageEvents.added(event => {
-    event.player.tell("Added " + event.getStage())
-})
-
-// You can specify what stage listen to
-AStageEvents.added('stage_name', event => {
-    event.player.tell("Added stage_name")
-})
-```
-</details>
-
-<details>
-<summary>AStageEvents#removed: triggered when a stage was removed</summary>
-
-### `AStageEvents#removed`
-
-Fired when a stage was removed to a player. Below is an example of its usage:
-
-```js
-AStageEvents.removed(event => {
-    event.player.tell("Added " + event.getStage())
-})
-
-// You can specify what stage listen to
-AStageEvents.removed('stage_name', event => {
-    event.player.tell("Added stage_name")
-})
-```
-</details>
-
-<details>
-<summary>AStages#getRestrictionById: get restrictions</summary>
-
-### `AStages#getRestrictionById`
-
-To retrieve and modify a restriction, use the `AStages#getRestrictionById` method. Below is an example of how to retrieve a restriction by its ID:
-
-```js
-// Generic Function
-AStages.getRestrictionById(type, id)
-
-// Example
-AStages.getRestrictionById("item", "astages/item")
-AStages.getRestrictionById("mob", "astages/mob")
-AStages.getRestrictionById("dimension", "astages/dimension")
-AStages.getRestrictionById("screen", "astages/screen")
-AStages.getRestrictionById("ore", "astages/ore")
-AStages.getRestrictionById("pet", "astages/pet")
-AStages.getRestrictionById("recipe", "astages/recipe")
-```
-</details>
+## Further Reading
+To discover the full list of **Attributes** and practical code examples for each restriction, consult the dedicated pages in the sidebar menu.
