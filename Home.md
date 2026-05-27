@@ -16,12 +16,12 @@ Scopes are divided into two categories:
 
 ## Permanent & Temporary Stages
 Not all unlocks need to last forever. AStages introduces dynamic **Persistence** management, differentiating Stage stability based on the required gameplay.
-### 1. Permanent Stages (Persistent - Default Behavior)
-These are standard Stages. Once added to the container (Player or Server), they remain active indefinitely until a command or script explicitly decides to remove them.
-### 2. Temporary Stages (Non-persistent)
-A true game-changer for dynamic gameplay. **Temporary Stages** allow you to define a validity timer expressed in real time.
- * The countdown of the Stage associated with the player advances **only while the player is actually online**.
- * When the timer expires, the framework automatically and cleanly removes the Stage from its respective container (be it an individual Player or the Server), instantly restoring the restrictions.
+- Permanent Stages (Persistent - Default Behavior)
+    - These are standard Stages. Once added to the container (Player or Server), they remain active indefinitely until a command or script explicitly decides to remove them.
+- Temporary Stages (Non-persistent)
+    - A true game-changer for dynamic gameplay. **Temporary Stages** allow you to define a validity timer expressed in real time.
+    - The countdown of the Stage associated with the player advances **only while the player is actually online**.
+    - When the timer expires, the framework automatically and cleanly removes the Stage from its respective container (be it an individual Player or the Server), instantly restoring the restrictions.
 
 # The Restriction System
 If **Stages** represent the unlock keys in a player's journey, **Restrictions** are the padlocks placed in the game world. A restriction denies access to a specific mechanic (an item, a dimension, an enchantment) until the player (or the server) obtains the corresponding Stage.
