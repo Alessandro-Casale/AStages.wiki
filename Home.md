@@ -35,7 +35,7 @@ AStages offers you two complementary paths to apply restrictions, adapting to bo
  1. **Via KubeJS Scripts (Recommended):** The most powerful method. It allows you to define complex restrictions at server startup and unlocks full customization of every single attribute.
  2. **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove, or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
 
-## Basic Restriction Parameters 
+### Basic Restriction Parameters 
 > [!IMPORTANT]
 > Multiple different restrictions (with different IDs) can be linked to the **same** Stage. This way, by unlocking a single Stage, the player will remove multiple restrictions simultaneously.
 To be valid, every single restriction must be registered with two fundamental and mandatory parameters:
@@ -46,34 +46,24 @@ To be valid, every single restriction must be registered with two fundamental an
 ### Attributes
 Each type of restriction is not a simple ON/OFF switch. Each possesses a series of specific **Attributes (Properties)** that can be modified individually (an exclusive feature via *KubeJS*). This allows you to vary the behavior of the same restriction based on precise conditions.
 
+___
+
 ## The Catalog of Available Restrictions
-AStages provides no fewer than **13 categories** of restrictions, virtually covering every aspect of Minecraft gameplay. Below is the complete list with their respective operating logics:
-### 1. Item Restriction
-Manages access to items. In addition to preventing their use or crafting, it features advanced and optimized inventory management. It can even **restrict the capacity of containers** (e.g., chests, backpacks) to hold certain items, allowing you to customize and block specific interaction slots.
-### 2. Dimension Restriction
-Controls access to game dimensions. It can block entry permanently or manage progression via **stay timers** and **limits on the maximum number of accesses** allowed.
-### 3. Mob Restriction
-Inhibits entity spawning. You can block mob generation by filtering the process through advanced options such as light level, current biome, or specific dimension.
-### 4. Pet Restriction
-Intervenes in interaction mechanics with fauna and mounts. It allows you to selectively block **Breeding**, **Taming**, and **Mounting** (the ability to ride the entity).
-### 5. Ore Restriction
-Allows hiding or modifying interactions with ore blocks (and more) in the world, preventing players from gathering resources they are not yet ready for.
-### 6. Structure Restriction
-*(In Testing Phase)* Prevents access to and desecration of generated structures. It generates an actual **physical collision boundary** around the structure, blocking player entry, interactions, and even explosion damage directed at the structure itself.
-### 7. Loot Restriction
-Intercepts game Loot Tables. If a player does not have the required stage, forbidden items will be blocked and, if configured, **dynamically replaced** with other items determined by you.
-### 8. Menu Restriction
-Controls Graphical User Interfaces (GUIs). It blocks the opening of block or machinery menus, while simultaneously collecting and tracking exact information about the specific block the player attempted to interact with.
-### 9. Enchant Restriction
-Regulates the enchantment ecosystem. It can block the generation of books with a specific enchantment, the use of tools that possess it, and inhibits its application both within the *Enchanting Table* and the *Anvil*.
-### 10. Recipe Restriction
-Blocks the creation and transformation of materials. It natively intercepts all vanilla processing mechanics — including *Crafting*, *Smelting*, *Smoking*, *Blasting*, *Smithing*, *Stonecutter*, and *Campfire Cooking* — preventing the execution of the recipe directly server-side.
-### 11. Effect Restriction
-Regulates the application of status effects (buffs or debuffs) on the player. It allows you to completely deactivate a certain effect or to filter it surgically, blocking it only starting from a specific potency level (*amplifier*).
-### 12. Region Restriction
-Limits player interaction and the effects of explosions within circumscribed areas. The areas can be geometrically defined in two ways: as three-dimensional parallelepipeds (by setting the coordinate vectors (X_1, Y_1, Z_1 \rightarrow X_2, Y_2, Z_2)) or as spheres (by providing the center coordinates and the radius of action).
-### 13. Crop Restriction
-This restriction freezes the biological growth cycles of plants and crops, blocking their advancement through the various maturation stages (*ages*) predefined by the game.
+AStages provides no fewer than **13 categories** of restrictions, virtually covering every aspect of Minecraft gameplay. Below is the complete list with their respective operating logics.
+
+- Item Restriction: manages access to items. In addition to preventing their use or crafting, it features advanced and optimized inventory management. It can even **restrict the capacity of containers** (e.g., chests, backpacks) to hold certain items, allowing you to customize and block specific interaction slots.
+- Dimension Restriction: controls access to game dimensions. It can block entry permanently or manage progression via **stay timers** and **limits on the maximum number of accesses** allowed.
+- Mob Restriction: inhibits entity spawning. You can block mob generation by filtering the process through advanced options such as light level, current biome, or specific dimension.
+- Pet Restriction: blocks interaction mechanics with mobs and mounts. It allows you to selectively block **Breeding**, **Taming**, and **Mounting** (the ability to ride the entity).
+- Ore Restriction: allows hiding or modifying interactions with ore blocks (and more) in the world, preventing players from gathering resources they are not yet ready for.
+- Structure Restriction: prevents access to generated structures. It generates an actual **physical collision boundary** around the structure, blocking player entry, interactions, and even explosion damage directed at the structure itself.
+- Loot Restriction: intercepts game Loot Tables. If a player does not have the required stage, forbidden items will be blocked and, if configured, **dynamically replaced** with other items determined by you.
+Screen Restriction: controls Graphical User Interfaces (GUIs). It blocks the opening of block or machinery menus, while simultaneously collecting and tracking exact information about the specific block the player attempted to interact with.
+Enchant Restriction: manages the enchantment ecosystem. It can block the generation of books with a specific enchantment, the use of tools that possess it, and inhibits its application both within the *Enchanting Table* and the *Anvil*.
+- Recipe Restriction: blocks the creation and transformation of materials. It natively intercepts all vanilla processing mechanics — including *Crafting*, *Smelting*, *Smoking*, *Blasting*, *Smithing*, *Stonecutter*, and *Campfire Cooking* — preventing the execution of the recipe directly server-side.
+- Effect Restriction: regulates the application of status effects (buffs or debuffs) on the player. It allows you to completely deactivate a certain effect or to filter it surgically, blocking it only starting from a specific potency level (*amplifier*).
+-Region Restriction: limits player interaction and the effects of explosions within circumscribed areas. The areas can be geometrically defined in two ways: as three-dimensional parallelepipeds (by setting the coordinate vectors (X_1, Y_1, Z_1 \rightarrow X_2, Y_2, Z_2)) or as spheres (by providing the center coordinates and the radius of action).
+- Crop Restriction: this restriction freezes the biological growth cycles of plants and crops, blocking their advancement through the various maturation stages (*ages*) predefined by the game.
 
 ## Further Reading
 To discover the full list of **Attributes** and practical code examples for each restriction, consult the dedicated pages in the sidebar menu.
