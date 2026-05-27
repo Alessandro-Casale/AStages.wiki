@@ -1,6 +1,8 @@
 # Welcome to the official AStages Wiki
 **AStages** is an advanced and lightweight framework for managing in-game progression. Designed for modpack creators, server administrators, and developers, AStages allows you to divide the gameplay experience into logical blocks called **Stages**, offering complete control over what a player can see, interact with, or use based on their path.
 
+___
+
 ## How does AStages work?
 >[!NOTE]
 > As of version 2.0.0, stages can be added or removed even if the Player is offline.
@@ -23,7 +25,9 @@ Not all unlocks need to last forever. AStages introduces dynamic **Persistence**
     - The countdown of the Stage associated with the player advances **only while the player is actually online**.
     - When the timer expires, the framework automatically and cleanly removes the Stage from its respective container (be it an individual Player or the Server), instantly restoring the restrictions.
 
-# The Restriction System
+___
+
+## The Restriction System
 If **Stages** represent the unlock keys in a player's journey, **Restrictions** are the padlocks placed in the game world. A restriction denies access to a specific mechanic (an item, a dimension, an enchantment) until the player (or the server) obtains the corresponding Stage.
 
 ## How Do You Register a Restriction?
@@ -32,11 +36,12 @@ AStages offers you two complementary paths to apply restrictions, adapting to bo
  2. **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove, or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
 
 ## Basic Restriction Parameters 
+> [!IMPORTANT]
+> Multiple different restrictions (with different IDs) can be linked to the **same** Stage. This way, by unlocking a single Stage, the player will remove multiple restrictions simultaneously.
 To be valid, every single restriction must be registered with two fundamental and mandatory parameters:
  * **ID (Unique Identifier):** An arbitrary text string that identifies *that specific restriction*. It must be unique across the entire server to avoid conflicts.
-   * *Examples of good IDs:* restrizione_spada_diamante, blocco_nether_fase1, ban_fly_enchant, modid:utensils.
+   * *Examples of good IDs:* diamond_sword, lock_nether_phase_1, ban_fly_enchant, modid:utensils.
  * **Stage:** The name of the Stage required to unlock this restriction.
-> ⚠️ **Programming Note:** Multiple different restrictions (with different IDs) can be linked to the **same** Stage. This way, by unlocking a single Stage, the player will remove multiple restrictions simultaneously.
 
 ### Attributes
 Each type of restriction is not a simple ON/OFF switch. Each possesses a series of specific **Attributes (Properties)** that can be modified individually (an exclusive feature via *KubeJS*). This allows you to vary the behavior of the same restriction based on precise conditions.
