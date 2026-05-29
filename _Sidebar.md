@@ -2,11 +2,12 @@ Documentation:
 
 1. [Home](https://github.com/Alessandro-Casale/AStages/wiki)
 
-1. [Version Comparisons](https://github.com/Alessandro-Casale/AStages/wiki/Version-Comparisons)
-
 1. [Server Staging](https://github.com/Alessandro-Casale/AStages/wiki/Server-Staging)
 
-1. [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
+1. Stages  
+        - [Scope]()  
+        - [Persistency]()  
+        - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
 
 1. Restrictions  
         - [Crop](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Crop-Restriction)   
@@ -42,6 +43,8 @@ Documentation:
 
 1. [Changelogs](https://github.com/Alessandro-Casale/AStages/wiki/Changelog)  
 	Changelogs since 0.6.0 version!
+
+1. [Version Comparisons](https://github.com/Alessandro-Casale/AStages/wiki/Version-Comparisons)
 
 1. [What's Happened?](https://github.com/Alessandro-Casale/AStages/wiki/What's-Happened%3F) (FLOP!)  
 	New code formatting is coming!
