@@ -1,6 +1,16 @@
 # Welcome to the official AStages Wiki
 **AStages** is an advanced and lightweight framework for managing in-game progression. Designed for modpack creators, server administrators, and developers, AStages allows you to divide the gameplay experience into logical blocks called **Stages**, offering complete control over what a player can see, interact with, or use based on their path.
 
+## Addons
+Several addons are under development! Already done are:
+- KubeJS support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- JEI/REI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- Jade support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- Curios API: [AStages Curios](https://www.curseforge.com/minecraft/mc-mods/astages-curios) (first-party addon, consult the [dedicated page](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Curios-API) in the sidebar menu).
+- Pufferfish's Skills: [AStages Pufferfish's Skills](https://www.curseforge.com/minecraft/mc-mods/astages-pufferfishs-skills) (first-party addon, consult the [dedicated page](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills) in the sidebar menu).
+- Mod recipes support: [Recipe Machine Stage](https://www.curseforge.com/minecraft/mc-mods/recipe-machine-stages-zs-js) (another mod that is integrated with AStages, by @Sixih).
 ___
 
 ## How does AStages work?
