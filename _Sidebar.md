@@ -3,7 +3,7 @@ Documentation:
 1. [Home](https://github.com/Alessandro-Casale/AStages/wiki)
 
 1. Stages  
-        - [Usage]()  
+        - [Usage](https://github.com/Alessandro-Casale/AStages/wiki/Stage-System)  
         - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Stage-Utils)
 
 1. Restrictions  
