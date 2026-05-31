@@ -59,7 +59,7 @@ AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "mine
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
-    .setBidirectional(false) // restrict go and come from and to dimension restricted
+    .setBidirectional(false) // restrict go to and come from the dimension restricted
     .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
     .setLeaveDimensionMessage(dimension => ...)
 ```
