@@ -7,7 +7,7 @@ Documentation:
 1. Stages  
         - [Scope]()  
         - [Persistency]()  
-        - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Utils)
+        - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Stage-Utils)
 
 1. Restrictions  
         - [Crop](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Crop-Restriction)   
