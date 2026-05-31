@@ -44,3 +44,84 @@ Main commands to manage stages directly from the game chat (requires operator pe
 | `/astages server remove <stage>` | Removes a stage from the server. | `stage`: stage as string. |
 | `/astages server remove_all` | Removes all stage from the server's container. | - |
 | `/astages server info` | Shows a list of all stages that the server have. | - |
+
+---
+
+## Code Examples
+> [!NOTE]
+> You don't need to set all attributes (properties) for each method: changes should be done only when you want to modify default values!
+
+### Basic Usage
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.customizeStage("stage") // Should NOT be used without changing any property
+AStages.customizeStage("stage", "description")
+
+AStages.customizeTemporaryStage("temporary_stage", new ATime("1h3m4s10t")) // h: hours, m: minutes, s: seconds, t: ticks
+AStages.customizeTemporaryStage("temporary_stage", "description", new ATime("1h3m4s10t")) // h: hours, m: minutes, s: seconds, t: ticks
+```
+
+### Properties (for Permanent Stages)
+```js
+AStages.customizeStage("stage")
+    .serverOnly() // The stage can be added only to the server (and not to the players)
+    .playerOnly() // The stage can be added only to the players (and not to the server)
+    .titleOnAdd(stage => Component.literal("New title").append(stage).green())
+    .subTitleOnAdd(stage => ...)
+    .chatMessageOnAdd(stage => ...)
+    .titleOnRemove(stage => ...)
+    .subTitleOnRemove(stage => ...)
+    .chatMessageOnRemove(stage => ...)
+    .fadeIn(20) // This is the default value
+    .fadeOut(20) // This is the default value
+    .stay(60) // This is the default value
+    .whenGranted(e => {
+        // Those are all methods available for this type of event
+        e.getPlayer() // Returns the player
+        e.getServer() // Returns the server
+        e.isClientSide() // Checks if the action is performed client-side
+        e.isPlayerAvailable() // Checks if the player is not null (the stage can be added to the server, so the player can be null)
+        e.isServerAvailable() // Checks if the server is not null
+    })
+```
+
+### Properties (for Temporary Stages)
+
+```js
+AStages.customizeTemporaryStage("temporary_stage", new ATime("10m"))
+    .serverOnly() // The stage can be added only to the server (and not to the players)
+    .playerOnly() // The stage can be added only to the players (and not to the server)
+    .titleOnAdd(stage => Component.literal("New title").append(stage).green())
+    .subTitleOnAdd(stage => "")
+    .chatMessageOnAdd(stage => "")
+    .titleOnRemove(stage => "")
+    .subTitleOnRemove(stage => "")
+    .chatMessageOnRemove(stage => "")
+    .fadeIn(20) // This is the default value
+    .fadeOut(20) // This is the default value
+    .stay(60) // This is the default value
+    .whenGranted(e => {
+        // Those are all methods available for this type of event
+        e.getPlayer() // Returns the player
+        e.getServer() // Returns the server
+        e.isClientSide() // Checks if the action is performed client-side
+        e.isPlayerAvailable() // Checks if the player is not null (the stage can be added to the server, so the player can be null)
+        e.isServerAvailable() // Checks if the server is not null
+    })
+    .everyTick(e => {
+        // Those are all methods available for this type of event
+        e.getPlayer() // Returns the player
+        e.getServer() // Returns the server
+        e.isClientSide() // Checks if the action is performed client-side
+        e.isPlayerAvailable() // Checks if the player is not null (the stage can be added to the server, so the player can be null)
+        e.isServerAvailable() // Checks if the server is not null
+    })
+    .whenExpired(e => {
+        // Those are all methods available for this type of event
+        e.getPlayer() // Returns the player
+        e.getServer() // Returns the server
+        e.isClientSide() // Checks if the action is performed client-side
+        e.isPlayerAvailable() // Checks if the player is not null (the stage can be added to the server, so the player can be null)
+        e.isServerAvailable() // Checks if the server is not null
+    })
+```
