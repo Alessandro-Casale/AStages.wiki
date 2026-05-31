@@ -1,12 +1,12 @@
 # Stage System
 
 - By default, when a player first logs into the world, their Stage "container" is completely empty. In this state, every game element associated with a specific Stage is restricted and inaccessible.
-- The exact moment a Stage is added to the container, all content, blocks, recipes, or permissions associated with that stage are instantly unlocked. This approach gives you absolute control over progression, allowing you to decide exactly whenand how a player can evolve.
+- The exact moment a Stage is added to the container, all content, blocks, recipes or permissions associated with that stage are instantly unlocked. This approach gives you absolute control over progression, allowing you to decide exactly whenand how a player can evolve.
 
 ## Important Rules
 It is very important to understand how the framework handles stage registration:
 - Implicit Registration (Default): Stages do not need to be defined or registered via code to work. If a stage is simply connected to a game restriction, AStages automatically registers it as a permanent stage.
-- `AStages#customizeStage`: Use this only if you want to change the visual or logical features (like titles, messages, or events) of an existing permanent stage.
+- `AStages#customizeStage`: Use this only if you want to change the visual or logical features (like titles, messages or events) of an existing permanent stage.
 - `AStages#customizeTemporaryStage`: This method is MANDATORY if you want a temporary stage: you must explicitly tell the game about it using this method so the framework can set up its duration and behavior.
 
 ---
