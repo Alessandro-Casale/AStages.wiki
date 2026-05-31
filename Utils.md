@@ -31,4 +31,3 @@ The mod includes different essential methods for managing player stages. One met
 | `AStages.serverHasAtLeastOneStage(stages, server)` | Check if server has a at least one of the stage in the list. | `stages`: stages (as list) to check.<br>`server`: server to check. | Boolean |
 | `AStages.serverHasAllStages(stages, server)` | Check if server has all server in the list. | `stages`: stages (as list) to check.<br>`server `: server to check. | Boolean |
 | `AStages.getServerData(server)` | Get all stages that server unlocked. | `server`: server. | List<String> |
----
