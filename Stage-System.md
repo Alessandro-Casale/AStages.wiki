@@ -7,7 +7,7 @@
 It is very important to understand how the framework handles stage registration:
 - Implicit Registration (Default): Stages do not need to be defined or registered via code to work. If a stage is simply connected to a game restriction, AStages automatically registers it as a permanent stage.
 - `AStages#customizeStage`: Use this only if you want to change the visual or logical features (like titles, messages, or events) of an existing permanent stage.
-- `AStages#customizeTemporaryStage`: This method is MANDATORY. If you want a temporary stage, you must explicitly tell the game about it using this method so the framework can set up its duration and behavior.
+- `AStages#customizeTemporaryStage`: This method is MANDATORY if you want a temporary stage: you must explicitly tell the game about it using this method so the framework can set up its duration and behavior.
 
 ---
 
