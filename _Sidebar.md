@@ -5,8 +5,7 @@ Documentation:
 1. [Server Staging](https://github.com/Alessandro-Casale/AStages/wiki/Server-Staging)
 
 1. Stages  
-        - [Scope]()  
-        - [Persistency]()  
+        - [Usage]()  
         - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Stage-Utils)
 
 1. Restrictions  
