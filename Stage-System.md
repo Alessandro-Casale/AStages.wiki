@@ -32,8 +32,15 @@ Not all unlocks need to last forever. AStages introduces dynamic **Persistence**
 ## In-Game Commands
 Main commands to manage stages directly from the game chat (requires operator permissions).
 
-| **Method**                  | **Description**                                         | **Parameters**                          |
+| **Command**                  | **Description**                                         | **Parameters**                          |
 |-----------------------------|---------------------------------------------------------|-----------------------------------------|
-| `/astages add <player> <stage> [<silentChat>] [<silentTitle>]` | Adds a stage to a player. | `player`: player username.<br>`stage`: stage as string.<br>`silentChat`: OPTIONAL. If set to true, chat message is not shown.<br>`silentTitle `: OPTIONAL. If set to true, title and subtitle are not shown. |
-| `/astages remove <player> <stage> [<silentChat>] [<silentTitle>]` | Removes a stage from the player. | `player`: player username.<br>`stage`: stage as string.<br>`silentChat`: OPTIONAL. If set to true, chat message is not shown.<br>`silentTitle `: OPTIONAL. If set to true, title and subtitle are not shown. |
-| `/astages remove_all <player> [<silentChat>] [<silentTitle>]` | Removes all stage from the player's container. | `player`: player username.<br>`silentChat`: OPTIONAL. If set to true, chat message is not shown.<br>`silentTitle `: OPTIONAL. If set to true, title and subtitle are not shown. |
+| `/astages add <player> <stage> [<silentChat>] [<silentTitle>]` | Adds a stage to a player. | `player`: player username.<br>`stage`: stage as string.<br>`silentChat`: OPTIONAL. If set to true, chat message is not shown.<br>`silentTitle`: OPTIONAL. If set to true, title and subtitle are not shown. |
+| `/astages remove <player> <stage> [<silentChat>] [<silentTitle>]` | Removes a stage from the player. | `player`: player username.<br>`stage`: stage as string.<br>`silentChat`: OPTIONAL. If set to true, chat message is not shown.<br>`silentTitle`: OPTIONAL. If set to true, title and subtitle are not shown. |
+| `/astages remove_all <player> [<silentChat>] [<silentTitle>]` | Removes all stage from the player's container. | `player`: player username.<br>`silentChat`: OPTIONAL. If set to true, chat message is not shown.<br>`silentTitle`: OPTIONAL. If set to true, title and subtitle are not shown. |
+| `/astages info [<player>]` | Shows a list of all stages that the player (or the executor) have. | `player`: OPTIONAL. If the username is omitted, the default player is the executor of the command. |
+| `/astages client_info [<player>]` | Shows a list of all stages that the player (or the executor) have in the client container. | `player`: OPTIONAL. If the username is omitted, the default player is the executor of the command. |
+| | | |
+| `/astages server add <stage>` | Adds a stage to the server. | `stage`: stage as string. |
+| `/astages server remove <stage>` | Removes a stage from the server. | `stage`: stage as string. |
+| `/astages server remove_all` | Removes all stage from the server's container. | - |
+| `/astages server info` | Shows a list of all stages that the server have. | - |
