@@ -9,7 +9,7 @@ The mod introduces two new reward types to FTB Quests:
 * **AStages Player Reward:** Adds or removes a stage exclusively for the player who claims the reward.
 * **AStages Server Reward:** Adds or removes a stage globally at the server level.
 
-![[Placeholder: Image showing the two types of rewards in the FTB selection list]]
+<img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/create_menu.png" width="48%" />
 
 ---
 
@@ -23,16 +23,27 @@ When creating or editing a quest, add a new reward and select either the **AStag
 ### 2. Configuring the Stage
 Once selected, our custom compact configuration menu will open automatically. Here you can easily define what the reward does:
 
-![[Placeholder: Your compact menu screenshot (quests.png)]]
+<img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/custom_menu.png" width="48%" />
 
 * **Stage Field:** click the text box and type the exact name of the stage you want to target.
 * **Action Toggle:** click the action button to switch between **Add Stage** and **Remove Stage**.
-* **Icon Match:** if a custom icon is set using correct method (via KubeJS), the icon will be shown near the stage name.
+
+Make sure the stage name matches your configuration exactly (case-sensitive) to prevent any issues when players claim the reward.
 
 > [!TIP]
-> Make sure the stage name matches your configuration exactly (case-sensitive) to prevent any issues when players claim the reward.
+> **Icon Match:** if a custom icon is set using correct method (via KubeJS), the icon will be shown near the stage name.
 
-### 3. Editing Existing Rewards
+<img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/custom_icon_detail.png" width="48%" />
+
+### 3. Player Interaction
+Before the reward is actually clicked, players are able to understand if the stage will be added or removed:
+
+* **Green Hover**: a green text means that the stage will be added.
+* **Red Hover**: a green text means that the stage will be removed.
+
+<img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/add_stage.png" width="48%" /> <img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/remove_stage.png" width="48%" />
+
+### 4. Editing Existing Rewards
 If you need to change the properties of an already created reward later, you can right-click it and select **Edit**. This will open the classic FTB Quests property editor window where you can manually adjust the values.
 
-![[Placeholder: Image with the classic FTB Quests menu for editing an existing reward]]
+<img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/detail_menu.png" width="48%" />
