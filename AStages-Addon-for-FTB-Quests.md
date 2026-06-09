@@ -39,7 +39,7 @@ Make sure the stage name matches your configuration exactly (case-sensitive) to 
 Before the reward is actually clicked, players are able to understand if the stage will be added or removed:
 
 * **Green Hover**: a green text means that the stage will be added.
-* **Red Hover**: a green text means that the stage will be removed.
+* **Red Hover**: a red text means that the stage will be removed.
 
 <img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/add_stage.png" width="48%" /> <img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/remove_stage.png" width="48%" />
 
