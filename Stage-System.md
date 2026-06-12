@@ -75,6 +75,7 @@ AStages.customizeStage("stage")
     .fadeIn(20) // This is the default value
     .fadeOut(20) // This is the default value
     .stay(60) // This is the default value
+    .icon(/* Any ItemStack here */) // Customization purpose only: set it to show custom icon in FTB Quests rewards!
     .whenGranted(e => {
         // Those are all methods available for this type of event
         e.getPlayer() // Returns the player
@@ -100,6 +101,7 @@ AStages.customizeTemporaryStage("temporary_stage", new ATime("10m"))
     .fadeIn(20) // This is the default value
     .fadeOut(20) // This is the default value
     .stay(60) // This is the default value
+    .icon(/* Any ItemStack here */) // Customization purpose only: set it to show custom icon in FTB Quests rewards!
     .whenGranted(e => {
         // Those are all methods available for this type of event
         e.getPlayer() // Returns the player
