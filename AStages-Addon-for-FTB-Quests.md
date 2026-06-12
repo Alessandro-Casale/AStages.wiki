@@ -31,7 +31,7 @@ Once selected, our custom compact configuration menu will open automatically. He
 Make sure the stage name matches your configuration exactly (case-sensitive) to prevent any issues when players claim the reward.
 
 > [!TIP]
-> **Icon Match:** if a custom icon is set using correct method (via KubeJS), the icon will be shown near the stage name.
+> **Icon Match:** if a custom icon is set using [correct method](https://github.com/Alessandro-Casale/AStages/wiki/Stage-System#code-examples) (via KubeJS), the icon will be shown near the stage name.
 
 <img src="https://github.com/Alessandro-Casale/AStagesAddons/blob/1.20.X/images/custom_icon_detail.png" width="48%" />
 
