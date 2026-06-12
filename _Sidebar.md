@@ -23,8 +23,8 @@ Documentation:
 
 1. Addons  
         - [Curios API](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Curios-API)   
-        - [Pufferfish Skill's](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
         - [FTB Quests](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-FTB-Quests)   
+        - [Pufferfish Skill's](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills)   
 
 1. [Simple Restrictions (via commands)](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-(Via-Commands))  
 	Brand new and intuitive way to add restriction!
