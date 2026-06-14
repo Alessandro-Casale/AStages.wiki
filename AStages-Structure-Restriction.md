@@ -26,11 +26,14 @@ AStages.addRestrictionForStructure("astages/structure", "stage_structure", "mine
 > [!NOTE]
 > You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
+> [!WARNING]
+> `#setCanEnter` method show a solid border that block player outside the structure and it only works for AStages 2.1.0 and above!
+
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForStructure("astages/structure", "stage_structure", "minecraft:pillager_outpost")
     .setCanAttackEntities(false)
-    .setCanEnter(false) @NotYetImplemented
+    .setCanEnter(false)
     .setCanInteract(false)
     .setCanBlockBePlaced(false)
     .setCanBlockBeBroken(false)
