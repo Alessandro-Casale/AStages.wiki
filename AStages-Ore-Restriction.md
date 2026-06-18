@@ -22,6 +22,7 @@ AStages.addRestrictionForOre("astages/ore", "stage_ore", Blocks.EMERALD_ORE.defa
 ---
 
 ### Properties
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System#attributes-properties).
 
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
