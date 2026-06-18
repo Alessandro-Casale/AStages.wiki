@@ -51,6 +51,15 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `showName()` <br> ~~`setRenderItemName(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Ensures item name is rendered.                      | -                                                |
 | `showInJEI()` <br> ~~`setHideInJEI(boolean)`~~                           | v2.2.0 <br> ~~v1.1.0~~ | Makes item visible in JEI.                          | -                                                |
 | `pickupDelay(int value)`  <br> ~~`setPickUpDelay(int)`~~                 | v2.2.0 <br> ~~v1.1.0~~ | Sets the pickup delay (in ticks).                   | `value`: delay before the item can be picked up. |
+| `hiddenName(Function<ItemStack, Component>)` <br> ~~`setHiddenName(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom hidden item name used when the item name is not visible. | `message`: function returning the custom name based on the ItemStack. |
+| `dropMessage(Function<ItemStack, Component>)` <br> ~~`setDropMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Triggered when the item is dropped from inventory. | `message`: function returning the drop message. |
+| `attackMessage(Function<ItemStack, Component>)` <br> ~~`setAttackMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Triggered when the item is used to attack an entity. | `message`: function returning the attack message. |
+| `pickupMessage(Function<ItemStack, Component>)` <br> ~~`setPickupMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Triggered when the item is picked up. | `message`: function returning the pickup message. |
+| `useMessage(Function<ItemStack, Component>)` <br> ~~`setUsageMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Triggered when the item is used (right-click interaction). | `message`: function returning the use message. |
+| `mineMessage(Function<ItemStack, Component>)` <br> ~~`setMineMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Triggered when the block is mined. | `message`: function returning the mining message. |
+| `placeMessage(Function<ItemStack, Component>)` <br> ~~`setPlaceMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Triggered when the item is used to place a block. | `message`: function returning the placement message. |
+| `jadeItemMessage(Function<ItemStack, Component>)` <br> ~~`setJadeItemMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom message shown in Jade item tooltips. | `message`: function returning the Jade item tooltip text. |
+| `jadeBlockMessage(Function<ItemStack, Component>)` <br> ~~`setJadeBlockMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom message shown in Jade block tooltips. | `message`: function returning the Jade block tooltip text. |
 
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
