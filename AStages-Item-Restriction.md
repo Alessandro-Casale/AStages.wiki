@@ -37,20 +37,20 @@ By default, restrictions tend to block everything (or almost everything!): to al
 
 | Method                                                               | Introduced               | Description                                         | Parameters                                       |
 |----------------------------------------------------------------------|--------------------------|-----------------------------------------------------|--------------------------------------------------|
-| allowAttack()  <br> ~~setCanAttack(boolean)~~                        | v2.2.0 <br> ~~v1.1.0~~   | Allows attacking with the item.                     | -                                                |
-| allowInventoryStorage() <br> ~~setCanBeStoredInInventory(boolean)~~  | v2.2.0 <br> ~~v1.1.0~~ | Allows storing the item in player inventory.        | -                                                |
-| allowEquip() <br> ~~setCanBeEquipped(boolean)~~                      | v2.2.0 <br> ~~v1.1.0~~ | Allows equipping the item.                          | -                                                |
-| allowPickup() <br> ~~setCanPickedUp(boolean)~~                       | v2.2.0 <br> ~~v1.1.0~~ | Allows picking up the item.                         | -                                                |
-| allowPlacement() <br> ~~setCanBePlaced(boolean)~~                    | v2.2.0 <br> ~~v1.1.0~~ | Allows placing the item as a block.                 | -                                                |
-| allowMining() <br> ~~setCanBeDig(boolean)~~                          | v2.2.0 <br> ~~v1.1.0~~ | Allows mining the block.                            | -                                                |
-| allowLeftClick() <br> ~~setCanItemBeLeftClicked(boolean)~~           | v2.2.0 <br> ~~v1.1.0~~ | Enables left-click interactions.                    | -                                                |
-| allowRightClick() <br> ~~setCanItemBeRightClicked(boolean)~~         | v2.2.0 <br> ~~v1.1.0~~ | Enables right-click interactions.                   | -                                                |
-| allowContainerStorage() <br> ~~setCanBeStoredInContainers(boolean)~~ | v2.2.0 <br> ~~v1.3.0~~ | Allows storing the item inside containers.          | -                                                |
-| disableBlockInteraction() <br> ~~setCanInteractWithBlock(boolean)~~  | v2.2.0 <br> ~~v1.1.0~~ | Disables all block interactions involving the item. | -                                                |
-| showTooltip() <br> ~~setHideTooltip(boolean)~~                       | v2.2.0 <br> ~~v1.1.0~~ | Hides item tooltip.                                 | -                                                |
-| showName() <br> ~~setRenderItemName(boolean)~~                       | v2.2.0 <br> ~~v1.1.0~~ | Ensures item name is rendered.                      | -                                                |
-| showInJEI() <br> ~~setHideInJEI(boolean)~~                           | v2.2.0 <br> ~~v1.1.0~~ | Makes item visible in JEI.                          | -                                                |
-| pickupDelay(int value)  <br> ~~setPickUpDelay(int)~~                 | v2.2.0 <br> ~~v1.1.0~~ | Sets the pickup delay (in ticks).                   | `value`: delay before the item can be picked up. |
+| `allowAttack()`  <br> ~~`setCanAttack(boolean)`~~                        | v2.2.0 <br> ~~v1.1.0~~   | Allows attacking with the item.                     | -                                                |
+| `allowInventoryStorage()` <br> ~~`setCanBeStoredInInventory(boolean)`~~  | v2.2.0 <br> ~~v1.1.0~~ | Allows storing the item in player inventory.        | -                                                |
+| `allowEquip()` <br> ~~`setCanBeEquipped(boolean)`~~                      | v2.2.0 <br> ~~v1.1.0~~ | Allows equipping the item.                          | -                                                |
+| `allowPickup()` <br> ~~`setCanPickedUp(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Allows picking up the item.                         | -                                                |
+| `allowPlacement()` <br> ~~`setCanBePlaced(boolean)`~~                    | v2.2.0 <br> ~~v1.1.0~~ | Allows placing the item as a block.                 | -                                                |
+| `allowMining()` <br> ~~`setCanBeDig(boolean)`~~                          | v2.2.0 <br> ~~v1.1.0~~ | Allows mining the block.                            | -                                                |
+| `allowLeftClick()` <br> ~~`setCanItemBeLeftClicked(boolean)`~~           | v2.2.0 <br> ~~v1.1.0~~ | Enables left-click interactions.                    | -                                                |
+| `allowRightClick()` <br> ~~`setCanItemBeRightClicked(boolean)`~~         | v2.2.0 <br> ~~v1.1.0~~ | Enables right-click interactions.                   | -                                                |
+| `allowContainerStorage()` <br> ~~`setCanBeStoredInContainers(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Allows storing the item inside containers.          | -                                                |
+| `disableBlockInteraction()` <br> ~~`setCanInteractWithBlock(boolean)`~~  | v2.2.0 <br> ~~v1.1.0~~ | Disables all block interactions involving the item. | -                                                |
+| `showTooltip()` <br> ~~`setHideTooltip(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Hides item tooltip.                                 | -                                                |
+| `showName()` <br> ~~`setRenderItemName(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Ensures item name is rendered.                      | -                                                |
+| `showInJEI()` <br> ~~`setHideInJEI(boolean)`~~                           | v2.2.0 <br> ~~v1.1.0~~ | Makes item visible in JEI.                          | -                                                |
+| `pickupDelay(int value)`  <br> ~~`setPickUpDelay(int)`~~                 | v2.2.0 <br> ~~v1.1.0~~ | Sets the pickup delay (in ticks).                   | `value`: delay before the item can be picked up. |
 
 ```js
 // Server Script Folder -> file.js (arbitrary file name).
