@@ -32,9 +32,7 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `leaveMessage(Function<ResourceLocation, Component>)` <br> ~~`setLeaveDimensionMessage(Function<ResourceLocation, Component>)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Message displayed when a player leaves the dimension. | `message`: function receiving dimension ID |
 | `expiredMessage(Function<ResourceLocation, Component>)` <br> ~~`setExpiredDimensionMessage(Function<ResourceLocation, Component>)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Message displayed when a player can no longer access or stay in the dimension due to restriction expiration. | `message`: function receiving dimension ID |
 
----
-
-## Added Timers!
+### Timers
 A brand new way to interact with dimension was added! Now developers, rather than totally restrict a dimension, can now set a timer for exploring that and a maximum number of access to the dimension!
 
 ```js
