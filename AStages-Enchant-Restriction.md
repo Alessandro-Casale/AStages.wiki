@@ -29,6 +29,6 @@ By default, restrictions tend to block everything (or almost everything!): to al
 
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
-| `allowAnvil()` <br> ~~`setCanBeUsedInAnvil(boolean value)`~~ | v2.1.0 <br> ~~v1.0.0~~ | Allows the enchantment to be used in an anvil. | - |
-| `allowEnchantingTable()` <br> ~~`setCanBeUsedInEnchantingTable(boolean value)`~~ | v2.1.0 <br> ~~v1.0.0~~ | Allows the enchantment to be used in the enchanting table. | - |
-| `allowInventoryStorage()` <br> ~~`setCanBeStoredInInventory(boolean value)`~~ | v2.1.0 <br> ~~v1.0.0~~ | Allows the enchantment item to be stored in the player inventory. | - |
+| `allowAnvil()` <br> ~~`setCanBeUsedInAnvil(boolean value)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Allows the enchantment to be used in an anvil. | - |
+| `allowEnchantingTable()` <br> ~~`setCanBeUsedInEnchantingTable(boolean value)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Allows the enchantment to be used in the enchanting table. | - |
+| `allowInventoryStorage()` <br> ~~`setCanBeStoredInInventory(boolean value)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Allows the enchantment item to be stored in the player inventory. | - |
