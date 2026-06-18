@@ -9,7 +9,7 @@ If Stages represent the unlock keys in a player's journey, Restrictions are the 
 AStages offers you two complementary paths to apply restrictions, adapting to both advanced modpack creators and server administrators:
 
 - **Via KubeJS Scripts (Recommended):** The most powerful method. It allows you to define complex restrictions at server startup and unlocks full customization of every single attribute.
-- **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove, or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
+- **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
 
 ---
 
@@ -20,7 +20,7 @@ AStages offers you two complementary paths to apply restrictions, adapting to bo
 
 To be valid, every single restriction must be registered with two fundamental and mandatory parameters:
 
-- **ID (Unique Identifier):** An arbitrary text string that identifies that specific restriction. It must be unique across the entire server to avoid conflicts. Examples of good IDs include `diamond_sword`, `lock_nether_phase_1`, `ban_fly_enchant`, or `modid:utensils`.
+- **ID (Unique Identifier):** An arbitrary text string that identifies that specific restriction. It must be unique across the entire server to avoid conflicts. Examples of good IDs include `diamond_sword`, `lock_nether_phase_1`, `ban_fly_enchant` or `modid:utensils`.
 - **Stage:** The name of the Stage required to unlock this restriction.
 
 ---
@@ -36,7 +36,7 @@ Adding properties to your restrictions is very beginner-friendly. In your KubeJS
 There are generally three ways attributes are used, from simplest to most advanced:
 
 - **Simple Flags:** These just add a behavior without needing extra information.
-- **Value Properties:** These require a specific number, text, or item to work.
+- **Value Properties:** These require a specific number, text or item to work.
 - **Functions:** These use a small block of code to create dynamic behaviors, like custom messages.
 
 Here is an example combining all three types:
@@ -90,28 +90,28 @@ Compatibility Guard: If a preset is assigned to an incompatible restriction type
 ## Supported Classes for Presets
 Presets can be created for restrictions as well as Stages themselves. Here is the structured breakdown of the available classes:
 1. Item Restrictions
-`ABaseItemRestriction` (Generic Base Class)
-`AItemRestriction`
-`AItemModRestriction`
-`AItemTagRestriction`
-`AItemPredicateRestriction`
+- `ABaseItemRestriction` (Generic Base Class)
+- `AItemRestriction`
+- `AItemModRestriction`
+- `AItemTagRestriction`
+- `AItemPredicateRestriction`
 2. Recipe Restrictions
-`ABaseRecipeRestriction` (Generic Base Class)
-`ARecipeRestriction`
-`ARecipeModRestriction`
+- `ABaseRecipeRestriction` (Generic Base Class)
+- `ARecipeRestriction`
+- `ARecipeModRestriction`
 3. Other Restrictions
-`ACropRestriction`
-`ADimensionRestriction`
-`AEffectRestriction`
-`AEnchantRestriction`
-`ALootRestriction`
-`AMobRestriction`
-`AOreRestriction`
-`APetRestriction`
-`ARegionRestriction`
-`AScreenRestriction`
-`AStructureRestriction`
+- `ACropRestriction`
+- `ADimensionRestriction`
+- `AEffectRestriction`
+- `AEnchantRestriction`
+- `ALootRestriction`
+- `AMobRestriction`
+- `AOreRestriction`
+- `APetRestriction`
+- `ARegionRestriction`
+- `AScreenRestriction`
+- `AStructureRestriction`
 4. Stages
-`BaseStage` (Generic Base Class)
-`Stage`
-`TemporaryStage`
+- `BaseStage` (Generic Base Class)
+- `Stage`
+- `TemporaryStage`
