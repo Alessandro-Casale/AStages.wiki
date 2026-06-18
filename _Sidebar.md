@@ -3,10 +3,11 @@ Documentation:
 1. [Home](https://github.com/Alessandro-Casale/AStages/wiki)
 
 1. Stages  
-        - [Usage](https://github.com/Alessandro-Casale/AStages/wiki/Stage-System)  
+        - [Overview](https://github.com/Alessandro-Casale/AStages/wiki/Stage-System)  
         - [Utils](https://github.com/Alessandro-Casale/AStages/wiki/Stage-Utils)
 
 1. Restrictions  
+        - [Overview](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System)   <br><br>
         - [Crop](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Crop-Restriction)   
         - [Dimension](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Dimension-Restriction)   
         - [Effect](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Effect-Restriction)   
