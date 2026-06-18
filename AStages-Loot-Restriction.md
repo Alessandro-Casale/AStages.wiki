@@ -26,23 +26,21 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot') // This line instant
 ```
 
 ### Properties
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section]().
 
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
-    .applyForEveryLootTableAndDrop(false) // If true, apply this restriction to ALL loot tables and mob drops.
-    .restrictForEntities('zombie', 'skeleton', 'blaze') // Apply this restriction to ONLY these mobs, if the value applyForEveryLootTableAndDrop is set to true, this one is ignored!
-    .restrictForLootTables('minecraft:chests/simple_dungeon') // Apply this restriction to ONLY these loot tables, if the value applyForEveryLootTableAndDrop is set to true, this one is ignored!
-    .restrictItems('rotten_flesh', 'bone')
-    .restrictTags('forge:heads')
-    .restrictMods('minecraft', 'astages')
-    .ignoredItems('skeleton_skull')
-    .ignoredTags('forge:rods')
-    .setEntityFilter('partial') // Can be 'partial' or 'all': if set to 'all', all mob drops will be removed! (Ignore restrictItems, restrictTags, and so on... methods).
-    .setLootTableFilter('partial') // Can be 'partial' or 'all': if set to 'all', all loot tables items will be removed! (Ignore restrictItems, restrictTags, and so on... methods).
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `applyEverywhere()` <br> ~~`applyForEveryLootTableAndDrop(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Applies this loot restriction to all loot tables and mob drops globally. When enabled, specific entity or loot table filters are ignored. | - |
+| `entityFilter(AFilter filter)` <br> ~~`setEntityFilter('partial' \| 'all')`~~ | v2.2.0 <br> ~~v1.3.0~~ | Defines how entity drops are filtered. `all` removes all mob drops ignoring other rules, `partial` applies normal restrictions. | `filter`: entity filtering mode (`partial` or `all`) |
+| `lootTableFilter(AFilter filter)` <br> ~~`setLootTableFilter('partial' \| 'all')`~~ | v2.2.0 <br> ~~v1.3.0~~ | Defines how loot table items are filtered. `all` removes all loot table drops ignoring other rules, `partial` applies normal restrictions. | `filter`: loot table filtering mode (`partial` or `all`) |
+| `replacer(Function<ItemStack, ItemStack>)` <br> ~~`setReplacer(Function<ItemStack, ItemStack>)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Replaces loot items dynamically during generation using a transformation function. Take a look at the section [below](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Loot-Restriction#custom-replacer). | `replacer`: function that transforms the original ItemStack into a new ItemStack |
+| `restrictForEntities(String...)` | v1.3.0 | Applies this restriction only to the specified entities. Ignored if global application is enabled via `applyEverywhere`. | `entities`: list of entity IDs (e.g. `zombie`, `skeleton`, `blaze`) |
+| `restrictForLootTables(String...)` | v1.3.0 | Applies this restriction only to the specified loot tables. Ignored if global application is enabled via `applyEverywhere`. | `lootTables`: list of loot table IDs (e.g. `minecraft:chests/simple_dungeon`) |
+| `restrictItems(String...)` | v1.3.0 | Restricts specific item drops from loot generation. | `items`: list of item IDs |
+| `restrictTags(String...)` | v1.3.0 | Restricts items matching the specified tags from loot generation. | `tags`: list of item tags |
+| `restrictMods(String...)` | v1.3.0 | Restricts all items belonging to the specified mods from loot generation. | `mods`: list of mod IDs |
+| `ignoredItems(String...)` | v1.3.0 | Excludes specific items from being affected by loot restrictions. | `items`: list of item IDs to ignore |
+| `ignoredTags(String...)` | v1.3.0 | Excludes specific tags from loot restrictions. | `tags`: list of item tags to ignore |
 
 ### Custom Replacer
 > [!NOTE]
@@ -56,7 +54,7 @@ The example below shows how to replace all rotten flashes with 10 blocks of emer
 // Server Script Folder -> file.js (arbitrary file name).
 AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
     // some properties here
-    .setReplacer(stack => { // This is the original stack.
+    .replacer(stack => { // This is the original stack.
         if (stack.is('rotten_flesh')) { // Replace ONLY this type of stack, so you MUST check it!
             return Item.of('emerald_block', 10) // Replace the original stack with a brand new one!
         }
