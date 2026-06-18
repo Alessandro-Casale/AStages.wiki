@@ -24,7 +24,7 @@ AStages.addRestrictionForEnchant("astages/crop1", "stage_crop", "minecraft:prote
 AStages.addRestrictionForEnchant("astages/crop2", "stage_crop", "minecraft:protection", "less", 4)
 ```
 
-### Properties (For all restriction types!)
+### Properties
 By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section]().
 
 | Method | Introduced | Description | Parameters |
