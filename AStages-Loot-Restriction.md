@@ -1,9 +1,6 @@
 # AStages Loot Restriction
 
 ## Overview
-> [!CAUTION]
-> Everything written in this page can be referred only to versions above 1.3.0!
-
 Loot Restriction in AStages allow you to control the appearance of specific items in loot tables and mob drops. With this feature, you can prevent certain items from being obtained through chests or defeated entities until the appropriate stage is unlocked.
 
 ---
@@ -26,7 +23,7 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot') // This line instant
 ```
 
 ### Properties
-By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section]().
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System#attributes-properties).
 
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
