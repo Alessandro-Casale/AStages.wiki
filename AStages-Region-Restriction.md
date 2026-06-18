@@ -36,22 +36,14 @@ AStages.addRestrictionForRegion("astages/region4", "stage_region", "sphere", new
 ```
 
 ### Properties
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
-> [!WARNING]
-> `#setPerformCommands`, `#addDisabledCommands` and `#setCommandMessage` methods only works for AStages 1.3.0 and above!
-
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForRegion("astages/region1", "stage_region", "cube", new BlockPos(0, 0, 0), 10, 10, 10)
-    .setCanInteract(false)
-    .setMakeExplosionsAffectBlocks(false)
-    .setMakeExplosionsAffectEntities(false)
-    .setEnableMobSpawning(false)
-    .setInteractMessage(() => Component.literal("Custom message for region!").withStyle("green"))
-    .setDimension('minecraft:overworld') // EXAMPLE: enable this restriction only a specific dimension
-    .setPerformCommands(false) // If set to false, it disables execution of the commands defined in method 'addDisabledCommands'
-    .addDisabledCommands('forge tps', '/home') // '/' is ignored!
-    .setCommandMessage(commandExecuted => ...)
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `allowInteractions(boolean)` <br> ~~`setCanInteract(boolean)`~~ | v2.2.0 <br> ~~v1.2.0~~ | Enables or disables all player interactions inside the region. | `value`: true to allow interactions, false to deny |
+| `explosionsAffectBlocks(boolean)` <br> ~~`setMakeExplosionsAffectBlocks(boolean)`~~ | v2.2.0 <br> ~~v1.2.0~~ | Controls whether explosions can destroy blocks inside the region. | `value`: true to allow block damage from explosions |
+| `explosionsAffectEntities(boolean)` <br> ~~`setMakeExplosionsAffectEntities(boolean)`~~ | v2.2.0 <br> ~~v1.2.0~~ | Controls whether explosions can damage entities inside the region. | `value`: true to allow entity damage from explosions |
+| `allowMobSpawning(boolean)` <br> ~~`setEnableMobSpawning(boolean)`~~ | v2.2.0 <br> ~~v1.2.0~~ | Enables or disables mob spawning inside the region. | `value`: true to allow spawning |
+| `denyCommands(boolean)` <br> ~~`setPerformCommands(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Enables or disables command execution inside the region. If disabled, blocked commands defined via `denyCommands(String...)` are ignored. | `value`: true to deny commands |
+| `denyCommands(String...)` <br> ~~`addDisabledCommands(String...)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Adds specific commands that are blocked inside the region. The leading “/” is automatically ignored. | `commands`: list of command names (e.g. `home`, `forge tps`) |
+| `interactMessage(Supplier<Component>)` <br> ~~`setInteractMessage(Supplier<Component>)`~~ | v2.2.0 <br> ~~v1.2.0~~ | Message displayed when a player attempts an interaction inside the region. | `message`: supplier returning a Component |
+| `commandMessage(Function<String, Component>)` <br> ~~`setCommandMessage(Function<String, Component>)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Message displayed when a blocked command is executed inside the region. | `message`: function receiving the command string and returning a Component |
