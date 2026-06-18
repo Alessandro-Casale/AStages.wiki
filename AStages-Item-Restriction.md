@@ -33,7 +33,7 @@ AStages.addRestrictionForPredicate("astages/item5", "stage_item", "astages:rarit
 ```
 
 ### Properties (For all restriction types!)
-By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section]().
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System).
 
 | Method                                                               | Introduced               | Description                                         | Parameters                                       |
 |----------------------------------------------------------------------|--------------------------|-----------------------------------------------------|--------------------------------------------------|
@@ -62,11 +62,15 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `jadeBlockMessage(Function<ItemStack, Component>)` <br> ~~`setJadeBlockMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom message shown in Jade block tooltips. | `message`: function returning the Jade block tooltip text. |
 
 ### Properties (For TAG restriction only!)
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System).
+
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
 | `ignoreItems(String... items)` | v1.1.0 | Excludes specific items from the tag-based restriction blacklist system. These items will not be affected even if they belong to the tag. | `items`: list of item IDs to ignore (e.g. `minecraft:iron_ingot`) |
 
 ### Properties (For MOD restriction only!)
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System).
+
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
 | `ignoreItems(String... items)` | v1.1.0 | Excludes specific items from the mod-based restriction blacklist system. These items will not be affected even if they belong to the mod. | `items`: list of item IDs to ignore (e.g. `minecraft:iron_ingot`) |
