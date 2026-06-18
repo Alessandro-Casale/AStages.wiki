@@ -20,14 +20,10 @@ AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:fur
 ```
 
 ### Properties
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForScreen("astages/screen", "stage_screen", "minecraft:furnace")
-    .setOpenMessage(menu => Component.literal("Custom message for screen ").append(menu).withStyle("green"))
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `openMessage(Function<MenuType<?>, Component>)` <br> ~~`setOpenMessage(Function<MenuType<?>, Component>)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Defines a custom message displayed when the player attempts to open the screen (e.g. container GUI like furnace, chest, etc.). | `message`: function receiving the MenuType and returning a Component |
 
 ### Custom Checker
 > [!CAUTION]
