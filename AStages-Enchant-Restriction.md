@@ -23,3 +23,12 @@ Enchant Restrictions automatically remove forbidden enchantments from items that
 AStages.addRestrictionForEnchant("astages/crop1", "stage_crop", "minecraft:protection")
 AStages.addRestrictionForEnchant("astages/crop2", "stage_crop", "minecraft:protection", "less", 4)
 ```
+
+### Properties (For all restriction types!)
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section]().
+
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `allowAnvil()` <br> ~~`setCanBeUsedInAnvil(boolean value)`~~ | v2.1.0 <br> ~~v1.0.0~~ | Allows the enchantment to be used in an anvil. | - |
+| `allowEnchantingTable()` <br> ~~`setCanBeUsedInEnchantingTable(boolean value)`~~ | v2.1.0 <br> ~~v1.0.0~~ | Allows the enchantment to be used in the enchanting table. | - |
+| `allowInventoryStorage()` <br> ~~`setCanBeStoredInInventory(boolean value)`~~ | v2.1.0 <br> ~~v1.0.0~~ | Allows the enchantment item to be stored in the player inventory. | - |
