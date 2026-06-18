@@ -22,15 +22,8 @@ AStages.addRestrictionForOre("astages/ore", "stage_ore", Blocks.EMERALD_ORE.defa
 ---
 
 ### Properties
-> [!CAUTION]
-> Those properties only work for AStages versions above 1.3.0!
 
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
-
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForOre("astages/ore", "stage_ore", Blocks.EMERALD_ORE.defaultBlockState(), Blocks.STONE.defaultBlockState())
-    .setStageAllBlockStates(false) // Restrict all block states associated with `original` block
-    .setAffectsPlayerActions(false) // Affects the behaviour of item restrictions: if set to true and block is restricted, item restrictions will check the replacement instead of original block
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `matchAllBlockStates()` <br> ~~`setStageAllBlockStates(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Applies the restriction to all block states of the original ore block. If enabled, every variant/state of the block will be affected. | - |
+| `affectPlayerActions()` <br> ~~`setAffectsPlayerActions(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | When enabled, item restrictions will check the replacement block instead of the original ore when validating player interactions. | - |
