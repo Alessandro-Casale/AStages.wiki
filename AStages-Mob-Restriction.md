@@ -20,48 +20,21 @@ AStages.addRestrictionForMob("astages/mob", "stage_mob", "minecraft:slime")
 ```
 
 ### Properties
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
 
-> [!WARNING]
-> `#setCanBeAttacked`, `#setCanBeRightClicked`, `#setAttackMessage` and `#setInteractionMessage` methods only works for AStages 1.3.0 and above!
 
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForMob("mob", "astages/mob", "minecraft:slime")
-    .setEnableMobSpawning(false) // Prevent mob from spawning (any condition)
-    .setReplacing("skeleton") // EXAMPLE: replace mob spawning with another
-    .spawnReplacementWithEquipment(false)
-    .setEquipment("chest", Item.of("diamond_chestplate").enchant("protection", 4)) // EXAMPLE: give replacement an armour (property above must be set to true!)
-    .restrictSpawnType("breeding", "spawner") // EXAMPLE: restrict only particular types of spawning
-    .setMinLightLevel(0) // EXAMPLE: restrict spawn above specific light level
-    .setMaxLightLevel(7) // EXAMPLE: restrict spawn below specific light level
-    .restrictBiomeSpawn("minecraft:plains") // EXAMPLE: restrict spawn only for MORE biomes here
-    .setDimension("minecraft:overworld") // EXAMPLE: restrict spawn only for ONE dimension here
-    .setCanBeAttacked(true)
-    .setCanBeRightClicked(true)
-    .setJadeMobMessage(() => Component.literal("New mob message!").withStyle("green")) // If entity spawns, this message will be shown by Jade
-    .setAttackMessage(() => ...)
-    .setInteractionMessage(() => ...)
-```
-
-You can restrict the following mob spawn types (Enum: MobSpawnType - Minecraft base game): natural, chunk_generation, spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol.
-
----
-
-### Properties
-> [!CAUTION]
-> Those properties only work for AStages versions before 1.1.0!
-
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
-
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForMob("mob", "astages/mob", "minecraft:slime")
-    .setEnableMobSpawning(false) // Prevent mob from spawning (any condition)
-    .setDisableSpawner(true) // Prevent mob from spawning from spawners
-    .setDimension("minecraft:the_nether") // EXAMPLE: Disable spawning only in particular dimension
-    .setReplacing("minecraft:slime") // EXAMPLE: replace mob spawning with another
-    .setJadeMobMessage(() => Component.literal("New mob message!"))
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `spawnWithEquipment()` <br> ~~`spawnReplacementWithEquipment(boolean)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Enables custom equipment handling when replacing a mob spawn. | - |
+| `equipment(EquipmentSlot, ItemStack)` <br> ~~`setEquipment(EquipmentSlot, ItemStack)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Adds custom equipment to a replaced mob. | `slot`: equipment slot<br>`stack`: item stack |
+| `restrictSpawnType(MobSpawnType...)` | v2.2.0 | Restricts allowed spawn types for the mob. | `types`: list of spawn types |
+| `minLightLevel(int)` <br> ~~`setMinLightLevel(int)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Sets the minimum light level required for spawning. | `value`: minimum light level |
+| `maxLightLevel(int)` <br> ~~`setMaxLightLevel(int)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Sets the maximum light level allowed for spawning. | `value`: maximum light level |
+| `restrictBiomeSpawn(ResourceLocation)` | v2.2.0 | Applies the restriction only when the mob spawns in specific biomes. If the current biome is not listed, the restriction is ignored. | `biome`: biome identifier |
+| `restrictDimensionSpawn(ResourceLocation)` <br> ~~`setDimension(ResourceLocation)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Applies the restriction only when the mob spawns in a specific dimension. If the dimension does not match, the restriction is ignored. | `value`: dimension identifier |
+| `replaceWith(EntityType<?>)` <br> ~~`setReplacing(EntityType<?>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Replaces spawned mob with another entity type. | `value`: replacement entity |
+| `disableSpawning()` <br> ~~`setEnableMobSpawning(boolean)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Enables or disables mob spawning entirely for this restriction. | - |
+| `disableAttack()` <br> ~~`setCanBeAttacked(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Disables player attacks against the mob. | - |
+| `disableRightClick()` <br> ~~`setCanBeRightClicked(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Disables right-click interactions with the mob. | - |
+| `jadeMessage(Supplier<Component>)` <br> ~~`setJadeMobMessage(Supplier<Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Sets a custom Jade tooltip message for the mob. | `message`: supplier returning a Component |
+| `attackMessage(Supplier<Component>)` <br> ~~`setAttackMessage(Supplier<Component>)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Message shown when the mob is attacked. | `message`: supplier returning a Component |
+| `interactionMessage(Supplier<Component>)` <br> ~~`setInteractionMessage(Supplier<Component>)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Message shown when interacting with the mob. | `message`: supplier returning a Component |
