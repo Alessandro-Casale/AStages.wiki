@@ -20,6 +20,7 @@ AStages.addRestrictionForPet("astages/pet", "stage_pet", "minecraft:chicken")
 ```
 
 ### Properties
+By default, restrictions tend to block everything (or almost everything!): to allow certain behaviors, all the methods that can be used to customize the restrictions are listed below. For beginners: to understand how these methods should be applied, see the [dedicated section](https://github.com/Alessandro-Casale/AStages/wiki/Restriction-System#attributes-properties).
 
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
