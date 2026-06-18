@@ -48,7 +48,7 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `allowContainerStorage()` <br> ~~`setCanBeStoredInContainers(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Allows storing the item inside containers.          | -                                                |
 | `disableBlockInteraction()` <br> ~~`setCanInteractWithBlock(boolean)`~~  | v2.2.0 <br> ~~v1.1.0~~ | Disables all block interactions involving the item. | -                                                |
 | `showTooltip()` <br> ~~`setHideTooltip(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Hides item tooltip.                                 | -                                                |
-| `showName()` <br> ~~`setRenderItemName(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Ensures item name is rendered.                      | -                                                |
+| `showName()` <br> ~~`setRenderItemName(boolean)`~~                       | v2.2.0 <br> ~~v1.1.0~~ | Ensures item name is rendered above hotbar.                      | -                                                |
 | `showInJEI()` <br> ~~`setHideInJEI(boolean)`~~                           | v2.2.0 <br> ~~v1.1.0~~ | Makes item visible in JEI.                          | -                                                |
 | `pickupDelay(int value)`  <br> ~~`setPickUpDelay(int)`~~                 | v2.2.0 <br> ~~v1.1.0~~ | Sets the pickup delay (in ticks).                   | `value`: delay before the item can be picked up. |
 | `hiddenName(Function<ItemStack, Component>)` <br> ~~`setHiddenName(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom hidden item name used when the item name is not visible. | `message`: function returning the custom name based on the ItemStack. |
@@ -61,45 +61,13 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `jadeItemMessage(Function<ItemStack, Component>)` <br> ~~`setJadeItemMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom message shown in Jade item tooltips. | `message`: function returning the Jade item tooltip text. |
 | `jadeBlockMessage(Function<ItemStack, Component>)` <br> ~~`setJadeBlockMessage(Function<ItemStack, Component>)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Defines a custom message shown in Jade block tooltips. | `message`: function returning the Jade block tooltip text. |
 
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG, "chest")
-    .setPickUpDelay(60)
-    .setCanAttack(false)
-    .setCanBeStoredInInventory(false)
-    .setCanBeStoredInContainers(false)
-    .setCanBeEquipped(false)
-    .setCanPickedUp(false)
-    .setHideTooltip(true) // Tooltip when mouse is hover an item -> Set custom message with #setHiddenName method
-    .setRenderItemName(false) // Item name above hotbar -> Set custom message with #setHiddenName method
-    .setHideInJEI(true) // If JEI/REI mod is installed -> Set custom message with #setHiddenName method
-    .setCanBePlaced(false)
-    .setCanItemBeLeftClicked(false)
-    .setCanItemBeRightClicked(false)
-    .setCanInteractWithBlock(false)
-    .setCanBeDig(true)
-    .setHiddenName(stack => Component.literal("Better unfamiliar item display name").append(stack.getHoverName()).withStyle("green"))
-    .setDropMessage(stack => Component.literal("Custom message for item").append(stack.getHoverName()).withStyle("green"))
-    .setAttackMessage(stack => ...)
-    .setPickupMessage(stack => ...)
-    .setUsageMessage(stack => ...)
-    .setMineMessage(stack => ...)
-    .setPlaceMessage(stack => ...)
-    .setJadeItemMessage(stack => ...)
-    .setJadeBlockMessage(stack => ...)
-```
-
 ### Properties (For TAG restriction only!)
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForTag("astages/item1", "stage_tag", "forge:ingots/iron")
-    .ignoreItems("iron_ingot", ...) // Blacklist for items
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `ignoreItems(String... items)` | v1.1.0 | Excludes specific items from the tag-based restriction blacklist system. These items will not be affected even if they belong to the tag. | `items`: list of item IDs to ignore (e.g. `minecraft:iron_ingot`) |
 
 ### Properties (For MOD restriction only!)
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForMod("astages/item1", "stage_mod", "minecraft")
-    .ignoreItems("iron_ingot", ...) // Blacklist for items
-    .ignoreTags("forge:logs", ...) // Blacklist for tags
-```
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `ignoreItems(String... items)` | v1.1.0 | Excludes specific items from the mod-based restriction blacklist system. These items will not be affected even if they belong to the mod. | `items`: list of item IDs to ignore (e.g. `minecraft:iron_ingot`) |
+| `ignoreTags(String... tags)` | v1.1.0 | Excludes specific tags from the mod-based restriction system. Items belonging to these tags will not be affected by the restriction. | `tags`: list of item tags to ignore (e.g. `forge:logs`) |
