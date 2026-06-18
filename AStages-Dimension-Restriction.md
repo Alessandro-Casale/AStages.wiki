@@ -11,18 +11,37 @@ Dimension Restrictions enable you to control player access to specific dimension
 | `AStages.addRestrictionForDimension(id, stage, dimension)`    | Create and add generic dimension restriction. | `id`: arbitrary string used as identifier.<br>`stage`: progression stage.<br>`dimension`: dimension to be restricted. | ADimensionRestriction |
 ---
 
-## Added Timers!
-> [!CAUTION]
-> All informations in this section must be referred to versione above 1.2.0!
+## Examples
 
+### Basic Usage
+```js
+// Server Script Folder -> file.js (arbitrary file name).
+AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
+```
+
+### Properties
+
+| Method | Introduced | Description | Parameters |
+|--------|------------|-------------|------------|
+| `allowBidirectional()` <br> ~~`setBidirectional(boolean)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Enables bidirectional restriction behavior. When enabled, the restriction applies both when entering and leaving the dimension. | - |
+| `maxStayTime(ATime)` <br> ~~`setMaxStayTimer(ATime)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Defines the maximum amount of time a player is allowed to stay inside the dimension before being affected by the restriction. If not set, the dimension is fully restricted. | `timer`: maximum allowed stay time |
+| `maxAccess(int)` <br> ~~`setMaxAccess(int)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Sets the maximum number of allowed accesses to the dimension per player. | `value`: number of allowed accesses |
+| `timerFormatting(ChatFormatting)` <br> ~~`setTimerFormatting(String)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Defines the text formatting used for dimension timer messages. | `value`: chat formatting style |
+| `enterMessage(Function<ResourceLocation, Component>)` <br> ~~`setDimensionMessage(Function<ResourceLocation, Component>)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Message displayed when a player enters the dimension. | `message`: function receiving dimension ID |
+| `leaveMessage(Function<ResourceLocation, Component>)` <br> ~~`setLeaveDimensionMessage(Function<ResourceLocation, Component>)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Message displayed when a player leaves the dimension. | `message`: function receiving dimension ID |
+| `expiredMessage(Function<ResourceLocation, Component>)` <br> ~~`setExpiredDimensionMessage(Function<ResourceLocation, Component>)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Message displayed when a player can no longer access or stay in the dimension due to restriction expiration. | `message`: function receiving dimension ID |
+
+---
+
+## Added Timers!
 A brand new way to interact with dimension was added! Now developers, rather than totally restrict a dimension, can now set a timer for exploring that and a maximum number of access to the dimension!
 
 ```js
 AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
-    .setMaxStayTimer(ATime("20s")) // DEFAULT: null -> dimension completely restricted if this value is not set!
-    .setMaxAccess(2) // DEFAULT: 1
-    .setExpiredDimensionMessage(...) // You can also set a custom message when player CANNOT access this dimension!
-    .setTimerFormatting("green") // DEFAULT: Gold
+    .maxStayTime(ATime("20s")) // DEFAULT: null -> dimension completely restricted if this value is not set!
+    .timerFormatting("green") // DEFAULT: Gold
+    .maxAccess(2) // DEFAULT: 1
+    .expiredMessage(...) // You can also set a custom message when player CANNOT access this dimension!
 
 // ATime class accepts real-life hours, minutes and seconds, in this format (and so on!): 
 ATime("30s")
@@ -40,26 +59,4 @@ There are also new commands for resetting and manipulating data!
 'astages timer reset_timer <players> <restriction_id>'
 'astages timer set_timer <players> <restriction_id> <value>' // Timers are in TICKS!
 'astages timer set_access <players> <restriction_id> <value>'
-```
-
----
-
-## Examples
-
-### Basic Usage
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
-```
-
-### Properties
-> [!NOTE]
-> You don't need to set all properties for each restriction: changes should be done only when you want to modify default values!
-
-```js
-// Server Script Folder -> file.js (arbitrary file name).
-AStages.addRestrictionForDimension("astages/dimension", "stage_dimension", "minecraft:the_nether")
-    .setBidirectional(false) // restrict go to and come from the dimension restricted
-    .setDimensionMessage(dimension => Component.literal("Custom message for dimension ").append(dimension).withStyle("green"))
-    .setLeaveDimensionMessage(dimension => ...)
 ```
