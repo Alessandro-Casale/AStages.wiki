@@ -43,7 +43,7 @@ ___
 ## The Restriction System
 If **Stages** represent the unlock keys in a player's journey, **Restrictions** are the padlocks placed in the game world. A restriction denies access to a specific mechanic (an item, a dimension, an enchantment) until the player (or the server) obtains the corresponding Stage.
 
-## How Do You Register a Restriction?
+## How do Yìyou Register a Restriction?
 AStages offers you two complementary paths to apply restrictions, adapting to both advanced modpack creators and server administrators:
  1. **Via KubeJS Scripts (Recommended):** The most powerful method. It allows you to define complex restrictions at server startup and unlocks full customization of every single attribute.
  2. **Via Simple Restrictions (In-Game):** Ideal for quick changes and "on-the-fly" setups. You can add, remove, or manage restrictions directly in-game via commands, without touching a line of code or restarting the server.
