@@ -27,8 +27,8 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `restrictSpawnType(MobSpawnType...)` | v2.2.0 | Restricts allowed spawn types for the mob. | `types`: list of spawn types |
 | `minLightLevel(int)` <br> ~~`setMinLightLevel(int)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Sets the minimum light level required for spawning. | `value`: minimum light level |
 | `maxLightLevel(int)` <br> ~~`setMaxLightLevel(int)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Sets the maximum light level allowed for spawning. | `value`: maximum light level |
-| `restrictBiomeSpawn(ResourceLocation)` | v2.2.0 | Applies the restriction only when the mob spawns in specific biomes. If the current biome is not listed, the restriction is ignored. | `biome`: biome identifier |
-| `restrictDimensionSpawn(ResourceLocation)` <br> ~~`setDimension(ResourceLocation)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Applies the restriction only when the mob spawns in a specific dimension. If the dimension does not match, the restriction is ignored. | `value`: dimension identifier |
+| `restrictBiomeSpawn(ResourceLocation...)` | v2.2.0 | Applies the restriction only when the mob spawns in specific biomes. If the current biome is not listed, the restriction is ignored. | `biomes`: biome identifier |
+| `restrictDimensionSpawn(ResourceLocation...)` <br> ~~`setDimension(ResourceLocation)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Applies the restriction only when the mob spawns in a specific dimension. If the dimension does not match, the restriction is ignored. | `dimensions`: dimension identifier |
 | `disableOverallSpawning()` <br> ~~`disableSpawning()`~~ <br> ~~`setEnableMobSpawning(boolean)`~~ | v2.3.0 <br> ~~v2.2.0~~ <br> ~~v1.1.0~~ | Disables mob spawning entirely (every condition, all methods above will be ignored) for this restriction. | - |
 | `disableAttack()` <br> ~~`setCanBeAttacked(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Disables player attacks against the mob. | - |
 | `disableRightClick()` <br> ~~`setCanBeRightClicked(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Disables right-click interactions with the mob. | - |
