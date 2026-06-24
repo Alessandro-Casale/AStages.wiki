@@ -83,9 +83,9 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG)
 
 ## Inheritance
 Presets follow standard Java class hierarchies. This means:
-Generic Base Classes: If you create a preset using a base class (like ABaseItemRestriction), it will automatically apply to all of its subclasses (such as AItemRestriction, AItemTagRestriction, etc.).
-Specific Classes: If you target a specific subclass, the preset will only work for that exact type.
-Compatibility Guard: If a preset is assigned to an incompatible restriction type, it will simply be ignored and not applied.
+- Generic Base Classes: If you create a preset using a base class (like ABaseItemRestriction), it will automatically apply to all of its subclasses (such as AItemRestriction, AItemTagRestriction, etc.).
+- Specific Classes: If you target a specific subclass, the preset will only work for that exact type.
+- Compatibility Guard: If a preset is assigned to an incompatible restriction type, it will simply be ignored and not applied.
 
 ## Supported Classes for Presets
 Presets can be created for restrictions as well as Stages themselves. Here is the structured breakdown of the available classes:
