@@ -25,7 +25,7 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | Method | Introduced | Description | Parameters |
 |--------|------------|-------------|------------|
 | `allowAttack()` <br> ~~`setCanAttackEntities(boolean)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Enables player attacks inside the structure. By default, attacks are disabled unless explicitly allowed. | `value`: true to allow attacking |
-| `denyEnter()` <br> ~~`setCanEnter(boolean)`~~ | v2.2.0 <br> ~~v2.1.0~~ | Explicitly enables structure entry restriction (players are prevented from entering the structure). When disabled, a solid boundary prevents entry. | `value`: true to allow entering |
+| `denyEnter()` <br> ~~`setCanEnter(boolean)`~~ | v2.2.0 <br> ~~v2.1.0~~ | Explicitly disables structure entry restriction (players are prevented from entering the structure). When disabled, a solid boundary prevents entry. | `value`: true to allow entering |
 | `allowInteractions()` <br> ~~`setCanInteract(boolean)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Enables player interactions (blocks/entities) inside the structure. | `value`: true to allow interactions |
 | `allowPlacement()` <br> ~~`setCanBlockBePlaced(boolean)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Allows players to place blocks inside the structure. | `value`: true to allow block placement |
 | `allowBreaking()` <br> ~~`setCanBlockBeBroken(boolean)`~~ | v2.2.0 <br> ~~v1.0.0~~ | Allows players to break blocks inside the structure. | `value`: true to allow block breaking |
