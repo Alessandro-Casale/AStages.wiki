@@ -29,15 +29,20 @@ By default, restrictions tend to block everything (or almost everything!): to al
 |--------|------------|-------------|------------|
 | `applyEverywhere()` <br> ~~`applyForEveryLootTableAndDrop(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Applies this loot restriction to all loot tables and mob drops globally. When enabled, specific entity or loot table filters are ignored. | - |
 | `entityFilter(AFilter filter)` <br> ~~`setEntityFilter('partial' \| 'all')`~~ | v2.2.0 <br> ~~v1.3.0~~ | Defines how entity drops are filtered. `all` removes all mob drops ignoring other rules, `partial` applies normal restrictions. | `filter`: entity filtering mode (`partial` or `all`) |
+| `damageTypeFilter(AFilter filter)` | v2.3.0 | Defines how damage types are filtered. `all` removes all entries depending on restricted damage types ignoring other rules, `partial` applies normal restrictions. | `filter`: entity filtering mode (`partial` or `all`) |
 | `lootTableFilter(AFilter filter)` <br> ~~`setLootTableFilter('partial' \| 'all')`~~ | v2.2.0 <br> ~~v1.3.0~~ | Defines how loot table items are filtered. `all` removes all loot table drops ignoring other rules, `partial` applies normal restrictions. | `filter`: loot table filtering mode (`partial` or `all`) |
 | `replacer(Function<ItemStack, ItemStack>)` <br> ~~`setReplacer(Function<ItemStack, ItemStack>)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Replaces loot items dynamically during generation using a transformation function. Take a look at the section [below](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Loot-Restriction#custom-replacer). | `replacer`: function that transforms the original ItemStack into a new ItemStack |
-| `restrictForEntities(String...)` | v1.3.0 | Applies this restriction only to the specified entities. Ignored if global application is enabled via `applyEverywhere`. | `entities`: list of entity IDs (e.g. `zombie`, `skeleton`, `blaze`) |
+| `restrictForEntities(EntityType<?>...)` | v1.3.0 | Applies this restriction only to the specified entities. Ignored if global application is enabled via `applyEverywhere`. | `entities`: list of entity IDs (e.g. `zombie`, `skeleton`, `blaze`) |
+| `restrictForDamageTypes(DamageType...)` | v2.3.0 | Applies this restriction only to the loot tables coming from the specified damage type. Ignored if global application is enabled via `applyEverywhere`. | `damageTypes`: list of damage types (e.g. `mob_attack`, `on_fire`, `cactus`, `campfire`) |
 | `restrictForLootTables(String...)` | v1.3.0 | Applies this restriction only to the specified loot tables. Ignored if global application is enabled via `applyEverywhere`. | `lootTables`: list of loot table IDs (e.g. `minecraft:chests/simple_dungeon`) |
 | `restrictItems(String...)` | v1.3.0 | Restricts specific item drops from loot generation. | `items`: list of item IDs |
 | `restrictTags(String...)` | v1.3.0 | Restricts items matching the specified tags from loot generation. | `tags`: list of item tags |
 | `restrictMods(String...)` | v1.3.0 | Restricts all items belonging to the specified mods from loot generation. | `mods`: list of mod IDs |
 | `ignoredItems(String...)` | v1.3.0 | Excludes specific items from being affected by loot restrictions. | `items`: list of item IDs to ignore |
 | `ignoredTags(String...)` | v1.3.0 | Excludes specific tags from loot restrictions. | `tags`: list of item tags to ignore |
+| `restrictBlocks(Block...)` | v2.3.0 | Restricts all entries dropped by the specified blocks. | `blocks`: list of blocks |
+| `restrictBlockStates(BlockState...)` | v2.3.0 | Restricts all entries dropped by the specified block state. | `blockStates`: list of block states |
+| `ignoredBlockStates(Block...)` | v2.3.0 | Excludes specific block state from being affected by loot restrictions. | `blockStates`: list of block states to ignore |
 
 ### Custom Replacer
 > [!NOTE]
@@ -56,7 +61,7 @@ AStages.addRestrictionForLoot('astages/loot', 'stage_loot')
             return Item.of('emerald_block', 10) // Replace the original stack with a brand new one!
         }
 
-        return Item.empty // Default result for anything else.
+        return stack // Return the same stack if no actions are performed: AStages will remove it for you!
     })
 ```
 
