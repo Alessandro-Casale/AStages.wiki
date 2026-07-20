@@ -29,6 +29,7 @@ By default, restrictions tend to block everything (or almost everything!): to al
 | `maxLightLevel(int)` <br> ~~`setMaxLightLevel(int)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Sets the maximum light level allowed for spawning. | `value`: maximum light level |
 | `restrictBiomeSpawn(ResourceLocation...)` | v2.2.0 | Applies the restriction only when the mob spawns in specific biomes. If the current biome is not listed, the restriction is ignored. | `biomes`: biome identifiers |
 | `restrictDimensionSpawn(ResourceLocation...)` <br> ~~`setDimension(ResourceLocation)`~~ | v2.2.0 <br> ~~v1.1.0~~ | Applies the restriction only when the mob spawns in a specific dimension. If the dimension does not match, the restriction is ignored. | `dimensions`: dimension identifiers |
+| `ignoredBiomes(ResourceLocation...)` | v2.4.0 | Excludes specific biomes from being affected by mob restrictions. | `biomes`: biome identifiers to ignore |
 | `disableOverallSpawning()` <br> ~~`disableSpawning()`~~ <br> ~~`setEnableMobSpawning(boolean)`~~ | v2.3.0 <br> ~~v2.2.0~~ <br> ~~v1.1.0~~ | Disables mob spawning entirely (every condition, all methods above will be ignored) for this restriction. | - |
 | `disableAttack()` <br> ~~`setCanBeAttacked(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Disables player attacks against the mob. | - |
 | `disableRightClick()` <br> ~~`setCanBeRightClicked(boolean)`~~ | v2.2.0 <br> ~~v1.3.0~~ | Disables right-click interactions with the mob. | - |
