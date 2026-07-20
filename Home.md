@@ -10,6 +10,7 @@ Several addons are under development! Already done are:
 - In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Jade support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- LootJS support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Curios API: [AStages Curios](https://www.curseforge.com/minecraft/mc-mods/astages-curios) (first-party addon, consult the [dedicated page](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Curios-API) in the sidebar menu).
 - Pufferfish's Skills: [AStages Pufferfish's Skills](https://www.curseforge.com/minecraft/mc-mods/astages-pufferfishs-skills) (first-party addon, consult the [dedicated page](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-Pufferfish's-Skills) in the sidebar menu).
 - FTB Quests: [AStages FTB Quests](https://www.curseforge.com/minecraft/mc-mods/astages-ftb-quests) (first-party addon, consult the [dedicated page](https://github.com/Alessandro-Casale/AStages/wiki/AStages-Addon-for-FTB-Quests) in the sidebar menu).
