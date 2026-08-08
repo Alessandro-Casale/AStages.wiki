@@ -5,8 +5,8 @@
 Several addons are under development! Already done are:
 - KubeJS support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - JEI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
-- REI support: not yet implemented.
-- EMI support: not yet implemented.
+- REI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
+- EMI support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - In Control! support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Jade support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
 - Fast Workbench support: [AStages](https://www.curseforge.com/minecraft/mc-mods/astages) (base mod).
