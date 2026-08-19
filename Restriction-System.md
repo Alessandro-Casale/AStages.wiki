@@ -79,7 +79,7 @@ AStages.addRestrictionForItem("astages/item1", "stage_item", Items.OAK_LOG)
 ```
 
 >[!NOTE]
-> You can chain multiple presets to a single restriction by adding multiple entries in .withPreset() methods!
+> You can chain multiple presets to a single restriction by adding multiple entries in `.withPreset()` methods!
 
 ## Inheritance
 Presets follow standard Java class hierarchies. This means:
