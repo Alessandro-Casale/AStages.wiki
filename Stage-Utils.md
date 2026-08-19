@@ -1,6 +1,6 @@
 # Stage Utils
 
-The mod exposes a complete set of methods for managing stages: granting them to a player, revoking them, and checking them to drive conditional gameplay logic based on progression. The same operations are also available on the server itself, and a mirrored subset is exposed on the client for stages that have been synchronised locally.
+The mod exposes a complete set of methods for managing stages: granting them to a player, revoking them, and checking them to drive conditional gameplay logic based on progression. The operations are available on the server itself.
 
 ---
 ## Methods for Player Scope (Server Side)
